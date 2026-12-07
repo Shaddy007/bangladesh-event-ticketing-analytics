@@ -1,0 +1,15 @@
+﻿kpi_id,kpi_name,domain,grain,calculation,unit,eligibility,interpretation
+KPI-001,Observed Events,Market,Event Listing,COUNT DISTINCT event_id,Count,Validated event listings,Observed listings rather than total market events
+KPI-002,Observed Platforms,Market,Platform,COUNT DISTINCT platform_id,Count,Platforms in the relevant analytical sample,Not total market competitors
+KPI-003,Ticket Tier Count,Pricing,Ticket Offering,COUNT DISTINCT tier_id,Count,Validated ticket offerings,Not tickets sold
+KPI-004,Median Listed Price,Pricing,Ticket Offering,MEDIAN eligible price_bdt,BDT,Comparable verified price observations,Advertised price rather than transaction value
+KPI-005,Mean Listed Price,Pricing,Ticket Offering,AVG eligible price_bdt,BDT,Comparable verified price observations,Sensitive to extreme prices
+KPI-006,Event Pricing Coverage,Data Quality,Event Listing,Events with eligible prices / observed events,Percentage,Validated event listings,Availability of pricing observations
+KPI-007,Price Interquartile Range,Pricing,Ticket Offering,P75 price - P25 price,BDT,Comparable verified price observations,Spread of middle 50 percent of prices
+KPI-008,Reported Incident Count,Trust,Incident,COUNT DISTINCT incident_id,Count,Verified distinct reported incidents,Not platform failure rate
+KPI-009,Documented Feature Coverage,Competition,Platform Feature,Confirmed Y features / assessed applicable features,Percentage,Standardized applicable feature assessments,Documented capability coverage rather than product quality
+KPI-010,Feature Evidence Completeness,Data Quality,Platform Feature,Features classified Y or N / assessed features,Percentage,Standardized feature assessments,Completeness of available feature evidence
+KPI-011,Average Review Rating,Customer Experience,Review,AVG rating,Stars,Relevant valid reviews,Observed sample rating rather than population satisfaction
+KPI-012,Low Rating Share,Customer Experience,Review,Reviews rated 1 or 2 / valid reviews,Percentage,Relevant valid reviews,Observed low-rating proportion
+KPI-013,Complaint Theme Frequency,Customer Experience,Review Theme,COUNT DISTINCT review_id per theme,Count,Relevant reviews with accepted theme labels,Themes may overlap
+KPI-014,Source Traceability Rate,Data Quality,Research Record,Records with verified traceable evidence / retained records,Percentage,Retained factual records,Record-level evidence traceability

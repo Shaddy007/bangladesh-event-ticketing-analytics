@@ -1,0 +1,137 @@
+{
+  "generated_at": "2026-12-07T17:10:19.238326+00:00",
+  "validation_scope": "CSV structural and domain validation",
+  "status": "PASS_WITH_WARNINGS",
+  "source_content_verified": false,
+  "total_rows_parsed": 271,
+  "total_errors": 0,
+  "total_warnings": 13,
+  "datasets": {
+    "events.csv": {
+      "rows_parsed": 82,
+      "errors": 0,
+      "warnings": 2
+    },
+    "ticket_tiers.csv": {
+      "rows_parsed": 106,
+      "errors": 0,
+      "warnings": 0
+    },
+    "incidents.csv": {
+      "rows_parsed": 23,
+      "errors": 0,
+      "warnings": 11
+    },
+    "platform_features.csv": {
+      "rows_parsed": 60,
+      "errors": 0,
+      "warnings": 0
+    }
+  },
+  "issues": [
+    {
+      "dataset": "events.csv",
+      "line": 26,
+      "field": "venue",
+      "severity": "WARNING",
+      "rule": "MISSING_VENUE",
+      "message": "Event venue requires review."
+    },
+    {
+      "dataset": "events.csv",
+      "line": 70,
+      "field": "venue",
+      "severity": "WARNING",
+      "rule": "MISSING_VENUE",
+      "message": "Event venue requires review."
+    },
+    {
+      "dataset": "incidents.csv",
+      "line": 5,
+      "field": "incident_date",
+      "severity": "WARNING",
+      "rule": "UNKNOWN_OCCURRENCE_DATE",
+      "message": "Exact occurrence date requires evidence review."
+    },
+    {
+      "dataset": "incidents.csv",
+      "line": 9,
+      "field": "incident_date",
+      "severity": "WARNING",
+      "rule": "UNKNOWN_OCCURRENCE_DATE",
+      "message": "Exact occurrence date requires evidence review."
+    },
+    {
+      "dataset": "incidents.csv",
+      "line": 10,
+      "field": "incident_date",
+      "severity": "WARNING",
+      "rule": "UNKNOWN_OCCURRENCE_DATE",
+      "message": "Exact occurrence date requires evidence review."
+    },
+    {
+      "dataset": "incidents.csv",
+      "line": 11,
+      "field": "incident_date",
+      "severity": "WARNING",
+      "rule": "UNKNOWN_OCCURRENCE_DATE",
+      "message": "Exact occurrence date requires evidence review."
+    },
+    {
+      "dataset": "incidents.csv",
+      "line": 13,
+      "field": "incident_date",
+      "severity": "WARNING",
+      "rule": "UNKNOWN_OCCURRENCE_DATE",
+      "message": "Exact occurrence date requires evidence review."
+    },
+    {
+      "dataset": "incidents.csv",
+      "line": 15,
+      "field": "incident_date",
+      "severity": "WARNING",
+      "rule": "UNKNOWN_OCCURRENCE_DATE",
+      "message": "Exact occurrence date requires evidence review."
+    },
+    {
+      "dataset": "incidents.csv",
+      "line": 16,
+      "field": "incident_date",
+      "severity": "WARNING",
+      "rule": "UNKNOWN_OCCURRENCE_DATE",
+      "message": "Exact occurrence date requires evidence review."
+    },
+    {
+      "dataset": "incidents.csv",
+      "line": 17,
+      "field": "incident_date",
+      "severity": "WARNING",
+      "rule": "UNKNOWN_OCCURRENCE_DATE",
+      "message": "Exact occurrence date requires evidence review."
+    },
+    {
+      "dataset": "incidents.csv",
+      "line": 18,
+      "field": "incident_date",
+      "severity": "WARNING",
+      "rule": "UNKNOWN_OCCURRENCE_DATE",
+      "message": "Exact occurrence date requires evidence review."
+    },
+    {
+      "dataset": "incidents.csv",
+      "line": 23,
+      "field": "incident_date",
+      "severity": "WARNING",
+      "rule": "UNKNOWN_OCCURRENCE_DATE",
+      "message": "Exact occurrence date requires evidence review."
+    },
+    {
+      "dataset": "incidents.csv",
+      "line": 24,
+      "field": "incident_date",
+      "severity": "WARNING",
+      "rule": "UNKNOWN_OCCURRENCE_DATE",
+      "message": "Exact occurrence date requires evidence review."
+    }
+  ]
+}

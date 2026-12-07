@@ -1,0 +1,18 @@
+tier_id,event_name,platform_name,tier_name,base_price_bdt,service_fee_bdt,price_plus_documented_fee_bdt,service_fee_pct
+TIER_0034,Picture Books: Art & Crafts Pop Up,Tickify,General admission,500,25.00,525.00,5.00
+TIER_0035,Band Baja Barat,Tickify,Entry Pass,1615,85.00,1700.00,5.26
+TIER_0043,"মঞ্চ নাটক ""নৃপতি"" এবং পূর্ণদৈর্ঘ্য চলচ্চিত্র ""নয়া মানুষ"" প্রদর্শনী",Tickify,মঞ্চ নাটক,300,15.00,315.00,5.00
+TIER_0044,"মঞ্চ নাটক ""নৃপতি"" এবং পূর্ণদৈর্ঘ্য চলচ্চিত্র ""নয়া মানুষ"" প্রদর্শনী",Tickify,সিনেমা ও নাটক,300,15.00,315.00,5.00
+TIER_0045,"মঞ্চ নাটক ""নৃপতি"" এবং পূর্ণদৈর্ঘ্য চলচ্চিত্র ""নয়া মানুষ"" প্রদর্শনী",Tickify,স্টুডেন্ট টিকেট (both),200,15.00,215.00,7.50
+TIER_0042,"মঞ্চ নাটক ""নৃপতি"" এবং পূর্ণদৈর্ঘ্য চলচ্চিত্র ""নয়া মানুষ"" প্রদর্শনী",Tickify,সিনেমা,100,10.00,110.00,10.00
+TIER_0046,1st Jubileean National Science Festival,Tickify,Registration,250,15.00,265.00,6.00
+TIER_0100,PROJECT LADYLAND 2026,Tickify,Centre (Rows 1-3),1000,50.00,1050.00,5.00
+TIER_0101,PROJECT LADYLAND 2026,Tickify,Centre (Rows 4-7),500,25.00,525.00,5.00
+TIER_0102,PROJECT LADYLAND 2026,Tickify,Left & Right (Rows 1-3),500,25.00,525.00,5.00
+TIER_0103,PROJECT LADYLAND 2026,Tickify,Centre (Rows 8-15),300,15.00,315.00,5.00
+TIER_0104,PROJECT LADYLAND 2026,Tickify,Left & Right (Rows 4-15),300,15.00,315.00,5.00
+TIER_0105,PROJECT LADYLAND 2026,Tickify,Balcony Centre,200,15.00,215.00,7.50
+TIER_0106,PROJECT LADYLAND 2026,Tickify,Balcony Left & Right,100,10.00,110.00,10.00
+TIER_0094,Jashn e Sama,Tickify,Akhri Mehfil,2350,50.00,2400.00,2.13
+TIER_0093,Jashn e Sama,Tickify,Khaas Mehfil,2000,50.00,2050.00,2.50
+TIER_0091,Shaam-E-Surood,Tickify,Zehnaseeb,1650,66.00,1716.00,4.00

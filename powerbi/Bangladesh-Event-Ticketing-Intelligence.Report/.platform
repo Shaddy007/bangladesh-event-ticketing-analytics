@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Bangladesh-Event-Ticketing-Intelligence"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "635cea22-dd3e-4c75-a76b-216ffbb07ea0"
+  }
+}

@@ -1,0 +1,158 @@
+table TicketPrices
+	lineageTag: e5c89ebf-4a85-5e61-94a4-b81c139f7bf7
+
+	column tier_id
+		dataType: string
+		isKey
+		lineageTag: f8fa0b7d-8f34-58aa-978b-7f280471c1b2
+		summarizeBy: none
+		sourceColumn: tier_id
+
+	column event_id
+		dataType: string
+		lineageTag: 67ef5168-3361-576f-9867-6093258d6be1
+		summarizeBy: none
+		sourceColumn: event_id
+
+	column tier_name
+		dataType: string
+		lineageTag: 7dadbec4-bd00-5606-99e7-fe711a51fae6
+		summarizeBy: none
+		sourceColumn: tier_name
+
+	column tier_type
+		dataType: string
+		lineageTag: c179f6d0-04ad-55cb-8fc5-335b04feeaf2
+		summarizeBy: none
+		sourceColumn: tier_type
+
+	column price_bdt
+		dataType: int64
+		formatString: #,##0
+		lineageTag: d89d661f-68b1-5b83-8b1c-f23e8cd60cc9
+		summarizeBy: sum
+		sourceColumn: price_bdt
+
+		annotation SummarizationSetBy = Automatic
+
+	column price_basis
+		dataType: string
+		lineageTag: f2a8eea9-57fa-5699-b8a9-c6dddf2d593e
+		summarizeBy: none
+		sourceColumn: price_basis
+
+	column service_fee_bdt
+		dataType: double
+		formatString: #,##0.00
+		lineageTag: 50456fed-bf86-5791-ba92-2b691396599e
+		summarizeBy: sum
+		sourceColumn: service_fee_bdt
+
+		annotation SummarizationSetBy = Automatic
+
+	column group_size
+		dataType: int64
+		formatString: #,##0
+		lineageTag: 56040de9-e7cc-5a50-af9c-8598240a71e4
+		summarizeBy: sum
+		sourceColumn: group_size
+
+		annotation SummarizationSetBy = Automatic
+
+	column sold_out
+		dataType: string
+		lineageTag: aee0f317-e9cd-5782-89b6-922c1f65fd35
+		summarizeBy: none
+		sourceColumn: sold_out
+
+	column date_collected
+		dataType: dateTime
+		formatString: yyyy-MM-dd
+		lineageTag: 9cf24c90-7a68-5165-9de6-0d4c26f76181
+		summarizeBy: none
+		sourceColumn: date_collected
+
+		variation Variation
+			isDefault
+			relationship: ba1769a8-e894-469d-818e-abf9110c629e
+			defaultHierarchy: LocalDateTable_45f238a4-8000-4391-85e1-ae4630e27e12.'Date Hierarchy'
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column source_id
+		dataType: string
+		lineageTag: 6349eb1b-53a4-5f94-8cb7-c64d7ddca8d8
+		summarizeBy: none
+		sourceColumn: source_id
+
+	column offering_kind
+		dataType: string
+		lineageTag: a02b73f0-2e54-5c44-bc03-e325a5028dc0
+		summarizeBy: none
+		sourceColumn: offering_kind
+
+	column individual_comparison_candidate
+		dataType: string
+		lineageTag: 6b9e8206-01b9-5e08-96b6-0d08cdcc839a
+		summarizeBy: none
+		sourceColumn: individual_comparison_candidate
+
+	column event_status
+		dataType: string
+		lineageTag: dcc909d6-2b80-5497-927b-f92981ca6321
+		summarizeBy: none
+		sourceColumn: event_status
+
+	column notes
+		dataType: string
+		lineageTag: e574f950-0e40-5562-8d86-684c2c4fabff
+		summarizeBy: none
+		sourceColumn: notes
+
+	column source_url
+		dataType: string
+		lineageTag: 06e829bd-c709-5058-8332-e21aa9ff30c2
+		dataCategory: WebUrl
+		summarizeBy: none
+		sourceColumn: source_url
+
+	column price_plus_documented_fee_bdt
+		dataType: double
+		formatString: #,##0.00
+		lineageTag: 91fd3ee6-f96e-54ef-bc50-5e24d4bfb7bd
+		summarizeBy: sum
+		sourceColumn: price_plus_documented_fee_bdt
+
+		annotation SummarizationSetBy = Automatic
+
+	column service_fee_pct
+		dataType: double
+		formatString: 0.00%
+		lineageTag: 0e685da0-8f7f-53b5-95cf-df7e3c22522d
+		summarizeBy: sum
+		sourceColumn: service_fee_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	column listed_price_per_person_bdt
+		dataType: double
+		formatString: #,##0.00
+		lineageTag: 32538bc7-eab6-5a39-90ed-146d257107fc
+		summarizeBy: sum
+		sourceColumn: listed_price_per_person_bdt
+
+		annotation SummarizationSetBy = Automatic
+
+	partition TicketPrices = m
+		mode: import
+		source =
+				let
+				    Encoded = Text.Combine({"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"}),
+				    Bytes = Binary.Decompress(Binary.FromText(Encoded, BinaryEncoding.Base64), Compression.Deflate),
+				    Raw = Csv.Document(Bytes, [Delimiter=",", Columns=19, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),
+				    Clean = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Clean, {{"tier_id", type text}, {"event_id", type text}, {"tier_name", type text}, {"tier_type", type text}, {"price_bdt", Int64.Type}, {"price_basis", type text}, {"service_fee_bdt", type number}, {"group_size", Int64.Type}, {"sold_out", type text}, {"date_collected", type date}, {"source_id", type text}, {"offering_kind", type text}, {"individual_comparison_candidate", type text}, {"event_status", type text}, {"notes", type text}, {"source_url", type text}, {"price_plus_documented_fee_bdt", type number}, {"service_fee_pct", type number}, {"listed_price_per_person_bdt", type number}}, "en-US")
+				in
+				    Typed
+

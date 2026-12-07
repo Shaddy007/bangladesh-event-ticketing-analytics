@@ -1,0 +1,171 @@
+DEFINE
+    MEASURE 'Platforms'[Observed Listings] = COALESCE(COUNTROWS('Events'), 0)
+
+    MEASURE 'Platforms'[Observed Platforms] = COALESCE(DISTINCTCOUNT('Events'[platform_id]), 0)
+
+    MEASURE 'Platforms'[Ticket Offerings] = COALESCE(COUNTROWS('TicketPrices'), 0)
+
+    MEASURE 'Platforms'[Priced Events] = COALESCE(DISTINCTCOUNT('TicketPrices'[event_id]), 0)
+
+    MEASURE 'Platforms'[Unpriced Events] = [Observed Listings] - [Priced Events]
+
+    MEASURE 'Platforms'[Pricing Coverage] = DIVIDE([Priced Events], [Observed Listings])
+
+    MEASURE 'Platforms'[Median Listed Price] = MEDIAN('TicketPrices'[price_bdt])
+
+    MEASURE 'Platforms'[Mean Listed Price] = AVERAGE('TicketPrices'[price_bdt])
+
+    MEASURE 'Platforms'[Minimum Listed Price] = MIN('TicketPrices'[price_bdt])
+
+    MEASURE 'Platforms'[Maximum Listed Price] = MAX('TicketPrices'[price_bdt])
+
+    MEASURE 'Platforms'[Price Q1] = IF(
+                [Ticket Offerings] > 0,
+                PERCENTILE.INC('TicketPrices'[price_bdt], 0.25)
+            )
+
+    MEASURE 'Platforms'[Price Q3] = IF(
+                [Ticket Offerings] > 0,
+                PERCENTILE.INC('TicketPrices'[price_bdt], 0.75)
+            )
+
+    MEASURE 'Platforms'[Price IQR] = IF(
+                [Ticket Offerings] > 0,
+                [Price Q3] - [Price Q1]
+            )
+
+    MEASURE 'Platforms'[Individual Candidates] = CALCULATE(
+                [Ticket Offerings],
+                KEEPFILTERS(
+                    'TicketPrices'[individual_comparison_candidate] = "Y"
+                ),
+                KEEPFILTERS('TicketPrices'[price_bdt] > 0),
+                KEEPFILTERS('Events'[platform_review_required] = "N")
+            )
+
+    MEASURE 'Platforms'[Individual Candidate Median] = CALCULATE(
+                [Median Listed Price],
+                KEEPFILTERS(
+                    'TicketPrices'[individual_comparison_candidate] = "Y"
+                ),
+                KEEPFILTERS('TicketPrices'[price_bdt] > 0),
+                KEEPFILTERS('Events'[platform_review_required] = "N")
+            )
+
+    MEASURE 'Platforms'[Documented Fee Records] = COALESCE(
+                COUNT('TicketPrices'[service_fee_bdt]), 0
+            )
+
+    MEASURE 'Platforms'[Mean Documented Fee] = AVERAGE('TicketPrices'[service_fee_bdt])
+
+    MEASURE 'Platforms'[Mean Documented Fee Rate] = AVERAGE('TicketPrices'[service_fee_pct])
+
+    MEASURE 'Platforms'[Free Offerings] = CALCULATE(
+                [Ticket Offerings],
+                KEEPFILTERS('TicketPrices'[price_bdt] = 0)
+            )
+
+    MEASURE 'Platforms'[Reported Incidents] = COALESCE(COUNTROWS('Incidents'), 0)
+
+    MEASURE 'Platforms'[High or Critical Incidents] = CALCULATE(
+                [Reported Incidents],
+                KEEPFILTERS(
+                    'Incidents'[severity] IN {"High", "Critical"}
+                )
+            )
+
+    MEASURE 'Platforms'[Unmapped Incident Records] = CALCULATE(
+                [Reported Incidents],
+                KEEPFILTERS(ISBLANK('Incidents'[platform_id]))
+            )
+
+    MEASURE 'Platforms'[Known Incident Dates] = COALESCE(COUNT('Incidents'[incident_date]), 0)
+
+    MEASURE 'Platforms'[Incident Date Completeness] = DIVIDE([Known Incident Dates], [Reported Incidents])
+
+    MEASURE 'Platforms'[Feature Assessments] = COALESCE(COUNTROWS('Features'), 0)
+
+    MEASURE 'Platforms'[Documented Features] = CALCULATE(
+                [Feature Assessments],
+                KEEPFILTERS('Features'[available] = "Y")
+            )
+
+    MEASURE 'Platforms'[Unavailable Features] = CALCULATE(
+                [Feature Assessments],
+                KEEPFILTERS('Features'[available] = "N")
+            )
+
+    MEASURE 'Platforms'[Unknown Features] = CALCULATE(
+                [Feature Assessments],
+                KEEPFILTERS('Features'[available] = "Unknown")
+            )
+
+    MEASURE 'Platforms'[Documented Feature Coverage] = DIVIDE([Documented Features], [Feature Assessments])
+
+    MEASURE 'Platforms'[Feature Evidence Completeness] = DIVIDE(
+                [Documented Features] + [Unavailable Features],
+                [Feature Assessments]
+            )
+
+    MEASURE 'Platforms'[Source Count] = COALESCE(COUNTROWS('Sources'), 0)
+
+    MEASURE 'Platforms'[Traceable Records] = COALESCE(
+                CALCULATE(
+                    COUNTROWS('Traceability'),
+                    KEEPFILTERS(
+                        'Traceability'[source_traceable] = "Y"
+                    )
+                ),
+                0
+            )
+
+    MEASURE 'Platforms'[Source Traceability Rate] = DIVIDE(
+                [Traceable Records],
+                COUNTROWS('Traceability')
+            )
+
+    MEASURE 'Platforms'[Event Review Flags] = CALCULATE(
+                [Observed Listings],
+                KEEPFILTERS('Events'[review_required] = "Y")
+            )
+
+    MEASURE 'Platforms'[Unflagged Attribution Listings] = CALCULATE(
+                [Observed Listings],
+                KEEPFILTERS(
+                    'Events'[platform_review_required] = "N"
+                )
+            )
+
+    MEASURE 'Platforms'[Time Analysis Listings] = CALCULATE(
+                [Observed Listings],
+                KEEPFILTERS(
+                    'Events'[date_review_required] = "N"
+                )
+            )
+
+    MEASURE 'Platforms'[Average Review Rating] = BLANK()
+
+    MEASURE 'Platforms'[Low Rating Share] = BLANK()
+
+    MEASURE 'Platforms'[Complaint Theme Frequency] = BLANK()
+
+    MEASURE 'Platforms'[Review Data Status] = "N/A - No eligible reviews collected"
+
+EVALUATE
+UNION(
+    ROW("KPI ID", "KPI-001", "SQL Value", 82.0, "DAX Value", [Observed Listings], "Status", IF(NOT ISBLANK([Observed Listings]) && ABS(([Observed Listings]) - 82.0) <= 0.005001, "PASS", "FAIL")),
+    ROW("KPI ID", "KPI-002", "SQL Value", 5.0, "DAX Value", [Observed Platforms], "Status", IF(NOT ISBLANK([Observed Platforms]) && ABS(([Observed Platforms]) - 5.0) <= 0.005001, "PASS", "FAIL")),
+    ROW("KPI ID", "KPI-003", "SQL Value", 106.0, "DAX Value", [Ticket Offerings], "Status", IF(NOT ISBLANK([Ticket Offerings]) && ABS(([Ticket Offerings]) - 106.0) <= 0.005001, "PASS", "FAIL")),
+    ROW("KPI ID", "KPI-004", "SQL Value", 500.0, "DAX Value", [Median Listed Price], "Status", IF(NOT ISBLANK([Median Listed Price]) && ABS(([Median Listed Price]) - 500.0) <= 0.005001, "PASS", "FAIL")),
+    ROW("KPI ID", "KPI-005", "SQL Value", 1635.81, "DAX Value", [Mean Listed Price], "Status", IF(NOT ISBLANK([Mean Listed Price]) && ABS(([Mean Listed Price]) - 1635.81) <= 0.005001, "PASS", "FAIL")),
+    ROW("KPI ID", "KPI-006", "SQL Value", 59.76, "DAX Value", 100 * [Pricing Coverage], "Status", IF(NOT ISBLANK(100 * [Pricing Coverage]) && ABS((100 * [Pricing Coverage]) - 59.76) <= 0.005001, "PASS", "FAIL")),
+    ROW("KPI ID", "KPI-007", "SQL Value", 1058.0, "DAX Value", [Price IQR], "Status", IF(NOT ISBLANK([Price IQR]) && ABS(([Price IQR]) - 1058.0) <= 0.005001, "PASS", "FAIL")),
+    ROW("KPI ID", "KPI-008", "SQL Value", 23.0, "DAX Value", [Reported Incidents], "Status", IF(NOT ISBLANK([Reported Incidents]) && ABS(([Reported Incidents]) - 23.0) <= 0.005001, "PASS", "FAIL")),
+    ROW("KPI ID", "KPI-009", "SQL Value", 46.67, "DAX Value", 100 * [Documented Feature Coverage], "Status", IF(NOT ISBLANK(100 * [Documented Feature Coverage]) && ABS((100 * [Documented Feature Coverage]) - 46.67) <= 0.005001, "PASS", "FAIL")),
+    ROW("KPI ID", "KPI-010", "SQL Value", 46.67, "DAX Value", 100 * [Feature Evidence Completeness], "Status", IF(NOT ISBLANK(100 * [Feature Evidence Completeness]) && ABS((100 * [Feature Evidence Completeness]) - 46.67) <= 0.005001, "PASS", "FAIL")),
+    ROW("KPI ID", "KPI-011", "SQL Value", BLANK(), "DAX Value", [Average Review Rating], "Status", IF(ISBLANK([Average Review Rating]), "PASS", "FAIL")),
+    ROW("KPI ID", "KPI-012", "SQL Value", BLANK(), "DAX Value", [Low Rating Share], "Status", IF(ISBLANK([Low Rating Share]), "PASS", "FAIL")),
+    ROW("KPI ID", "KPI-013", "SQL Value", BLANK(), "DAX Value", [Complaint Theme Frequency], "Status", IF(ISBLANK([Complaint Theme Frequency]), "PASS", "FAIL")),
+    ROW("KPI ID", "KPI-014", "SQL Value", 100.0, "DAX Value", 100 * [Source Traceability Rate], "Status", IF(NOT ISBLANK(100 * [Source Traceability Rate]) && ABS((100 * [Source Traceability Rate]) - 100.0) <= 0.005001, "PASS", "FAIL"))
+)
+ORDER BY [KPI ID]

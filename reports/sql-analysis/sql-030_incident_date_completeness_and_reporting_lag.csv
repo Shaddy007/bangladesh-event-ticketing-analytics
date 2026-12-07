@@ -1,0 +1,2 @@
+total_incidents,known_incident_dates,missing_incident_dates,exact_date_completeness_pct,mean_reporting_lag_days,maximum_reporting_lag_days
+23,12,11,52.17,1.92,15

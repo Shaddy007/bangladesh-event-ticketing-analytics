@@ -1,0 +1,107 @@
+tier_id,event_id,tier_name,tier_type,price_bdt,price_basis,service_fee_bdt,group_size,sold_out,date_collected,source_id
+TIER_0001,EVT_0073,Single,Other,430,Unknown,,1,Unknown,2026-12-07,SRC_0079
+TIER_0002,EVT_0073,Double,Group,850,Unknown,,2,Unknown,2026-12-07,SRC_0079
+TIER_0003,EVT_0074,Regular Ticket,General,430,Unknown,,,Unknown,2026-12-07,SRC_0080
+TIER_0004,EVT_0075,General Pass,General,999,Unknown,,,Unknown,2026-12-07,SRC_0081
+TIER_0005,EVT_0075,Premium Pass,Other,1444,Unknown,,,Unknown,2026-12-07,SRC_0081
+TIER_0006,EVT_0076,Early Bird,Early Bird,300,Unknown,,,Unknown,2026-12-07,SRC_0082
+TIER_0007,EVT_0076,Online,General,400,Unknown,,,Unknown,2026-12-07,SRC_0082
+TIER_0008,EVT_0076,On-Spot,General,500,Unknown,,,Unknown,2026-12-07,SRC_0082
+TIER_0009,EVT_0077,Early Bird Tickets,Early Bird,500,Unknown,,,Unknown,2026-12-07,SRC_0083
+TIER_0010,EVT_0077,Regular Tickets,General,700,Unknown,,,Unknown,2026-12-07,SRC_0083
+TIER_0011,EVT_0078,Student Ticket,Student,200,Unknown,,,Unknown,2026-12-07,SRC_0084
+TIER_0012,EVT_0078,Economy Class,General,300,Unknown,,,Unknown,2026-12-07,SRC_0084
+TIER_0013,EVT_0078,Business Class,Other,500,Unknown,,,Unknown,2026-12-07,SRC_0084
+TIER_0014,EVT_0078,First class,Other,700,Unknown,,,Unknown,2026-12-07,SRC_0084
+TIER_0015,EVT_0079,Early bird,Early Bird,300,Unknown,,,Unknown,2026-12-07,SRC_0085
+TIER_0016,EVT_0079,On spot,General,400,Unknown,,,Unknown,2026-12-07,SRC_0085
+TIER_0017,EVT_0080,Ticket,General,1500,Unknown,,,Unknown,2026-12-07,SRC_0086
+TIER_0018,EVT_0081,Ticket,General,700,Unknown,,,Unknown,2026-12-07,SRC_0087
+TIER_0019,EVT_0082,Ticket Price,General,1000,Unknown,,,Unknown,2026-12-07,SRC_0088
+TIER_0020,EVT_0001,Regular Ticket,General,400,Unknown,,,Unknown,2026-12-07,SRC_0006
+TIER_0021,EVT_0001,Buy 1 Get 1,Group,400,Unknown,,,Unknown,2026-12-07,SRC_0006
+TIER_0022,EVT_0001,Primum Pass,Other,1000,Unknown,,,Unknown,2026-12-07,SRC_0006
+TIER_0023,EVT_0001,MegaCon Bayblade Championship,Other,500,Unknown,,,Unknown,2026-12-07,SRC_0006
+TIER_0024,EVT_0002,General,General,200,Unknown,,,Unknown,2026-12-07,SRC_0007
+TIER_0025,EVT_0002,Attendance+Drinks,Other,450,Unknown,,,Unknown,2026-12-07,SRC_0007
+TIER_0026,EVT_0003,Online Ticket,General,300,Unknown,,,Unknown,2026-12-07,SRC_0008
+TIER_0027,EVT_0003,On-Spot Ticket,General,400,Unknown,,,Unknown,2026-12-07,SRC_0008
+TIER_0028,EVT_0031,Unspecified (BDT 500),Other,500,Unknown,,,Unknown,2026-12-07,SRC_0037
+TIER_0029,EVT_0031,Unspecified (BDT 300),Other,300,Unknown,,,Unknown,2026-12-07,SRC_0037
+TIER_0030,EVT_0031,Unspecified (BDT 200),Other,200,Unknown,,,Unknown,2026-12-07,SRC_0037
+TIER_0031,EVT_0031,Student Price,Student,120,Unknown,,,Unknown,2026-12-07,SRC_0037
+TIER_0032,EVT_0027,General,General,1999,Unknown,,1,Unknown,2026-12-07,SRC_0032
+TIER_0033,EVT_0027,Front Row,Other,3999,Unknown,,1,Unknown,2026-12-07,SRC_0032
+TIER_0034,EVT_0005,General admission,General,500,Base,25,1,N,2026-12-07,SRC_0010
+TIER_0035,EVT_0006,Entry Pass,General,1615,Base,85,1,N,2026-12-07,SRC_0011
+TIER_0036,EVT_0008,Quiz Mania 2.0,Other,50,Unknown,,,Unknown,2026-12-07,SRC_0013
+TIER_0037,EVT_0012,Standing Pass,General,300,Unknown,,,Unknown,2026-12-07,SRC_0017
+TIER_0038,EVT_0012,Gallery Pass,Other,500,Unknown,,,Unknown,2026-12-07,SRC_0017
+TIER_0039,EVT_0012,Seating Pass,Other,700,Unknown,,,Unknown,2026-12-07,SRC_0017
+TIER_0040,EVT_0013,General Pass,General,300,Unknown,,,Unknown,2026-12-07,SRC_0018
+TIER_0041,EVT_0013,Front Row Pass,Other,500,Unknown,,,Unknown,2026-12-07,SRC_0018
+TIER_0042,EVT_0022,সিনেমা,General,100,Base,10,1,Unknown,2026-12-07,SRC_0027
+TIER_0043,EVT_0022,মঞ্চ নাটক,General,300,Base,15,1,Unknown,2026-12-07,SRC_0027
+TIER_0044,EVT_0022,সিনেমা ও নাটক,Other,300,Base,15,1,Unknown,2026-12-07,SRC_0027
+TIER_0045,EVT_0022,স্টুডেন্ট টিকেট (both),Student,200,Base,15,1,Unknown,2026-12-07,SRC_0027
+TIER_0046,EVT_0023,Registration,Other,250,Base,15,1,N,2026-12-07,SRC_0028
+TIER_0047,EVT_0042,Event Registration,General,300,Unknown,,,Y,2026-12-07,SRC_0048
+TIER_0048,EVT_0043,Registration,Other,500,Unknown,,1,Unknown,2026-12-07,SRC_0049
+TIER_0049,EVT_0046,Unspecified (BDT 250),Other,250,Unknown,,,Unknown,2026-12-07,SRC_0052
+TIER_0050,EVT_0045,All Access,General,250,Unknown,,,Unknown,2026-12-07,SRC_0051
+TIER_0051,EVT_0063,Special Deal,Other,7000,Unknown,,,Unknown,2026-12-07,SRC_0069
+TIER_0052,EVT_0063,Early Bird,Early Bird,10000,Unknown,,,Unknown,2026-12-07,SRC_0069
+TIER_0053,EVT_0063,Regular,General,12000,Unknown,,,Unknown,2026-12-07,SRC_0069
+TIER_0054,EVT_0063,Gate Entry,General,15000,Unknown,,,Unknown,2026-12-07,SRC_0069
+TIER_0055,EVT_0064,Wave 2,Other,4000,Unknown,,,Unknown,2026-12-07,SRC_0070
+TIER_0056,EVT_0064,Wave 3,Other,5000,Unknown,,,Unknown,2026-12-07,SRC_0070
+TIER_0057,EVT_0064,Gate,General,6000,Unknown,,,Unknown,2026-12-07,SRC_0070
+TIER_0058,EVT_0065,Wave 1,Other,3000,Unknown,,,Unknown,2026-12-07,SRC_0071
+TIER_0059,EVT_0065,Wave 2,Other,4000,Unknown,,,Unknown,2026-12-07,SRC_0071
+TIER_0060,EVT_0065,Wave 3,Other,5000,Unknown,,,Unknown,2026-12-07,SRC_0071
+TIER_0061,EVT_0065,Gate Entry,General,6000,Unknown,,,Unknown,2026-12-07,SRC_0071
+TIER_0062,EVT_0068,Unspecified (BDT 300),Other,300,Unknown,,1,Unknown,2026-12-07,SRC_0074
+TIER_0063,EVT_0068,Unspecified (BDT 500),Other,500,Unknown,,1,Unknown,2026-12-07,SRC_0074
+TIER_0064,EVT_0068,Unspecified (BDT 1000),Other,1000,Unknown,,1,Unknown,2026-12-07,SRC_0074
+TIER_0065,EVT_0030,Pre-event (Nov-Dec 2023),Early Bird,200,Unknown,,,Unknown,2026-12-07,SRC_0036
+TIER_0066,EVT_0030,Pre-event (Jan-Feb 2024),Other,300,Unknown,,,Unknown,2026-12-07,SRC_0036
+TIER_0067,EVT_0030,On-Spot Ticket,General,350,Unknown,,1,Unknown,2026-12-07,SRC_0036
+TIER_0068,EVT_0049,Online presale,Early Bird,300,Unknown,,,Unknown,2026-12-07,SRC_0055
+TIER_0069,EVT_0049,On spot,General,400,Unknown,,,Unknown,2026-12-07,SRC_0055
+TIER_0070,EVT_0051,Entry + Drink + Breakfast,Other,2000,Unknown,,,Unknown,2026-12-07,SRC_0057
+TIER_0071,EVT_0051,Entry + Drink + Breakfast + Heritage Tour,Other,3000,Unknown,,,Unknown,2026-12-07,SRC_0057
+TIER_0072,EVT_0053,Classic Pass,General,200,Unknown,,1,Unknown,2026-12-07,SRC_0059
+TIER_0073,EVT_0053,Elite Pass,Other,500,Unknown,,1,Unknown,2026-12-07,SRC_0059
+TIER_0074,EVT_0053,Royal Pass,Other,700,Unknown,,1,Unknown,2026-12-07,SRC_0059
+TIER_0075,EVT_0033,Solo Star,General,3490,Unknown,,1,Unknown,2026-12-07,SRC_0039
+TIER_0076,EVT_0033,Couple Access,Group,6490,Unknown,,2,Unknown,2026-12-07,SRC_0039
+TIER_0077,EVT_0033,VIP,VIP,11990,Unknown,,,Unknown,2026-12-07,SRC_0039
+TIER_0078,EVT_0033,VVIP,VVIP,14990,Unknown,,,Unknown,2026-12-07,SRC_0039
+TIER_0079,EVT_0055,"Day 1 - 29 Nov, 2024",General,300,Unknown,,1,Unknown,2026-12-07,SRC_0061
+TIER_0080,EVT_0055,"Day 1 + Monpura (29 Nov, 2024)",Other,600,Unknown,,1,Unknown,2026-12-07,SRC_0061
+TIER_0081,EVT_0055,"Day 1 + Joler Gaan (29 Nov, 2024)",Other,850,Unknown,,1,Unknown,2026-12-07,SRC_0061
+TIER_0082,EVT_0055,"Day 1 All Access Combo (29 Nov, 2024)",Other,1100,Unknown,,1,Unknown,2026-12-07,SRC_0061
+TIER_0083,EVT_0055,"Rickshaw Painting (Workshop - 29 Nov, 2024)",Other,750,Unknown,,1,Unknown,2026-12-07,SRC_0061
+TIER_0084,EVT_0034,Visitor Registration,General,150,Unknown,,,Unknown,2026-12-07,SRC_0040
+TIER_0085,EVT_0032,Single,General,400,Unknown,,1,Unknown,2026-12-07,SRC_0038
+TIER_0086,EVT_0032,Couple,Group,700,Unknown,,2,Unknown,2026-12-07,SRC_0038
+TIER_0087,EVT_0048,Pre Sale,Early Bird,500,Unknown,,,Unknown,2026-12-07,SRC_0054
+TIER_0088,EVT_0054,Free Registration,General,0,Unknown,,,Unknown,2026-12-07,SRC_0060
+TIER_0089,EVT_0007,One Endless Beat,General,0,Unknown,,1,Unknown,2026-12-07,SRC_0012
+TIER_0090,EVT_0010,Unspecified (BDT 250),General,250,Unknown,,,Unknown,2026-12-07,SRC_0015
+TIER_0091,EVT_0062,Zehnaseeb,General,1650,Base,66,1,N,2026-12-07,SRC_0068
+TIER_0092,EVT_0061,Pehli Mehfil,Early Bird,1450,Unknown,,,Y,2026-12-07,SRC_0067
+TIER_0093,EVT_0061,Khaas Mehfil,General,2000,Base,50,,N,2026-12-07,SRC_0067
+TIER_0094,EVT_0061,Akhri Mehfil,Other,2350,Base,50,,N,2026-12-07,SRC_0067
+TIER_0095,EVT_0014,General Admission,General,1000,Unknown,,1,Unknown,2026-12-07,SRC_0019
+TIER_0096,EVT_0014,Students,Student,850,Unknown,,1,Unknown,2026-12-07,SRC_0019
+TIER_0097,EVT_0015,Unspecified (BDT 200),Other,200,Unknown,,,Unknown,2026-12-07,SRC_0089
+TIER_0098,EVT_0016,Unspecified (BDT 250),Other,250,Unknown,,,Unknown,2026-12-07,SRC_0089
+TIER_0099,EVT_0018,Per Canvas,Other,1600,Unknown,,,Unknown,2026-12-07,SRC_0023
+TIER_0100,EVT_0024,Centre (Rows 1-3),Other,1000,Base,50,1,Unknown,2026-12-07,SRC_0029
+TIER_0101,EVT_0024,Centre (Rows 4-7),Other,500,Base,25,1,Unknown,2026-12-07,SRC_0029
+TIER_0102,EVT_0024,Left & Right (Rows 1-3),Other,500,Base,25,1,Unknown,2026-12-07,SRC_0029
+TIER_0103,EVT_0024,Centre (Rows 8-15),Other,300,Base,15,1,Unknown,2026-12-07,SRC_0029
+TIER_0104,EVT_0024,Left & Right (Rows 4-15),Other,300,Base,15,1,Unknown,2026-12-07,SRC_0029
+TIER_0105,EVT_0024,Balcony Centre,Other,200,Base,15,1,Unknown,2026-12-07,SRC_0029
+TIER_0106,EVT_0024,Balcony Left & Right,Other,100,Base,10,1,Unknown,2026-12-07,SRC_0029

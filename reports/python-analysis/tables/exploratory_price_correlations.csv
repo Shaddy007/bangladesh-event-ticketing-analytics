@@ -1,0 +1,3 @@
+price_basis,event_observations,spearman_rho,status,interpretation
+Base,6,-0.5408987230262506,Exploratory association,Sample association only; no population or causal inference
+Unknown,7,-0.14301938838683886,Exploratory association,Sample association only; no population or causal inference

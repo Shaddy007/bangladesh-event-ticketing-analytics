@@ -1,0 +1,482 @@
+{
+  "scope": "File presence, snapshot counts, selected calculations, scorecard and obvious tracked paths only",
+  "checks": [
+    {
+      "check": "Nonempty file: README.md",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Nonempty file: requirements.txt",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Nonempty file: sql/02_create_tables.sql",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Nonempty file: sql/analysis/03_analytical_views.sql",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Nonempty file: sql/analysis/04_analytical_queries.sql",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Nonempty file: notebooks/01_event_ticketing_eda.ipynb",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Nonempty file: reports/sql-analysis/kpi_scorecard.csv",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Nonempty file: reports/python-analysis/phase_05_python_report.json",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Nonempty file: excel/Bangladesh-Event-Ticketing-Analysis.xlsx",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Nonempty file: powerbi/Bangladesh-Event-Ticketing-Intelligence.pbix",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Nonempty file: powerbi/screenshots/01-executive-overview.png",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Nonempty file: reports/Market-Intelligence-Report.md",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Nonempty file: docs/product/Product-Requirements-Document.md",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Nonempty file: docs/business/Business-Requirements-Addendum.md",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Nonempty file: excel/Competitive-Gap-Analysis.xlsx",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Nonempty file: excel/Feature-Prioritization.xlsx",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Nonempty file: excel/User-Stories-and-Acceptance-Criteria.xlsx",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Nonempty file: excel/Product-Roadmap.xlsx",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Nonempty file: excel/Product-Success-Metrics.xlsx",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Nonempty file: excel/Risk-and-Assumption-Register.xlsx",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Nonempty file: reports/Bangladesh-Event-Ticketing-Intelligence-Report.pdf",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Rows: sources",
+      "actual": 139,
+      "expected": 139,
+      "status": "PASS"
+    },
+    {
+      "check": "Rows: platforms",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "Rows: events",
+      "actual": 82,
+      "expected": 82,
+      "status": "PASS"
+    },
+    {
+      "check": "Rows: ticket_tiers",
+      "actual": 106,
+      "expected": 106,
+      "status": "PASS"
+    },
+    {
+      "check": "Rows: incidents",
+      "actual": 23,
+      "expected": 23,
+      "status": "PASS"
+    },
+    {
+      "check": "Rows: platform_features",
+      "actual": 60,
+      "expected": 60,
+      "status": "PASS"
+    },
+    {
+      "check": "Rows: reviews",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Rows: themes",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Rows: review_themes",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Rows: evidence",
+      "actual": 1368,
+      "expected": 1368,
+      "status": "PASS"
+    },
+    {
+      "check": "Priced events",
+      "actual": 49,
+      "expected": 49,
+      "status": "PASS"
+    },
+    {
+      "check": "Price coverage (%)",
+      "actual": "59.76",
+      "expected": "59.76",
+      "status": "PASS"
+    },
+    {
+      "check": "Median price (BDT)",
+      "actual": "500.00",
+      "expected": "500.00",
+      "status": "PASS"
+    },
+    {
+      "check": "Mean price (BDT)",
+      "actual": "1635.81",
+      "expected": "1635.81",
+      "status": "PASS"
+    },
+    {
+      "check": "Price IQR (BDT)",
+      "actual": "1058.00",
+      "expected": "1058.00",
+      "status": "PASS"
+    },
+    {
+      "check": "Feature evidence states",
+      "actual": {
+        "Y": 28,
+        "Unknown": 32
+      },
+      "expected": {
+        "Y": 28,
+        "Unknown": 32
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "Incident categories",
+      "actual": {
+        "Black Market": 2,
+        "Gatecrashing / Security": 5,
+        "Data Breach": 1,
+        "Cyberattack / Outage": 1,
+        "Refund Dispute": 4,
+        "Cancellation / Postponement": 7,
+        "Ticket Scam": 1,
+        "Fake Tickets": 1,
+        "Other": 1
+      },
+      "expected": {
+        "Cancellation / Postponement": 7,
+        "Gatecrashing / Security": 5,
+        "Refund Dispute": 4,
+        "Black Market": 2,
+        "Data Breach": 1,
+        "Cyberattack / Outage": 1,
+        "Ticket Scam": 1,
+        "Fake Tickets": 1,
+        "Other": 1
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "Unresolved source IDs: platforms",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Unresolved source IDs: events",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Unresolved source IDs: ticket_tiers",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Unresolved source IDs: incidents",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Unresolved source IDs: platform_features",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Unresolved source IDs: evidence",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "SQL scorecard rows",
+      "actual": 14,
+      "expected": 14,
+      "status": "PASS"
+    },
+    {
+      "check": "KPI-001 value",
+      "actual": "82",
+      "expected": "82",
+      "status": "PASS"
+    },
+    {
+      "check": "KPI-001 status",
+      "actual": "Available",
+      "expected": "Available",
+      "status": "PASS"
+    },
+    {
+      "check": "KPI-002 value",
+      "actual": "5",
+      "expected": "5",
+      "status": "PASS"
+    },
+    {
+      "check": "KPI-002 status",
+      "actual": "Available",
+      "expected": "Available",
+      "status": "PASS"
+    },
+    {
+      "check": "KPI-003 value",
+      "actual": "106",
+      "expected": "106",
+      "status": "PASS"
+    },
+    {
+      "check": "KPI-003 status",
+      "actual": "Available",
+      "expected": "Available",
+      "status": "PASS"
+    },
+    {
+      "check": "KPI-004 value",
+      "actual": "500.00",
+      "expected": "500.00",
+      "status": "PASS"
+    },
+    {
+      "check": "KPI-004 status",
+      "actual": "Available",
+      "expected": "Available",
+      "status": "PASS"
+    },
+    {
+      "check": "KPI-005 value",
+      "actual": "1635.81",
+      "expected": "1635.81",
+      "status": "PASS"
+    },
+    {
+      "check": "KPI-005 status",
+      "actual": "Available",
+      "expected": "Available",
+      "status": "PASS"
+    },
+    {
+      "check": "KPI-006 value",
+      "actual": "59.76",
+      "expected": "59.76",
+      "status": "PASS"
+    },
+    {
+      "check": "KPI-006 status",
+      "actual": "Available",
+      "expected": "Available",
+      "status": "PASS"
+    },
+    {
+      "check": "KPI-007 value",
+      "actual": "1058.00",
+      "expected": "1058.00",
+      "status": "PASS"
+    },
+    {
+      "check": "KPI-007 status",
+      "actual": "Available",
+      "expected": "Available",
+      "status": "PASS"
+    },
+    {
+      "check": "KPI-008 value",
+      "actual": "23",
+      "expected": "23",
+      "status": "PASS"
+    },
+    {
+      "check": "KPI-008 status",
+      "actual": "Available",
+      "expected": "Available",
+      "status": "PASS"
+    },
+    {
+      "check": "KPI-009 value",
+      "actual": "46.67",
+      "expected": "46.67",
+      "status": "PASS"
+    },
+    {
+      "check": "KPI-009 status",
+      "actual": "Available",
+      "expected": "Available",
+      "status": "PASS"
+    },
+    {
+      "check": "KPI-010 value",
+      "actual": "46.67",
+      "expected": "46.67",
+      "status": "PASS"
+    },
+    {
+      "check": "KPI-010 status",
+      "actual": "Available",
+      "expected": "Available",
+      "status": "PASS"
+    },
+    {
+      "check": "KPI-011 status",
+      "actual": "N/A",
+      "expected": "N/A",
+      "status": "PASS"
+    },
+    {
+      "check": "KPI-011 value",
+      "actual": "",
+      "expected": "",
+      "status": "PASS"
+    },
+    {
+      "check": "KPI-012 status",
+      "actual": "N/A",
+      "expected": "N/A",
+      "status": "PASS"
+    },
+    {
+      "check": "KPI-012 value",
+      "actual": "",
+      "expected": "",
+      "status": "PASS"
+    },
+    {
+      "check": "KPI-013 status",
+      "actual": "N/A",
+      "expected": "N/A",
+      "status": "PASS"
+    },
+    {
+      "check": "KPI-013 value",
+      "actual": "",
+      "expected": "",
+      "status": "PASS"
+    },
+    {
+      "check": "KPI-014 value",
+      "actual": "100.00",
+      "expected": "100.00",
+      "status": "PASS"
+    },
+    {
+      "check": "KPI-014 status",
+      "actual": "Available",
+      "expected": "Available",
+      "status": "PASS"
+    },
+    {
+      "check": "Obvious excluded tracked paths",
+      "actual": [],
+      "expected": [],
+      "status": "PASS"
+    }
+  ],
+  "passed": 74,
+  "failed": 0,
+  "limitations": [
+    "No live database, Power BI or Excel execution",
+    "No source website verification",
+    "No comprehensive secrets or Git history scan"
+  ]
+}

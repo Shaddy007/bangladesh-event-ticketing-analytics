@@ -1,0 +1,7 @@
+source_type,verification_status,retrieval_status,sources,sources_with_content_hash
+App Store,Pending,Not Established,2,0
+Event Listing,Pending,Not Established,85,0
+Event Listing,Verified,Accessible,1,0
+News Article,Pending,Not Established,27,0
+Platform Documentation,Pending,Not Established,20,0
+Platform Documentation,Verified,Accessible,4,0

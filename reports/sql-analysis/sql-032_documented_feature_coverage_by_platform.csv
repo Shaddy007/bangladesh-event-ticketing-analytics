@@ -1,0 +1,6 @@
+platform_name,assessed_features,documented_available,documented_unavailable,unknown_features,documented_feature_coverage_pct,evidence_completeness_pct
+Quicket,12,10,0,2,83.33,83.33
+Tickify,12,8,0,4,66.67,66.67
+Ticket Tomorrow,12,5,0,7,41.67,41.67
+Tickyto,12,5,0,7,41.67,41.67
+Shohoz,12,0,0,12,0.00,0.00

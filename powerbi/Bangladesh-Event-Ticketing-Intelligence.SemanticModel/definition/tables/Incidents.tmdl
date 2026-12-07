@@ -1,0 +1,121 @@
+table Incidents
+	lineageTag: 91e690e2-bf2d-564a-b151-6c79e2df3582
+
+	column incident_id
+		dataType: string
+		isKey
+		lineageTag: c08c1422-3662-54dd-ac4b-cc9cfb7d1f86
+		summarizeBy: none
+		sourceColumn: incident_id
+
+	column incident_date
+		dataType: dateTime
+		formatString: yyyy-MM-dd
+		lineageTag: 063bba5e-42a7-558f-a4e5-32237d46b5dd
+		summarizeBy: none
+		sourceColumn: incident_date
+
+		variation Variation
+			isDefault
+			relationship: 73aad9fa-fe8d-49f9-85b2-f85456767775
+			defaultHierarchy: LocalDateTable_0bddb54e-3110-42c5-9894-0ade29dcad6f.'Date Hierarchy'
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column reported_on
+		dataType: dateTime
+		formatString: yyyy-MM-dd
+		lineageTag: e98856d2-9605-5fe6-abf5-f631c6a0781e
+		summarizeBy: none
+		sourceColumn: reported_on
+
+		variation Variation
+			isDefault
+			relationship: ae11aef7-fea2-4342-bf8c-692e1505840e
+			defaultHierarchy: LocalDateTable_8f6de3e9-7607-4a2f-8fa1-1bf8562e55de.'Date Hierarchy'
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column platform_id
+		dataType: string
+		lineageTag: 8055acb8-f6a9-5db2-bd54-74e91a781fb9
+		summarizeBy: none
+		sourceColumn: platform_id
+
+	column event_name
+		dataType: string
+		lineageTag: 860f4b12-ba75-5011-8c4d-2893795d5cce
+		summarizeBy: none
+		sourceColumn: event_name
+
+	column issue_type
+		dataType: string
+		lineageTag: 0081c78b-1bc9-5e11-a8ad-6976a1652bc0
+		summarizeBy: none
+		sourceColumn: issue_type
+
+	column description
+		dataType: string
+		lineageTag: dfd64e9d-15a2-5ed6-b9d9-3847b091f65f
+		summarizeBy: none
+		sourceColumn: description
+
+	column severity
+		dataType: string
+		lineageTag: ff21ba7c-8d85-5fe2-a88e-749d1e38738e
+		summarizeBy: none
+		sourceColumn: severity
+
+	column verification_status
+		dataType: string
+		lineageTag: 06de6e4a-be9d-5dc2-97f6-cff01e87fb3e
+		summarizeBy: none
+		sourceColumn: verification_status
+
+	column source_id
+		dataType: string
+		lineageTag: 92247a25-96f1-514e-a6d8-aecc8788d8cb
+		summarizeBy: none
+		sourceColumn: source_id
+
+	column reported_platform
+		dataType: string
+		lineageTag: 72113b45-d4ce-5638-82e7-9bd3183dad9c
+		summarizeBy: none
+		sourceColumn: reported_platform
+
+	column platform_role
+		dataType: string
+		lineageTag: 04f3e37c-5f4e-57cb-84a7-8b27b8f44483
+		summarizeBy: none
+		sourceColumn: platform_role
+
+	column source_url
+		dataType: string
+		lineageTag: 78046aae-bde3-526f-a567-e9920b53e861
+		dataCategory: WebUrl
+		summarizeBy: none
+		sourceColumn: source_url
+
+	column reporting_year
+		dataType: int64
+		formatString: 0
+		lineageTag: 88d7220f-4455-57fc-8072-473b394057ac
+		summarizeBy: sum
+		sourceColumn: reporting_year
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Incidents = m
+		mode: import
+		source =
+				let
+				    Encoded = Text.Combine({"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"}),
+				    Bytes = Binary.Decompress(Binary.FromText(Encoded, BinaryEncoding.Base64), Compression.Deflate),
+				    Raw = Csv.Document(Bytes, [Delimiter=",", Columns=14, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),
+				    Clean = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Clean, {{"incident_id", type text}, {"incident_date", type date}, {"reported_on", type date}, {"platform_id", type text}, {"event_name", type text}, {"issue_type", type text}, {"description", type text}, {"severity", type text}, {"verification_status", type text}, {"source_id", type text}, {"reported_platform", type text}, {"platform_role", type text}, {"source_url", type text}, {"reporting_year", Int64.Type}}, "en-US")
+				in
+				    Typed
+

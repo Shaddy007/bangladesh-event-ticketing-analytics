@@ -1,0 +1,13 @@
+feature,quicket,tickify,ticket_tomorrow,tickyto,shohoz
+2FA / Account Security,Unknown,Unknown,Unknown,Unknown,Unknown
+bKash Payment,Y,Y,Y,Y,Unknown
+Card Payment (SSLCommerz),Y,Y,Unknown,Unknown,Unknown
+Dedicated Buyer Mobile App,Y,Unknown,Unknown,Unknown,Unknown
+Gate Scanner App,Y,Unknown,Unknown,Unknown,Unknown
+Guest Checkout (No Login),Y,Y,Unknown,Unknown,Unknown
+In-App Refund Workflow,Y,Unknown,Unknown,Unknown,Unknown
+Interactive Seat Map,Y,Y,Unknown,Y,Unknown
+Mandatory Photo ID Policy,Unknown,Y,Y,Y,Unknown
+Nagad Payment,Y,Y,Y,Y,Unknown
+QR Code E-Ticket,Y,Y,Y,Y,Unknown
+Ticket Transferability,Y,Y,Y,Unknown,Unknown

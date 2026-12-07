@@ -1,0 +1,12 @@
+EVALUATE
+SUMMARIZECOLUMNS(
+    'Platforms'[platform_name],
+    "Listings", [Observed Listings],
+    "Priced Events", [Priced Events],
+    "Offerings", [Ticket Offerings],
+    "Features", [Feature Assessments],
+    "Documented", [Documented Features],
+    "Unknown", [Unknown Features],
+    "Incidents", [Reported Incidents]
+)
+ORDER BY 'Platforms'[platform_name]

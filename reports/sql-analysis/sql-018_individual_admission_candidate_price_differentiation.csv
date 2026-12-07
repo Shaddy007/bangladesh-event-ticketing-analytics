@@ -1,0 +1,8 @@
+event_id,event_name,price_basis,individual_tiers,minimum_bdt,maximum_bdt,price_difference_bdt,maximum_to_minimum_ratio
+EVT_0027,X Force Presents Anuv Jain,Unknown,2,1999,3999,2000,2.00
+EVT_0024,PROJECT LADYLAND 2026,Base,7,100,1000,900,10.00
+EVT_0068,The Alchemist - ‘সুবর্ণস্রষ্টা’,Unknown,3,300,1000,700,3.33
+EVT_0055,Rishka Festival,Unknown,3,300,850,550,2.83
+EVT_0053,Cultural Fest Season 3,Unknown,2,200,500,300,2.50
+EVT_0022,"মঞ্চ নাটক ""নৃপতি"" এবং পূর্ণদৈর্ঘ্য চলচ্চিত্র ""নয়া মানুষ"" প্রদর্শনী",Base,2,100,300,200,3.00
+EVT_0014,The Story of Gitanjali,Unknown,2,850,1000,150,1.18

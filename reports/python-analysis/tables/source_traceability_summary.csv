@@ -1,0 +1,6 @@
+dataset_name,total_records,traceable_records,source_traceability_pct
+events,82,82,100.0
+incidents,23,23,100.0
+platform_features,60,60,100.0
+platforms,5,5,100.0
+ticket_tiers,106,106,100.0

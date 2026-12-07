@@ -1,0 +1,107 @@
+tier_id,event_name,tier_name,price_basis,offering_kind,price_bdt,group_observations,lower_fence_bdt,upper_fence_bdt,outlier_status
+TIER_0044,"মঞ্চ নাটক ""নৃপতি"" এবং পূর্ণদৈর্ঘ্য চলচ্চিত্র ""নয়া মানুষ"" প্রদর্শনী",সিনেমা ও নাটক,Base,Admission Bundle,300,2,,,Not evaluated
+TIER_0045,"মঞ্চ নাটক ""নৃপতি"" এবং পূর্ণদৈর্ঘ্য চলচ্চিত্র ""নয়া মানুষ"" প্রদর্শনী",স্টুডেন্ট টিকেট (both),Base,Admission Bundle,200,2,,,Not evaluated
+TIER_0093,Jashn e Sama,Khaas Mehfil,Base,Admission Scope Unconfirmed,2000,2,,,Not evaluated
+TIER_0094,Jashn e Sama,Akhri Mehfil,Base,Admission Scope Unconfirmed,2350,2,,,Not evaluated
+TIER_0034,Picture Books: Art & Crafts Pop Up,General admission,Base,Individual Admission,500,13,-125.0,875.0,Within IQR fences
+TIER_0035,Band Baja Barat,Entry Pass,Base,Individual Admission,1615,13,-125.0,875.0,Review candidate
+TIER_0042,"মঞ্চ নাটক ""নৃপতি"" এবং পূর্ণদৈর্ঘ্য চলচ্চিত্র ""নয়া মানুষ"" প্রদর্শনী",সিনেমা,Base,Individual Admission,100,13,-125.0,875.0,Within IQR fences
+TIER_0043,"মঞ্চ নাটক ""নৃপতি"" এবং পূর্ণদৈর্ঘ্য চলচ্চিত্র ""নয়া মানুষ"" প্রদর্শনী",মঞ্চ নাটক,Base,Individual Admission,300,13,-125.0,875.0,Within IQR fences
+TIER_0046,1st Jubileean National Science Festival,Registration,Base,Individual Admission,250,13,-125.0,875.0,Within IQR fences
+TIER_0091,Shaam-E-Surood,Zehnaseeb,Base,Individual Admission,1650,13,-125.0,875.0,Review candidate
+TIER_0100,PROJECT LADYLAND 2026,Centre (Rows 1-3),Base,Individual Admission,1000,13,-125.0,875.0,Review candidate
+TIER_0101,PROJECT LADYLAND 2026,Centre (Rows 4-7),Base,Individual Admission,500,13,-125.0,875.0,Within IQR fences
+TIER_0102,PROJECT LADYLAND 2026,Left & Right (Rows 1-3),Base,Individual Admission,500,13,-125.0,875.0,Within IQR fences
+TIER_0103,PROJECT LADYLAND 2026,Centre (Rows 8-15),Base,Individual Admission,300,13,-125.0,875.0,Within IQR fences
+TIER_0104,PROJECT LADYLAND 2026,Left & Right (Rows 4-15),Base,Individual Admission,300,13,-125.0,875.0,Within IQR fences
+TIER_0105,PROJECT LADYLAND 2026,Balcony Centre,Base,Individual Admission,200,13,-125.0,875.0,Within IQR fences
+TIER_0106,PROJECT LADYLAND 2026,Balcony Left & Right,Base,Individual Admission,100,13,-125.0,875.0,Within IQR fences
+TIER_0005,BREAKFAST BEATS,Premium Pass,Unknown,Admission Bundle,1444,10,-1197.75,3096.25,Within IQR fences
+TIER_0017,Let's Pause,Ticket,Unknown,Admission Bundle,1500,10,-1197.75,3096.25,Within IQR fences
+TIER_0025,8th December Jaataa Comedy Open Mic at LAP,Attendance+Drinks,Unknown,Admission Bundle,450,10,-1197.75,3096.25,Within IQR fences
+TIER_0036,Quiz Mania 2.0,Quiz Mania 2.0,Unknown,Admission Bundle,50,10,-1197.75,3096.25,Within IQR fences
+TIER_0050,Sailor Presents: বিজয়ের কুয়াশা উৎসব সিলেট ২০২৫,All Access,Unknown,Admission Bundle,250,10,-1197.75,3096.25,Within IQR fences
+TIER_0070,Beat পরোটা Rap,Entry + Drink + Breakfast,Unknown,Admission Bundle,2000,10,-1197.75,3096.25,Within IQR fences
+TIER_0071,Beat পরোটা Rap,Entry + Drink + Breakfast + Heritage Tour,Unknown,Admission Bundle,3000,10,-1197.75,3096.25,Within IQR fences
+TIER_0074,Cultural Fest Season 3,Royal Pass,Unknown,Admission Bundle,700,10,-1197.75,3096.25,Within IQR fences
+TIER_0082,Rishka Festival,"Day 1 All Access Combo (29 Nov, 2024)",Unknown,Admission Bundle,1100,10,-1197.75,3096.25,Within IQR fences
+TIER_0085,Plugged Out Session 1.0,Single,Unknown,Admission Bundle,400,10,-1197.75,3096.25,Within IQR fences
+TIER_0003,Wrath of the Underground - Edition 1,Regular Ticket,Unknown,Admission Scope Unconfirmed,430,54,-1256.25,2893.75,Within IQR fences
+TIER_0004,BREAKFAST BEATS,General Pass,Unknown,Admission Scope Unconfirmed,999,54,-1256.25,2893.75,Within IQR fences
+TIER_0006,YUKI MATSURI 2026,Early Bird,Unknown,Admission Scope Unconfirmed,300,54,-1256.25,2893.75,Within IQR fences
+TIER_0007,YUKI MATSURI 2026,Online,Unknown,Admission Scope Unconfirmed,400,54,-1256.25,2893.75,Within IQR fences
+TIER_0008,YUKI MATSURI 2026,On-Spot,Unknown,Admission Scope Unconfirmed,500,54,-1256.25,2893.75,Within IQR fences
+TIER_0009,আবার / শেষবার,Early Bird Tickets,Unknown,Admission Scope Unconfirmed,500,54,-1256.25,2893.75,Within IQR fences
+TIER_0010,আবার / শেষবার,Regular Tickets,Unknown,Admission Scope Unconfirmed,700,54,-1256.25,2893.75,Within IQR fences
+TIER_0011,Éternel – A Journey Beyond Last Suffer,Student Ticket,Unknown,Admission Scope Unconfirmed,200,54,-1256.25,2893.75,Within IQR fences
+TIER_0012,Éternel – A Journey Beyond Last Suffer,Economy Class,Unknown,Admission Scope Unconfirmed,300,54,-1256.25,2893.75,Within IQR fences
+TIER_0013,Éternel – A Journey Beyond Last Suffer,Business Class,Unknown,Admission Scope Unconfirmed,500,54,-1256.25,2893.75,Within IQR fences
+TIER_0014,Éternel – A Journey Beyond Last Suffer,First class,Unknown,Admission Scope Unconfirmed,700,54,-1256.25,2893.75,Within IQR fences
+TIER_0015,Haunted Halloween Dhaka 2024,Early bird,Unknown,Admission Scope Unconfirmed,300,54,-1256.25,2893.75,Within IQR fences
+TIER_0016,Haunted Halloween Dhaka 2024,On spot,Unknown,Admission Scope Unconfirmed,400,54,-1256.25,2893.75,Within IQR fences
+TIER_0018,ঐশ্বর্যের গান,Ticket,Unknown,Admission Scope Unconfirmed,700,54,-1256.25,2893.75,Within IQR fences
+TIER_0019,সুরে লেখা গল্প,Ticket Price,Unknown,Admission Scope Unconfirmed,1000,54,-1256.25,2893.75,Within IQR fences
+TIER_0020,MEGACON BANGLADESH 2026,Regular Ticket,Unknown,Admission Scope Unconfirmed,400,54,-1256.25,2893.75,Within IQR fences
+TIER_0022,MEGACON BANGLADESH 2026,Primum Pass,Unknown,Admission Scope Unconfirmed,1000,54,-1256.25,2893.75,Within IQR fences
+TIER_0024,8th December Jaataa Comedy Open Mic at LAP,General,Unknown,Admission Scope Unconfirmed,200,54,-1256.25,2893.75,Within IQR fences
+TIER_0026,A Day at Hogwarts-Dhaka 2025,Online Ticket,Unknown,Admission Scope Unconfirmed,300,54,-1256.25,2893.75,Within IQR fences
+TIER_0027,A Day at Hogwarts-Dhaka 2025,On-Spot Ticket,Unknown,Admission Scope Unconfirmed,400,54,-1256.25,2893.75,Within IQR fences
+TIER_0028,Whispers of the Heart,Unspecified (BDT 500),Unknown,Admission Scope Unconfirmed,500,54,-1256.25,2893.75,Within IQR fences
+TIER_0029,Whispers of the Heart,Unspecified (BDT 300),Unknown,Admission Scope Unconfirmed,300,54,-1256.25,2893.75,Within IQR fences
+TIER_0030,Whispers of the Heart,Unspecified (BDT 200),Unknown,Admission Scope Unconfirmed,200,54,-1256.25,2893.75,Within IQR fences
+TIER_0031,Whispers of the Heart,Student Price,Unknown,Admission Scope Unconfirmed,120,54,-1256.25,2893.75,Within IQR fences
+TIER_0037,Khar 14,Standing Pass,Unknown,Admission Scope Unconfirmed,300,54,-1256.25,2893.75,Within IQR fences
+TIER_0038,Khar 14,Gallery Pass,Unknown,Admission Scope Unconfirmed,500,54,-1256.25,2893.75,Within IQR fences
+TIER_0039,Khar 14,Seating Pass,Unknown,Admission Scope Unconfirmed,700,54,-1256.25,2893.75,Within IQR fences
+TIER_0040,Cafe de Volte,General Pass,Unknown,Admission Scope Unconfirmed,300,54,-1256.25,2893.75,Within IQR fences
+TIER_0041,Cafe de Volte,Front Row Pass,Unknown,Admission Scope Unconfirmed,500,54,-1256.25,2893.75,Within IQR fences
+TIER_0047,Here I M 2025,Event Registration,Unknown,Admission Scope Unconfirmed,300,54,-1256.25,2893.75,Within IQR fences
+TIER_0049,Jiboner Jonno Gaan - জীবনের জন্য গান,Unspecified (BDT 250),Unknown,Admission Scope Unconfirmed,250,54,-1256.25,2893.75,Within IQR fences
+TIER_0051,New Years Eve Celebration,Special Deal,Unknown,Admission Scope Unconfirmed,7000,54,-1256.25,2893.75,Review candidate
+TIER_0052,New Years Eve Celebration,Early Bird,Unknown,Admission Scope Unconfirmed,10000,54,-1256.25,2893.75,Review candidate
+TIER_0053,New Years Eve Celebration,Regular,Unknown,Admission Scope Unconfirmed,12000,54,-1256.25,2893.75,Review candidate
+TIER_0054,New Years Eve Celebration,Gate Entry,Unknown,Admission Scope Unconfirmed,15000,54,-1256.25,2893.75,Review candidate
+TIER_0055,FULL MOON OCTOBER AFTER,Wave 2,Unknown,Admission Scope Unconfirmed,4000,54,-1256.25,2893.75,Review candidate
+TIER_0056,FULL MOON OCTOBER AFTER,Wave 3,Unknown,Admission Scope Unconfirmed,5000,54,-1256.25,2893.75,Review candidate
+TIER_0057,FULL MOON OCTOBER AFTER,Gate,Unknown,Admission Scope Unconfirmed,6000,54,-1256.25,2893.75,Review candidate
+TIER_0058,FULL MOON AUGUST 28,Wave 1,Unknown,Admission Scope Unconfirmed,3000,54,-1256.25,2893.75,Review candidate
+TIER_0059,FULL MOON AUGUST 28,Wave 2,Unknown,Admission Scope Unconfirmed,4000,54,-1256.25,2893.75,Review candidate
+TIER_0060,FULL MOON AUGUST 28,Wave 3,Unknown,Admission Scope Unconfirmed,5000,54,-1256.25,2893.75,Review candidate
+TIER_0061,FULL MOON AUGUST 28,Gate Entry,Unknown,Admission Scope Unconfirmed,6000,54,-1256.25,2893.75,Review candidate
+TIER_0065,Dhaka POP & Cosplay Festival 2024,Pre-event (Nov-Dec 2023),Unknown,Admission Scope Unconfirmed,200,54,-1256.25,2893.75,Within IQR fences
+TIER_0066,Dhaka POP & Cosplay Festival 2024,Pre-event (Jan-Feb 2024),Unknown,Admission Scope Unconfirmed,300,54,-1256.25,2893.75,Within IQR fences
+TIER_0068,AnimeCon Dhaka presents Yuki Matsuri - 金 2024,Online presale,Unknown,Admission Scope Unconfirmed,300,54,-1256.25,2893.75,Within IQR fences
+TIER_0069,AnimeCon Dhaka presents Yuki Matsuri - 金 2024,On spot,Unknown,Admission Scope Unconfirmed,400,54,-1256.25,2893.75,Within IQR fences
+TIER_0077,Red Carpet Countdown,VIP,Unknown,Admission Scope Unconfirmed,11990,54,-1256.25,2893.75,Review candidate
+TIER_0078,Red Carpet Countdown,VVIP,Unknown,Admission Scope Unconfirmed,14990,54,-1256.25,2893.75,Review candidate
+TIER_0087,SHAKRAIN FESTIVAL 1430 The New Dhaka Celebration,Pre Sale,Unknown,Admission Scope Unconfirmed,500,54,-1256.25,2893.75,Within IQR fences
+TIER_0088,Airtel Popup Concert,Free Registration,Unknown,Admission Scope Unconfirmed,0,54,-1256.25,2893.75,Within IQR fences
+TIER_0090,Once Upon A Time In Chittagong,Unspecified (BDT 250),Unknown,Admission Scope Unconfirmed,250,54,-1256.25,2893.75,Within IQR fences
+TIER_0092,Jashn e Sama,Pehli Mehfil,Unknown,Admission Scope Unconfirmed,1450,54,-1256.25,2893.75,Within IQR fences
+TIER_0097,Honda Nation Bangladesh,Unspecified (BDT 200),Unknown,Admission Scope Unconfirmed,200,54,-1256.25,2893.75,Within IQR fences
+TIER_0098,23rd November Jaataa Comedy Open Mic at Food Loft,Unspecified (BDT 250),Unknown,Admission Scope Unconfirmed,250,54,-1256.25,2893.75,Within IQR fences
+TIER_0001,Shuttle Battle Championship - Season 2,Single,Unknown,Competition or Registration,430,5,325.0,605.0,Within IQR fences
+TIER_0002,Shuttle Battle Championship - Season 2,Double,Unknown,Competition or Registration,850,5,325.0,605.0,Review candidate
+TIER_0023,MEGACON BANGLADESH 2026,MegaCon Bayblade Championship,Unknown,Competition or Registration,500,5,325.0,605.0,Within IQR fences
+TIER_0048,Hyper Ninja Warrior Challenge - 2026,Registration,Unknown,Competition or Registration,500,5,325.0,605.0,Within IQR fences
+TIER_0084,Mobile Mania 2024,Visitor Registration,Unknown,Competition or Registration,150,5,325.0,605.0,Review candidate
+TIER_0021,MEGACON BANGLADESH 2026,Buy 1 Get 1,Unknown,Group or Promotional Bundle,400,3,,,Not evaluated
+TIER_0076,Red Carpet Countdown,Couple Access,Unknown,Group or Promotional Bundle,6490,3,,,Not evaluated
+TIER_0086,Plugged Out Session 1.0,Couple,Unknown,Group or Promotional Bundle,700,3,,,Not evaluated
+TIER_0032,X Force Presents Anuv Jain,General,Unknown,Individual Admission,1999,15,-687.5,2012.5,Within IQR fences
+TIER_0033,X Force Presents Anuv Jain,Front Row,Unknown,Individual Admission,3999,15,-687.5,2012.5,Review candidate
+TIER_0062,The Alchemist - ‘সুবর্ণস্রষ্টা’,Unspecified (BDT 300),Unknown,Individual Admission,300,15,-687.5,2012.5,Within IQR fences
+TIER_0063,The Alchemist - ‘সুবর্ণস্রষ্টা’,Unspecified (BDT 500),Unknown,Individual Admission,500,15,-687.5,2012.5,Within IQR fences
+TIER_0064,The Alchemist - ‘সুবর্ণস্রষ্টা’,Unspecified (BDT 1000),Unknown,Individual Admission,1000,15,-687.5,2012.5,Within IQR fences
+TIER_0067,Dhaka POP & Cosplay Festival 2024,On-Spot Ticket,Unknown,Individual Admission,350,15,-687.5,2012.5,Within IQR fences
+TIER_0072,Cultural Fest Season 3,Classic Pass,Unknown,Individual Admission,200,15,-687.5,2012.5,Within IQR fences
+TIER_0073,Cultural Fest Season 3,Elite Pass,Unknown,Individual Admission,500,15,-687.5,2012.5,Within IQR fences
+TIER_0075,Red Carpet Countdown,Solo Star,Unknown,Individual Admission,3490,15,-687.5,2012.5,Review candidate
+TIER_0079,Rishka Festival,"Day 1 - 29 Nov, 2024",Unknown,Individual Admission,300,15,-687.5,2012.5,Within IQR fences
+TIER_0080,Rishka Festival,"Day 1 + Monpura (29 Nov, 2024)",Unknown,Individual Admission,600,15,-687.5,2012.5,Within IQR fences
+TIER_0081,Rishka Festival,"Day 1 + Joler Gaan (29 Nov, 2024)",Unknown,Individual Admission,850,15,-687.5,2012.5,Within IQR fences
+TIER_0089,Radio Carnival 7 Years Celebration Powered By Cell Cure Aesthetic & Laser,One Endless Beat,Unknown,Individual Admission,0,15,-687.5,2012.5,Within IQR fences
+TIER_0095,The Story of Gitanjali,General Admission,Unknown,Individual Admission,1000,15,-687.5,2012.5,Within IQR fences
+TIER_0096,The Story of Gitanjali,Students,Unknown,Individual Admission,850,15,-687.5,2012.5,Within IQR fences
+TIER_0083,Rishka Festival,"Rickshaw Painting (Workshop - 29 Nov, 2024)",Unknown,Workshop or Activity,750,2,,,Not evaluated
+TIER_0099,Paint and Matcha,Per Canvas,Unknown,Workshop or Activity,1600,2,,,Not evaluated

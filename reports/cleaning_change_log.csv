@@ -1,0 +1,3 @@
+dataset,column,operation,changed_cells
+events.csv,event_name,Unicode NFC and outer whitespace normalization,1
+events.csv,venue,Unicode NFC and outer whitespace normalization,1

@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-12-07T17:30:46.973790+00:00",
+  "status": "PASS",
+  "input_events": 82,
+  "output_events": 82,
+  "records_removed": 0,
+  "unique_platforms": 5,
+  "unique_cities": 5,
+  "standardized_city_rows": 0,
+  "event_status_counts": {
+    "Unknown": 81,
+    "Cancelled": 1
+  },
+  "category_counts": {
+    "Festival": 23,
+    "Concert": 23,
+    "Theater & Culture": 13,
+    "Other": 9,
+    "Sports": 7,
+    "Tech & Business": 5,
+    "Comedy": 2
+  },
+  "year_counts": {
+    "2023": 1,
+    "2024": 18,
+    "2025": 21,
+    "2026": 42
+  },
+  "date_review_required": 1,
+  "venue_review_required": 1,
+  "platform_review_required": 2,
+  "duplicate_review_required": 0,
+  "total_events_requiring_review": 4,
+  "event_groups_assigned": 0,
+  "audit_decisions_processed": 7,
+  "source_content_reverified": false
+}

@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-12-07T14:59:36.200364+00:00",
+  "status": "PASS",
+  "scope": "Local ticket-tier ingestion",
+  "live_source_verification_performed": false,
+  "batch_files": [
+    "price_batch_006.csv",
+    "price_batch_007.csv",
+    "price_batch_008.csv",
+    "price_batch_009.csv"
+  ],
+  "input_price_observations": 106,
+  "total_ticket_tiers": 106,
+  "total_events": 82,
+  "events_with_prices": 49,
+  "events_without_prices": 33,
+  "pricing_coverage_pct": 59.76,
+  "platform_coverage": {
+    "Quicket": {
+      "events": 28,
+      "events_with_prices": 24,
+      "coverage_pct": 85.71,
+      "ticket_tiers": 57
+    },
+    "Shohoz": {
+      "events": 4,
+      "events_with_prices": 2,
+      "coverage_pct": 50.0,
+      "ticket_tiers": 2
+    },
+    "Ticket Tomorrow": {
+      "events": 16,
+      "events_with_prices": 5,
+      "coverage_pct": 31.25,
+      "ticket_tiers": 8
+    },
+    "Tickify": {
+      "events": 31,
+      "events_with_prices": 16,
+      "coverage_pct": 51.61,
+      "ticket_tiers": 37
+    },
+    "Tickyto": {
+      "events": 3,
+      "events_with_prices": 2,
+      "coverage_pct": 66.67,
+      "ticket_tiers": 2
+    }
+  }
+}

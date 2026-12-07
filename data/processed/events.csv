@@ -1,0 +1,83 @@
+event_id,platform_id,event_group_id,event_name,category,city,venue,event_date,event_status,date_collected,source_id
+EVT_0001,PLT_0001,,MEGACON BANGLADESH 2026,Festival,Dhaka,International School Dhaka (ISD),2026-12-25,Unknown,2026-12-07,SRC_0006
+EVT_0002,PLT_0001,,8th December Jaataa Comedy Open Mic at LAP,Comedy,Dhaka,Lapostrophe,2026-12-08,Unknown,2026-12-07,SRC_0007
+EVT_0003,PLT_0001,,A Day at Hogwarts-Dhaka 2025,Festival,Dhaka,Jamuna Future Park,2025-08-22,Unknown,2026-12-07,SRC_0008
+EVT_0004,PLT_0001,,Horror Folklore Fest Dhaka 2025,Festival,Dhaka,Tokyo Square,2025-11-28,Unknown,2026-12-07,SRC_0009
+EVT_0005,PLT_0002,,Picture Books: Art & Crafts Pop Up,Theater & Culture,Dhaka,"All Community Club, Rooftop",2026-12-09,Unknown,2026-12-07,SRC_0010
+EVT_0006,PLT_0002,,Band Baja Barat,Other,Chattogram,"Sky Dine Lounge, Shopping Bag (Level - 3)",2026-12-09,Unknown,2026-12-07,SRC_0011
+EVT_0007,PLT_0003,,Radio Carnival 7 Years Celebration Powered By Cell Cure Aesthetic & Laser,Other,Dhaka,"Guide House Auditorium, New Baily Road",2026-12-25,Unknown,2026-12-07,SRC_0012
+EVT_0008,PLT_0003,,Quiz Mania 2.0,Other,Dhaka,American International University - Bangladesh (AIUB),2026-12-13,Unknown,2026-12-07,SRC_0013
+EVT_0009,PLT_0003,,Run for Dhaka 2025,Sports,Dhaka,Hatirjheel Amphitheatre,2025-06-13,Unknown,2026-12-07,SRC_0014
+EVT_0010,PLT_0003,,Once Upon A Time In Chittagong,Concert,Chattogram,Zilla Shilpokola Academy Auditorium,2025-06-20,Unknown,2026-12-07,SRC_0015
+EVT_0011,PLT_0003,,Nobanno Utsob 1431 Presents Madness Of Music,Concert,Dhaka,Banani Bidyaniketon School & College,2024-12-15,Unknown,2026-12-07,SRC_0016
+EVT_0012,PLT_0001,,Khar 14,Sports,Dhaka,Australian International School,2026-12-18,Unknown,2026-12-07,SRC_0017
+EVT_0013,PLT_0001,,Cafe de Volte,Theater & Culture,Dhaka,"Studio Theater Hall, Bangladesh Shilpakala Academy",2026-12-07,Unknown,2026-12-07,SRC_0018
+EVT_0014,PLT_0001,,The Story of Gitanjali,Theater & Culture,Dhaka,Batighar Art Space,2026-12-04,Unknown,2026-12-07,SRC_0019
+EVT_0015,PLT_0001,,Honda Nation Bangladesh,Other,Dhaka,ICCB Hall 1,2026-12-04,Unknown,2026-12-07,SRC_0020
+EVT_0016,PLT_0001,,23rd November Jaataa Comedy Open Mic at Food Loft,Comedy,Dhaka,Food Loft,2026-11-23,Unknown,2026-12-07,SRC_0021
+EVT_0017,PLT_0001,,Cafe de Volte,Theater & Culture,Dhaka,Jatra Biroti,2026-11-20,Unknown,2026-12-07,SRC_0022
+EVT_0018,PLT_0001,,Paint and Matcha,Theater & Culture,Dhaka,"Da One Cafe, Gulshan-2",2026-11-20,Unknown,2026-12-07,SRC_0023
+EVT_0019,PLT_0002,,Mastercard presents Rise Above All 10x Powered By MTB,Tech & Business,Dhaka,KIB Complex,2026-11-27,Unknown,2026-12-07,SRC_0024
+EVT_0020,PLT_0002,,Dhaka Socials – The Autumn Fest 2026,Festival,Dhaka,Gulshan Shooting Club,2026-10-31,Unknown,2026-12-07,SRC_0025
+EVT_0021,PLT_0002,,ART DHAKA,Theater & Culture,Dhaka,"Aloki Limited, 211 Tejgaon Link Road",2026-11-06,Unknown,2026-12-07,SRC_0026
+EVT_0022,PLT_0002,,"মঞ্চ নাটক ""নৃপতি"" এবং পূর্ণদৈর্ঘ্য চলচ্চিত্র ""নয়া মানুষ"" প্রদর্শনী",Theater & Culture,Dhaka,"জাতীয় নাট্যশালা, বাংলাদেশ শিল্পকলা একাডেমি",2026-12-07,Unknown,2026-12-07,SRC_0027
+EVT_0023,PLT_0002,,1st Jubileean National Science Festival,Tech & Business,Dhaka,Kishori Lal Jubilee School & College,2026-12-11,Unknown,2026-12-07,SRC_0028
+EVT_0024,PLT_0002,,PROJECT LADYLAND 2026,Theater & Culture,Dhaka,"Main Auditorium, Bangladesh Shilpakala Academy",2026-12-11,Unknown,2026-12-07,SRC_0029
+EVT_0025,PLT_0003,,The Escape Room,Concert,Dhaka,,2026-11-05,Unknown,2026-12-07,SRC_0030
+EVT_0026,PLT_0003,,X-Force Presents : Back in Balance,Other,Dhaka,Chayabithi Riverview Resort,2026-11-06,Unknown,2026-12-07,SRC_0031
+EVT_0027,PLT_0003,,X Force Presents Anuv Jain,Concert,Dhaka,"Courtside, Madani Avenue",2025-12-12,Cancelled,2026-12-07,SRC_0032
+EVT_0028,PLT_0003,,Paragon Catering Wedding Carnival,Festival,Dhaka,Gulshan Shooting Club,2026-11-04,Unknown,2026-12-07,SRC_0034
+EVT_0029,PLT_0001,,New Year Celebration with Savanna,Festival,Gopalganj,"Savanna Eco Resort, Gopalganj",2023-12-31,Unknown,2026-12-07,SRC_0035
+EVT_0030,PLT_0001,,Dhaka POP & Cosplay Festival 2024,Festival,Dhaka,Mirpur Convention Center,2024-02-17,Unknown,2026-12-07,SRC_0036
+EVT_0031,PLT_0001,,Whispers of the Heart,Theater & Culture,Chattogram,Theater Institute Chittagong,2025-12-07,Unknown,2026-12-07,SRC_0037
+EVT_0032,PLT_0002,,Plugged Out Session 1.0,Concert,Dhaka,"X Bite Restaurant, Hatirjheel Exit to Moghbazar",2024-11-07,Unknown,2026-12-07,SRC_0038
+EVT_0033,PLT_0002,,Red Carpet Countdown,Festival,Dhaka,"Grand Ball Room, Radisson Blu Dhaka Water Garden",2024-12-31,Unknown,2026-12-07,SRC_0039
+EVT_0034,PLT_0002,,Mobile Mania 2024,Sports,Dhaka,"Hall 2, ICCB",2024-07-12,Unknown,2026-12-07,SRC_0040
+EVT_0035,PLT_0002,,BPL 2025 Music Festival - Chattogram,Concert,Chattogram,M. A. Aziz Stadium,2024-12-28,Unknown,2026-12-07,SRC_0041
+EVT_0036,PLT_0002,,Acoustic Session,Concert,Dhaka,Dhaka Residential Model College - Auditorium,2024-11-08,Unknown,2026-12-07,SRC_0042
+EVT_0037,PLT_0002,,Arka Fashion Week Summer '24,Festival,Dhaka,"Aloki Convention Centre, Tejgaon",2024-06-13,Unknown,2026-12-07,SRC_0043
+EVT_0038,PLT_0002,,12th ISTARC Science and Technology Festival,Tech & Business,Dhaka,"Ideal School and College, Motijheel",2024-11-14,Unknown,2026-12-07,SRC_0044
+EVT_0039,PLT_0003,,oraimo SpaceBuds Z Presents Magical Night 2.0 Powered By foodi,Concert,Dhaka,Bangladesh Army Stadium,2024-11-29,Unknown,2026-12-07,SRC_0045
+EVT_0040,PLT_0003,,Let’s Vibe presents BUP Marketing Night,Other,Dhaka,Hotel Intercontinental,2025-06-28,Unknown,2026-12-07,SRC_0046
+EVT_0041,PLT_0003,,Tribute to Originals | MJ x Warfaze,Concert,Dhaka,Bangladesh China Conference Centre,2026-07-02,Unknown,2026-12-07,SRC_0047
+EVT_0042,PLT_0005,,Here I M 2025,Theater & Culture,Dhaka,"KIB Complex Auditorium, Khamarbari",2025-10-24,Unknown,2026-12-07,SRC_0048
+EVT_0043,PLT_0005,,Hyper Ninja Warrior Challenge - 2026,Sports,Dhaka,"Wonderland Amusement Park, UIU Road, Satarkul",2026-01-02,Unknown,2026-12-07,SRC_0049
+EVT_0044,PLT_0005,,Mr. Chattogram Open Bodybuilding Competition 2025,Sports,Chattogram,Institution of Engineers,2025-11-21,Unknown,2026-12-07,SRC_0050
+EVT_0045,PLT_0004,,Sailor Presents: বিজয়ের কুয়াশা উৎসব সিলেট ২০২৫,Festival,Sylhet,Army IBA Field,2025-12-16,Unknown,2026-12-07,SRC_0051
+EVT_0046,PLT_0004,,Jiboner Jonno Gaan - জীবনের জন্য গান,Concert,Dhaka,Jagannath University Science Faculty Field,2025-11-23,Unknown,2026-12-07,SRC_0052
+EVT_0047,PLT_0004,,( MEET & GREET) Ali Azmat & Nagarbaul James Live in Dhaka,Concert,Dhaka,UNITED CONVENTION CENTER,2025-11-14,Unknown,2026-12-07,SRC_0053
+EVT_0048,PLT_0001,,SHAKRAIN FESTIVAL 1430 The New Dhaka Celebration,Festival,Dhaka,Jamuna Future Park Rooftop,2024-01-26,Unknown,2026-12-07,SRC_0054
+EVT_0049,PLT_0001,,AnimeCon Dhaka presents Yuki Matsuri - 金 2024,Festival,Dhaka,Tokyo Square Convention Center,2024-11-29,Unknown,2026-12-07,SRC_0055
+EVT_0050,PLT_0001,,K-Pop Fancy Fest Dhaka 2024,Festival,Dhaka,Tokyo Square Convention Center,2024-12-20,Unknown,2026-12-07,SRC_0056
+EVT_0051,PLT_0001,,Beat পরোটা Rap,Concert,Dhaka,Beauty Boarding,2025-10-11,Unknown,2026-12-07,SRC_0057
+EVT_0052,PLT_0002,,Pop Up Dhaka,Festival,Dhaka,"Sheraton Hotel, Banani",2025-05-28,Unknown,2026-12-07,SRC_0058
+EVT_0053,PLT_0002,,Cultural Fest Season 3,Festival,Dhaka,Aloki,2025-10-31,Unknown,2026-12-07,SRC_0059
+EVT_0054,PLT_0002,,Airtel Popup Concert,Concert,Dhaka,"Attention Network, Dhaka Trade Centre",2025-06-20,Unknown,2026-12-07,SRC_0060
+EVT_0055,PLT_0002,,Rishka Festival,Festival,Dhaka,"Aloki, 211 Gulshan-Tejgaon Link Road",2024-11-29,Unknown,2026-12-07,SRC_0061
+EVT_0056,PLT_0002,,Rise Up by Deep In Dhaka,Other,Dhaka,"Players Club, Jamuna Future Park",2024-09-12,Unknown,2026-12-07,SRC_0062
+EVT_0057,PLT_0002,,KHARNIVAL,Sports,Dhaka,Australian International School,2025-12-19,Unknown,2026-12-07,SRC_0063
+EVT_0058,PLT_0002,,Dhaka Melancholy,Concert,Dhaka,Hatirjheel Amphitheatre,2024-07-12,Unknown,2026-12-07,SRC_0064
+EVT_0059,PLT_0002,,Dhaka Socials: The Autumn Fest 2025,Festival,Dhaka,Aloki,2025-09-12,Unknown,2026-12-07,SRC_0065
+EVT_0060,PLT_0002,,Midwinter Masquerade - Winter Pop Fest,Festival,Dhaka,Aloki Convention Center,2025-12-18,Unknown,2026-12-07,SRC_0066
+EVT_0061,PLT_0002,,Jashn e Sama,Concert,Chattogram,"Galleria, Ambience Banquet Hall",2026-12-24,Unknown,2026-12-07,SRC_0067
+EVT_0062,PLT_0002,,Shaam-E-Surood,Festival,Chattogram,Sea Mermaid Restaurant,2026-12-22,Unknown,2026-12-07,SRC_0068
+EVT_0063,PLT_0001,,New Years Eve Celebration,Festival,Cox's Bazar,Mermaid Beach Resort,2026-12-31,Unknown,2026-12-07,SRC_0069
+EVT_0064,PLT_0001,,FULL MOON OCTOBER AFTER,Concert,Cox's Bazar,Mermaid Beach Resort,2026-10-23,Unknown,2026-12-07,SRC_0070
+EVT_0065,PLT_0001,,FULL MOON AUGUST 28,Concert,Cox's Bazar,Mermaid Beach Resort,2026-08-28,Unknown,2026-12-07,SRC_0071
+EVT_0066,PLT_0002,,BPL 2025 Music Festival - Sylhet,Concert,Sylhet,Sylhet District Stadium,2024-12-25,Unknown,2026-12-07,SRC_0072
+EVT_0067,PLT_0002,,Lens-e-Uthsob 2.0: National Photography Contest & Exhibition,Theater & Culture,Chattogram,East Delta University,2026-10-06,Unknown,2026-12-07,SRC_0073
+EVT_0068,PLT_0003,,The Alchemist - ‘সুবর্ণস্রষ্টা’,Theater & Culture,Dhaka,"Experimental Theatre Hall, Bangladesh Shilpakala Academy",2026-09-17,Unknown,2026-12-07,SRC_0074
+EVT_0069,PLT_0003,,THE SWEAT BOX PRESENTS: CONCRETE FREQUENCY,Concert,Dhaka,,2026-10-15,Unknown,2026-12-07,SRC_0075
+EVT_0070,PLT_0003,,Coffee with Maestros | Season 03,Tech & Business,Dhaka,"Army Institute of Business Administration, Savar",2026-10-12,Unknown,2026-12-07,SRC_0076
+EVT_0071,PLT_0003,,X force Presents FanFest Vol. 2.0 Powered By Shah Cement Co-Powered By Ecoflow,Festival,Dhaka,Banani Puja Field,2026-07-14,Unknown,2026-12-07,SRC_0077
+EVT_0072,PLT_0005,,Annual HR Conference 2026,Tech & Business,Dhaka,Radisson Blu Water Garden Hotel,2026-10-09,Unknown,2026-12-07,SRC_0078
+EVT_0073,PLT_0001,,Shuttle Battle Championship - Season 2,Sports,Dhaka,Lalmatia C Block Jam-E Mosjid Field,2026-12-25,Unknown,2026-12-07,SRC_0079
+EVT_0074,PLT_0001,,Wrath of the Underground - Edition 1,Concert,Dhaka,"Bangladesh National Library Auditorium, Agargaon",2026-12-11,Unknown,2026-12-07,SRC_0080
+EVT_0075,PLT_0001,,BREAKFAST BEATS,Other,Dhaka,Jatra Biroti,2026-12-11,Unknown,2026-12-07,SRC_0081
+EVT_0076,PLT_0001,,YUKI MATSURI 2026,Festival,Dhaka,Tokyo Square Convention Center And British Council hub,2026-11-20,Unknown,2026-12-07,SRC_0082
+EVT_0077,PLT_0001,,আবার / শেষবার,Concert,Dhaka,National Library Auditorium,2025-02-07,Unknown,2026-12-07,SRC_0083
+EVT_0078,PLT_0001,,Éternel – A Journey Beyond Last Suffer,Theater & Culture,Dhaka,"National Drama Theatre, Bangladesh Shilpakala Academy",2025-09-24,Unknown,2026-12-07,SRC_0084
+EVT_0079,PLT_0001,,Haunted Halloween Dhaka 2024,Festival,Dhaka,Tokyo Square Convention Center,2024-10-26,Unknown,2026-12-07,SRC_0085
+EVT_0080,PLT_0002,,Let's Pause,Other,Dhaka,"Platinum Grand, Banani",2026-09-25,Unknown,2026-12-07,SRC_0086
+EVT_0081,PLT_0002,,ঐশ্বর্যের গান,Concert,Dhaka,"Platinum Grand, Banani",2026-10-19,Unknown,2026-12-07,SRC_0087
+EVT_0082,PLT_0002,,সুরে লেখা গল্প,Concert,Dhaka,"Platinum Grand, Banani",2026-09-11,Unknown,2026-12-07,SRC_0088

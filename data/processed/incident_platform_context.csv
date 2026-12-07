@@ -1,0 +1,24 @@
+incident_id,reported_platform,registered_platform_id,platform_role,reported_on,incident_date,verification_status,source_url
+INC001,Unknown,,Platform association not established,2022-02-18,2022-02-18,Reported,https://www.dhakatribune.com/sport/cricket/287336/bpl-t20-final-tickets-in-black-market
+INC002,Unknown,,Platform association not established,2023-06-05,2023-06-01,Reported,https://d11.thedailystar.net/opinion/views/news/inside-chaotic-anuv-jain-concert-what-concertgoers-and-organisers-have-say
+INC003,Unknown,,Platform association not established,2024-03-01,2024-03-01,Reported,https://www.thedailystar.net/sports/cricket/news/where-did-the-tickets-go-3556581
+INC004,Ticket Tomorrow,PLT_0003,Named in research; responsibility must not be inferred,2024-10-24,,Confirmed,https://www.thedailystar.net/entertainment/music/news/atif-aslam-concert-tickets-sell-out-despite-data-breach-venue-fixed-army-stadium-3735311
+INC005,Unknown,,Platform association not established,2024-12-30,2024-12-30,Reported,https://www.dhakatribune.com/sport/cricket/369480/spectators-vandalize-mirpur-stadium-gate-over-bpl
+INC006,Unknown,,Platform association not established,2025-01-03,2025-01-02,Reported,https://www.daily-sun.com/printversion/details/784999
+INC007,Tickify,PLT_0002,Named in research; responsibility must not be inferred,2025-05-24,2025-05-24,Reported,https://www.thedailystar.net/sports/football/news/suspected-cyber-attack-tickify-bff-apologise-singapore-match-ticket-fiasco-3902536
+INC008,Get Set Rock,,Named in research; responsibility must not be inferred,2025-12-10,,Alleged,https://bdnews24.com/entertainment/83a7f04a2134
+INC009,Unknown,,Platform association not established,2025-12-10,,Alleged,https://bdnews24.com/entertainment/83a7f04a2134
+INC010,Unknown,,Platform association not established,2025-12-10,,Alleged,https://bdnews24.com/entertainment/83a7f04a2134
+INC011,Unknown,,Platform association not established,2025-12-10,2025-11-25,Reported,https://bdnews24.com/entertainment/83a7f04a2134
+INC012,Chologhuri,,Named in research; responsibility must not be inferred,2025-12-15,,Alleged,https://observerbd.com/news/558265
+INC013,Unknown,,Platform association not established,2026-06-25,2026-06-25,Confirmed,https://observerbd.com/news/580879
+INC014,GetMyTicket.live,,Official ticketing partner; allegations concern third-party activity,2026-07-18,,Alleged,https://unb.com.bd/category/Bangladesh/man-held-over-atif-islams-concert-ticket-fraudulence-in-dhaka/190907
+INC015,Unknown,,Platform association not established,2026-11-11,,Confirmed,https://www.daily-sun.com/entertainment/908578
+INC016,Unknown,,Platform association not established,2024-10-18,,Confirmed,https://online-d11.thedailystar.net/entertainment/music/news/dhaka-retro-concert-postponed-3730551
+INC017,Unknown,,Platform association not established,2024-07-24,,Reported,https://www.thedailystar.net/entertainment/music/news/rahat-fateh-ali-concert-dhaka-postponed-3661101
+INC018,Unknown,,Platform association not established,2024-07-26,2024-07-26,Confirmed,https://rtvonline.com/english/entertainment/15723
+INC019,Unknown,,Platform association not established,2024-09-30,2024-09-28,Reported,https://images.dawn.com/news/1192796
+INC020,Ticket Tomorrow,PLT_0003,Named in research; responsibility must not be inferred,2024-11-30,2024-11-29,Reported,https://www.unb.com.bd/category/special/magical-night-20-atif-aslam-a-musical-spectacle-marred-by-mismanagement/148044
+INC021,Unknown,,Platform association not established,2025-02-07,2025-02-07,Reported,https://www.tbsnews.net/bangla/%E0%A6%96%E0%A7%87%E0%A6%B2%E0%A6%BE/news-details-309206
+INC022,Unknown,,Platform association not established,2026-05-01,,Reported,https://www.thedailystar.net/culture/music/news/new-date-announced-tri-nation-indie-fest-concert-4165371
+INC023,Unknown,,Platform association not established,2026-11-07,,Reported,https://www.observerbd.com/news/604522

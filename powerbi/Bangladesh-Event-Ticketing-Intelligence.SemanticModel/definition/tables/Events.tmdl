@@ -1,0 +1,131 @@
+table Events
+	lineageTag: 96978555-2266-5e12-a04c-11b53d42cc08
+
+	column event_id
+		dataType: string
+		isKey
+		lineageTag: 5dc67ceb-0067-5d3e-984a-9256ae1fe89a
+		summarizeBy: none
+		sourceColumn: event_id
+
+	column platform_id
+		dataType: string
+		lineageTag: 01de7d55-dcc7-5b96-a938-f4be392872d8
+		summarizeBy: none
+		sourceColumn: platform_id
+
+	column event_group_id
+		dataType: string
+		lineageTag: 94f24176-d88d-594e-840d-59b79d9a4d3c
+		summarizeBy: none
+		sourceColumn: event_group_id
+
+	column event_name
+		dataType: string
+		lineageTag: a973b6d8-ba02-55ba-943a-a0165ab1f707
+		summarizeBy: none
+		sourceColumn: event_name
+
+	column category
+		dataType: string
+		lineageTag: dffeed4c-1ad2-573c-beca-ac83de55f4d8
+		summarizeBy: none
+		sourceColumn: category
+
+	column city
+		dataType: string
+		lineageTag: 84e52ee4-a2a2-5b90-a812-09f5fff2fe26
+		summarizeBy: none
+		sourceColumn: city
+
+	column venue
+		dataType: string
+		lineageTag: 1957a62a-fff3-5b46-80f2-2b15a348c9a6
+		summarizeBy: none
+		sourceColumn: venue
+
+	column event_date
+		dataType: dateTime
+		formatString: yyyy-MM-dd
+		lineageTag: c7bf02de-8907-58f1-9539-ef63de5a6ff6
+		summarizeBy: none
+		sourceColumn: event_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column event_status
+		dataType: string
+		lineageTag: 3632d4b5-0d50-544d-a07f-5e3e3208f5d7
+		summarizeBy: none
+		sourceColumn: event_status
+
+	column date_collected
+		dataType: dateTime
+		formatString: yyyy-MM-dd
+		lineageTag: 702b61a7-2f05-5056-a0f0-e70e5707f6a9
+		summarizeBy: none
+		sourceColumn: date_collected
+
+		variation Variation
+			isDefault
+			relationship: 07c6b20c-dd8b-407d-8947-8b15c6fdc3b8
+			defaultHierarchy: LocalDateTable_19298178-51a7-4856-aa1d-a05500864ecc.'Date Hierarchy'
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column source_id
+		dataType: string
+		lineageTag: 1d4ce942-520e-5aeb-811e-692f6ed11b87
+		summarizeBy: none
+		sourceColumn: source_id
+
+	column date_review_required
+		dataType: string
+		lineageTag: 4eb095ef-c117-5a02-8cb6-ca7b4020cdd7
+		summarizeBy: none
+		sourceColumn: date_review_required
+
+	column venue_review_required
+		dataType: string
+		lineageTag: 1ab0a3e9-b15a-5bb1-9651-96c654746a2c
+		summarizeBy: none
+		sourceColumn: venue_review_required
+
+	column platform_review_required
+		dataType: string
+		lineageTag: 2e8765c1-345c-56f0-8a61-0b5ec400ff1d
+		summarizeBy: none
+		sourceColumn: platform_review_required
+
+	column duplicate_review_required
+		dataType: string
+		lineageTag: 71f85154-44a5-5ab2-b0b3-5d6cd82036b0
+		summarizeBy: none
+		sourceColumn: duplicate_review_required
+
+	column review_required
+		dataType: string
+		lineageTag: 368994f4-d2a7-5dac-8b0a-625f9b82d82e
+		summarizeBy: none
+		sourceColumn: review_required
+
+	column source_url
+		dataType: string
+		lineageTag: ad9cc8f6-e721-59cf-847a-71620f7ac105
+		dataCategory: WebUrl
+		summarizeBy: none
+		sourceColumn: source_url
+
+	partition Events = m
+		mode: import
+		source =
+				let
+				    Encoded = Text.Combine({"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"}),
+				    Bytes = Binary.Decompress(Binary.FromText(Encoded, BinaryEncoding.Base64), Compression.Deflate),
+				    Raw = Csv.Document(Bytes, [Delimiter=",", Columns=17, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),
+				    Clean = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Clean, {{"event_id", type text}, {"platform_id", type text}, {"event_group_id", type text}, {"event_name", type text}, {"category", type text}, {"city", type text}, {"venue", type text}, {"event_date", type date}, {"event_status", type text}, {"date_collected", type date}, {"source_id", type text}, {"date_review_required", type text}, {"venue_review_required", type text}, {"platform_review_required", type text}, {"duplicate_review_required", type text}, {"review_required", type text}, {"source_url", type text}}, "en-US")
+				in
+				    Typed
+

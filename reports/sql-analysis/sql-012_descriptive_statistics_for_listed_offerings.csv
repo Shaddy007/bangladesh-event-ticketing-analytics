@@ -1,0 +1,10 @@
+price_basis,offering_kind,observations,minimum_bdt,maximum_bdt,mean_bdt,median_bdt,standard_deviation_bdt,iqr_bdt
+Base,Admission Bundle,2,200,300,250.00,250.00,70.71,50.00
+Base,Admission Scope Unconfirmed,2,2000,2350,2175.00,2175.00,247.49,175.00
+Base,Individual Admission,13,100,1650,562.69,300.00,528.92,250.00
+Unknown,Admission Bundle,10,50,3000,1089.40,900.00,918.62,1073.50
+Unknown,Admission Scope Unconfirmed,54,0,15000,2259.80,500.00,3848.05,1037.50
+Unknown,Competition or Registration,5,150,850,486.00,500.00,249.46,70.00
+Unknown,Group or Promotional Bundle,3,400,6490,2530.00,700.00,3432.74,3045.00
+Unknown,Individual Admission,15,0,3999,1062.53,600.00,1191.67,675.00
+Unknown,Workshop or Activity,2,750,1600,1175.00,1175.00,601.04,425.00

@@ -1,0 +1,23 @@
+tier_type,offering_kind,price_basis,ticket_tiers,minimum_bdt,maximum_bdt,mean_bdt
+Early Bird,Admission Scope Unconfirmed,Unknown,8,200,10000,1693.75
+General,Admission Bundle,Unknown,3,250,1500,716.67
+General,Admission Scope Unconfirmed,Base,1,2000,2000,2000.00
+General,Admission Scope Unconfirmed,Unknown,23,0,15000,2055.61
+General,Competition or Registration,Unknown,1,150,150,150.00
+General,Individual Admission,Base,5,100,1650,833.00
+General,Individual Admission,Unknown,7,0,3490,1048.43
+Group,Competition or Registration,Unknown,1,850,850,850.00
+Group,Group or Promotional Bundle,Unknown,3,400,6490,2530.00
+Other,Admission Bundle,Base,1,300,300,300.00
+Other,Admission Bundle,Unknown,7,50,3000,1249.14
+Other,Admission Scope Unconfirmed,Base,1,2350,2350,2350.00
+Other,Admission Scope Unconfirmed,Unknown,19,200,7000,1784.21
+Other,Competition or Registration,Unknown,3,430,500,476.67
+Other,Individual Admission,Base,8,100,1000,393.75
+Other,Individual Admission,Unknown,7,300,3999,1107.00
+Other,Workshop or Activity,Unknown,2,750,1600,1175.00
+Student,Admission Bundle,Base,1,200,200,200.00
+Student,Admission Scope Unconfirmed,Unknown,2,120,200,160.00
+Student,Individual Admission,Unknown,1,850,850,850.00
+VIP,Admission Scope Unconfirmed,Unknown,1,11990,11990,11990.00
+VVIP,Admission Scope Unconfirmed,Unknown,1,14990,14990,14990.00

@@ -1,0 +1,83 @@
+event_id,platform,event_year,event_month,event_quarter,original_city,date_position_at_collection,date_review_required,venue_review_required,platform_review_required,duplicate_review_required,review_required,event_status_source_url,source_url
+EVT_0001,Quicket,2026,12,Q4,Dhaka,After Collection,N,N,N,N,N,,https://quicket.me/events/megacon-bangladesh-2026
+EVT_0002,Quicket,2026,12,Q4,Dhaka,After Collection,N,N,N,N,N,,https://quicket.me/events/8th-december-jaataa-comedy-open-mic-at-lap
+EVT_0003,Quicket,2025,8,Q3,Dhaka,Before Collection,N,N,N,N,N,,https://quicket.me/events/a-day-at-hogwarts-dhaka-2025
+EVT_0004,Quicket,2025,11,Q4,Dhaka,Before Collection,N,N,Y,N,Y,,https://quicket.me/events/horror-folklore-fest-dhaka-2025
+EVT_0005,Tickify,2026,12,Q4,Dhaka,After Collection,N,N,N,N,N,,https://tickify.live/o/tickify/picture-books-art-crafts-pop-up
+EVT_0006,Tickify,2026,12,Q4,Chattogram,After Collection,N,N,N,N,N,,https://tickify.live/o/tickify/band-baja-barat
+EVT_0007,Ticket Tomorrow,2026,12,Q4,Dhaka,After Collection,N,N,N,N,N,,https://www.tickettomorrow.com.bd/event/radio-carnival-7years-celebration
+EVT_0008,Ticket Tomorrow,2026,12,Q4,Dhaka,After Collection,N,N,N,N,N,,https://www.tickettomorrow.com.bd/event/quiz-mania
+EVT_0009,Ticket Tomorrow,2025,6,Q2,Dhaka,Before Collection,N,N,N,N,N,,https://www.tickettomorrow.com.bd/event/run-for-dhaka-2025
+EVT_0010,Ticket Tomorrow,2025,6,Q2,Chattogram,Before Collection,N,N,N,N,N,,https://www.tickettomorrow.com.bd/event/once-upon-a-time-in-chittagong
+EVT_0011,Ticket Tomorrow,2024,12,Q4,Dhaka,Before Collection,N,N,N,N,N,,https://www.tickettomorrow.com.bd/event/madnessofmusic
+EVT_0012,Quicket,2026,12,Q4,Dhaka,After Collection,N,N,N,N,N,,https://quicket.me/bn/events/khar-14
+EVT_0013,Quicket,2026,12,Q4,Dhaka,Collection Day,N,N,N,N,N,,https://quicket.me/bn/events/cafe-de-volte-3
+EVT_0014,Quicket,2026,12,Q4,Dhaka,Before Collection,N,N,N,N,N,,https://quicket.me/bn/events/ds-gitanjali
+EVT_0015,Quicket,2026,12,Q4,Dhaka,Before Collection,N,N,N,N,N,,https://quicket.me/bn/events/honda-nation-bangladesh
+EVT_0016,Quicket,2026,11,Q4,Dhaka,Before Collection,N,N,N,N,N,,https://quicket.me/bn/events/23-november-jaataa-comedy-open-mic-at-foodloft
+EVT_0017,Quicket,2026,11,Q4,Dhaka,Before Collection,N,N,N,N,N,,https://quicket.me/bn/events/cafe-de-volte-2
+EVT_0018,Quicket,2026,11,Q4,Dhaka,Before Collection,N,N,N,N,N,,https://quicket.me/bn/events/paint-and-matcha
+EVT_0019,Tickify,2026,11,Q4,Dhaka,Before Collection,N,N,N,N,N,,https://tickify.live/o/tickify/rise-above-all-10x
+EVT_0020,Tickify,2026,10,Q4,Dhaka,Before Collection,N,N,N,N,N,,https://tickify.live/o/tickify/dhaka-socials-the-autumn-fest-2026
+EVT_0021,Tickify,2026,11,Q4,Dhaka,Before Collection,N,N,N,N,N,,https://tickify.live/o/tickify/art-dhaka
+EVT_0022,Tickify,2026,12,Q4,Dhaka,Collection Day,N,N,N,N,N,,https://tickify.live/o/tickify/nripoti-noya-manush
+EVT_0023,Tickify,2026,12,Q4,Dhaka,After Collection,N,N,N,N,N,,https://tickify.live/o/tickify/1st-jubileean-national-science-festival
+EVT_0024,Tickify,2026,12,Q4,Dhaka,After Collection,N,N,N,N,N,,https://ladyland.tickify.live/
+EVT_0025,Ticket Tomorrow,2026,11,Q4,Dhaka,Before Collection,Y,N,N,N,Y,,https://www.tickettomorrow.com.bd/event/the-escape-room
+EVT_0026,Ticket Tomorrow,2026,11,Q4,Dhaka,Before Collection,N,N,N,N,N,,https://www.tickettomorrow.com.bd/event/back-in-balance
+EVT_0027,Ticket Tomorrow,2025,12,Q4,Dhaka,Before Collection,N,N,N,N,N,https://bdnews24.com/entertainment/83a7f04a2134,https://www.tickettomorrow.com.bd/event/x-force-presents-anuv-jain
+EVT_0028,Ticket Tomorrow,2026,11,Q4,Dhaka,Before Collection,N,N,N,N,N,,https://www.tickettomorrow.com.bd/event/wedding-carnival
+EVT_0029,Quicket,2023,12,Q4,Gopalganj,Before Collection,N,N,N,N,N,,https://quicket.me/events/new-year-celebration-with-savanna
+EVT_0030,Quicket,2024,2,Q1,Dhaka,Before Collection,N,N,N,N,N,,https://quicket.me/events/pop-fest-2024
+EVT_0031,Quicket,2025,12,Q4,Chattogram,Before Collection,N,N,N,N,N,,https://quicket.me/bn/events/whispers-of-the-heart
+EVT_0032,Tickify,2024,11,Q4,Dhaka,Before Collection,N,N,N,N,N,,https://tickify.live/o/tickify/plugged-out-session-1
+EVT_0033,Tickify,2024,12,Q4,Dhaka,Before Collection,N,N,N,N,N,,https://tickify.live/event/red-carpet-countdown/
+EVT_0034,Tickify,2024,7,Q3,Dhaka,Before Collection,N,N,N,N,N,,https://tickify.live/event/grand-finale-2024/
+EVT_0035,Tickify,2024,12,Q4,Chattogram,Before Collection,N,N,N,N,N,,https://tickify.live/o/bcb/bpl-2025-music-festival-chattogram
+EVT_0036,Tickify,2024,11,Q4,Dhaka,Before Collection,N,N,N,N,N,,https://tickify.live/o/tickify/acoustic-session
+EVT_0037,Tickify,2024,6,Q2,Dhaka,Before Collection,N,N,N,N,N,,https://tickify.live/o/tickify/arka-fashion-week-2024
+EVT_0038,Tickify,2024,11,Q4,Dhaka,Before Collection,N,N,N,N,N,,https://tickify.live/o/tickify/istarc
+EVT_0039,Ticket Tomorrow,2024,11,Q4,Dhaka,Before Collection,N,N,N,N,N,,https://www.tickettomorrow.com.bd/event/magicalnight-v02
+EVT_0040,Ticket Tomorrow,2025,6,Q2,Dhaka,Before Collection,N,N,N,N,N,,https://www.tickettomorrow.com.bd/event/lets-vibe-marketing-night
+EVT_0041,Ticket Tomorrow,2026,7,Q3,Dhaka,Before Collection,N,N,N,N,N,,https://www.tickettomorrow.com.bd/event/tribute-to-originals
+EVT_0042,Shohoz,2025,10,Q4,Dhaka,Before Collection,N,N,N,N,N,,https://www.shohoz.com/event-tickets/here-i-m-2
+EVT_0043,Shohoz,2026,1,Q1,Dhaka,Before Collection,N,N,N,N,N,,https://www.shohoz.com/event-tickets/hyper-ninja-warrior-2026
+EVT_0044,Shohoz,2025,11,Q4,Chattogram,Before Collection,N,N,N,N,N,,https://www.shohoz.com/event-tickets/all-past-events
+EVT_0045,Tickyto,2025,12,Q4,Sylhet,Before Collection,N,N,N,N,N,,https://tickyto.com/event/sailor-presents-bijoyer-kuasha-uthsab
+EVT_0046,Tickyto,2025,11,Q4,Dhaka,Before Collection,N,N,N,N,N,,https://tickyto.com/event/jiboner-jonno-gaan
+EVT_0047,Tickyto,2025,11,Q4,Dhaka,Before Collection,N,N,N,N,N,,https://tickyto.com/event/ali-azmat-nagarbaul-james-live-in-dhaka
+EVT_0048,Quicket,2024,1,Q1,Dhaka,Before Collection,N,N,N,N,N,,https://quicket.me/bn/events/shakrain-festival-1430
+EVT_0049,Quicket,2024,11,Q4,Dhaka,Before Collection,N,N,N,N,N,,https://quicket.me/events/yuki-matsuri-2024
+EVT_0050,Quicket,2024,12,Q4,Dhaka,Before Collection,N,N,Y,N,Y,,https://quicket.me/events/k-pop-fancy-fest-dhaka-2024
+EVT_0051,Quicket,2025,10,Q4,Dhaka,Before Collection,N,N,N,N,N,,https://quicket.me/events/beat-rap
+EVT_0052,Tickify,2025,5,Q2,Dhaka,Before Collection,N,N,N,N,N,,https://tickify.live/o/tickify/pop-up-dhaka
+EVT_0053,Tickify,2025,10,Q4,Dhaka,Before Collection,N,N,N,N,N,,https://tickify.live/o/event-box/cultural-fest-season-3
+EVT_0054,Tickify,2025,6,Q2,Dhaka,Before Collection,N,N,N,N,N,,https://tickify.live/event/airtel-popup-concert-20-june/
+EVT_0055,Tickify,2024,11,Q4,Dhaka,Before Collection,N,N,N,N,N,,https://tickify.live/event/rishka-festival/
+EVT_0056,Tickify,2024,9,Q3,Dhaka,Before Collection,N,N,N,N,N,,https://tickify.live/event/rise-up-by-deep-in-dhaka/
+EVT_0057,Tickify,2025,12,Q4,Dhaka,Before Collection,N,N,N,N,N,,https://tickify.live/o/khar-nights/kharnival
+EVT_0058,Tickify,2024,7,Q3,Dhaka,Before Collection,N,N,N,N,N,,https://tickify.live/event/dhaka-melancholy/
+EVT_0059,Tickify,2025,9,Q3,Dhaka,Before Collection,N,N,N,N,N,,https://tickify.live/o/tickify/dhaka-socials-autumn-fest-2025
+EVT_0060,Tickify,2025,12,Q4,Dhaka,Before Collection,N,N,N,N,N,,https://tickify.live/o/tickify/midwinter-masquerade-winter-pop-fest
+EVT_0061,Tickify,2026,12,Q4,Chattogram,After Collection,N,N,N,N,N,,https://tickify.live/o/tickify/jashn-e-sama
+EVT_0062,Tickify,2026,12,Q4,Chattogram,After Collection,N,N,N,N,N,,https://tickify.live/o/tickify/shaam-e-surood
+EVT_0063,Quicket,2026,12,Q4,Cox's Bazar,After Collection,N,N,N,N,N,,https://quicket.me/events/new-years-eve-celebration
+EVT_0064,Quicket,2026,10,Q4,Cox's Bazar,Before Collection,N,N,N,N,N,,https://quicket.me/events/full-moon-party
+EVT_0065,Quicket,2026,8,Q3,Cox's Bazar,Before Collection,N,N,N,N,N,,https://quicket.me/events/full-moon-august-28
+EVT_0066,Tickify,2024,12,Q4,Sylhet,Before Collection,N,N,N,N,N,,https://tickify.live/o/bcb/bpl-2025-music-festival-sylhet
+EVT_0067,Tickify,2026,10,Q4,Chattogram,Before Collection,N,N,N,N,N,,https://tickify.live/o/tickify/lens-e-uthsob-20-national-photography-contest-exhibition
+EVT_0068,Ticket Tomorrow,2026,9,Q3,Dhaka,Before Collection,N,N,N,N,N,,https://www.tickettomorrow.com.bd/event/the-alchemist
+EVT_0069,Ticket Tomorrow,2026,10,Q4,Dhaka,Before Collection,N,N,N,N,N,,https://www.tickettomorrow.com.bd/event/concrete-frequency
+EVT_0070,Ticket Tomorrow,2026,10,Q4,Dhaka,Before Collection,N,N,N,N,N,,https://www.tickettomorrow.com.bd/event/coffee-with-maestros-s3
+EVT_0071,Ticket Tomorrow,2026,7,Q3,Dhaka,Before Collection,N,N,N,N,N,,https://www.tickettomorrow.com.bd/event/fanfest-vol2?sfnsn=wa
+EVT_0072,Shohoz,2026,10,Q4,Dhaka,Before Collection,N,N,N,N,N,,https://www.shohoz.com/event-tickets/annual-hr-conference-2026
+EVT_0073,Quicket,2026,12,Q4,Dhaka,After Collection,N,N,N,N,N,,https://quicket.me/events/shuttle-battle-championship-season-2
+EVT_0074,Quicket,2026,12,Q4,Dhaka,After Collection,N,N,N,N,N,,https://quicket.me/events/wrath-of-the-underground-edition-1
+EVT_0075,Quicket,2026,12,Q4,Dhaka,After Collection,N,N,N,N,N,,https://quicket.me/events/breakfast-beats
+EVT_0076,Quicket,2026,11,Q4,Dhaka,Before Collection,N,Y,N,N,Y,,https://quicket.me/events/yuki-matsuri-2026
+EVT_0077,Quicket,2025,2,Q1,Dhaka,Before Collection,N,N,N,N,N,,https://quicket.me/events/abar-seshbar
+EVT_0078,Quicket,2025,9,Q3,Dhaka,Before Collection,N,N,N,N,N,,https://quicket.me/events/eternel-last-suffer
+EVT_0079,Quicket,2024,10,Q4,Dhaka,Before Collection,N,N,N,N,N,,https://quicket.me/events/haunted-halloween-dhaka-2024
+EVT_0080,Tickify,2026,9,Q3,Dhaka,Before Collection,N,N,N,N,N,,https://tickify.live/o/tickify/lets-pause
+EVT_0081,Tickify,2026,10,Q4,Dhaka,Before Collection,N,N,N,N,N,,https://tickify.live/o/tickify/oishorjer-gaan
+EVT_0082,Tickify,2026,9,Q3,Dhaka,Before Collection,N,N,N,N,N,,https://tickify.live/o/tickify/shure-lekha-golpo

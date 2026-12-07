@@ -1,0 +1,159 @@
+{
+  "generated_at": "2026-12-07T17:30:46.335900+00:00",
+  "status": "PASS",
+  "scope": "Basic staging normalization",
+  "datasets_processed": 13,
+  "total_input_records": 494,
+  "total_output_records": 494,
+  "records_removed": 0,
+  "modified_cells": 2,
+  "raw_data_unchanged": true,
+  "relationships_validated": true,
+  "source_content_reverified": false,
+  "business_transformations_applied": false,
+  "dataset_details": [
+    {
+      "dataset": "platforms.csv",
+      "input_records": 5,
+      "output_records": 5,
+      "records_removed": 0,
+      "columns": 5,
+      "modified_cells": 0,
+      "blank_cells_before": 0,
+      "blank_cells_after": 0,
+      "status": "PASS"
+    },
+    {
+      "dataset": "events.csv",
+      "input_records": 82,
+      "output_records": 82,
+      "records_removed": 0,
+      "columns": 9,
+      "modified_cells": 2,
+      "blank_cells_before": 2,
+      "blank_cells_after": 2,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ticket_tiers.csv",
+      "input_records": 106,
+      "output_records": 106,
+      "records_removed": 0,
+      "columns": 6,
+      "modified_cells": 0,
+      "blank_cells_before": 0,
+      "blank_cells_after": 0,
+      "status": "PASS"
+    },
+    {
+      "dataset": "incidents.csv",
+      "input_records": 23,
+      "output_records": 23,
+      "records_removed": 0,
+      "columns": 9,
+      "modified_cells": 0,
+      "blank_cells_before": 11,
+      "blank_cells_after": 11,
+      "status": "PASS"
+    },
+    {
+      "dataset": "platform_features.csv",
+      "input_records": 60,
+      "output_records": 60,
+      "records_removed": 0,
+      "columns": 5,
+      "modified_cells": 0,
+      "blank_cells_before": 0,
+      "blank_cells_after": 0,
+      "status": "PASS"
+    },
+    {
+      "dataset": "app_registry.csv",
+      "input_records": 5,
+      "output_records": 5,
+      "records_removed": 0,
+      "columns": 13,
+      "modified_cells": 0,
+      "blank_cells_before": 12,
+      "blank_cells_after": 12,
+      "status": "PASS"
+    },
+    {
+      "dataset": "reviews.csv",
+      "input_records": 0,
+      "output_records": 0,
+      "records_removed": 0,
+      "columns": 10,
+      "modified_cells": 0,
+      "blank_cells_before": 0,
+      "blank_cells_after": 0,
+      "status": "PASS"
+    },
+    {
+      "dataset": "platform_source_discovery.csv",
+      "input_records": 5,
+      "output_records": 5,
+      "records_removed": 0,
+      "columns": 7,
+      "modified_cells": 0,
+      "blank_cells_before": 0,
+      "blank_cells_after": 0,
+      "status": "PASS"
+    },
+    {
+      "dataset": "ticket_price_evidence.csv",
+      "input_records": 106,
+      "output_records": 106,
+      "records_removed": 0,
+      "columns": 11,
+      "modified_cells": 0,
+      "blank_cells_before": 67,
+      "blank_cells_after": 67,
+      "status": "PASS"
+    },
+    {
+      "dataset": "incident_evidence.csv",
+      "input_records": 23,
+      "output_records": 23,
+      "records_removed": 0,
+      "columns": 5,
+      "modified_cells": 0,
+      "blank_cells_before": 0,
+      "blank_cells_after": 0,
+      "status": "PASS"
+    },
+    {
+      "dataset": "platform_feature_evidence.csv",
+      "input_records": 60,
+      "output_records": 60,
+      "records_removed": 0,
+      "columns": 7,
+      "modified_cells": 0,
+      "blank_cells_before": 0,
+      "blank_cells_after": 0,
+      "status": "PASS"
+    },
+    {
+      "dataset": "review_collection_status.csv",
+      "input_records": 5,
+      "output_records": 5,
+      "records_removed": 0,
+      "columns": 11,
+      "modified_cells": 0,
+      "blank_cells_before": 15,
+      "blank_cells_after": 15,
+      "status": "PASS"
+    },
+    {
+      "dataset": "source_audit_decisions.csv",
+      "input_records": 14,
+      "output_records": 14,
+      "records_removed": 0,
+      "columns": 8,
+      "modified_cells": 0,
+      "blank_cells_before": 0,
+      "blank_cells_after": 0,
+      "status": "PASS"
+    }
+  ]
+}

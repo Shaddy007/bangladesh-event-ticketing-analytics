@@ -1,0 +1,107 @@
+tier_id,event_id,offering_kind,individual_comparison_candidate,listed_price_bdt,service_fee_bdt,listed_price_plus_documented_fee_bdt,listed_price_per_person_bdt,service_fee_pct,group_size,price_basis,event_status,event_review_required,source_url,notes
+TIER_0001,EVT_0073,Competition or Registration,N,430,,,,,1,Unknown,Unknown,N,https://quicket.me/events/shuttle-battle-championship-season-2,Competition registration fee
+TIER_0002,EVT_0073,Competition or Registration,N,850,,,,,2,Unknown,Unknown,N,https://quicket.me/events/shuttle-battle-championship-season-2,Doubles competition registration fee
+TIER_0003,EVT_0074,Admission Scope Unconfirmed,N,430,,,,,,Unknown,Unknown,N,https://quicket.me/events/wrath-of-the-underground-edition-1,Advertised regular ticket price
+TIER_0004,EVT_0075,Admission Scope Unconfirmed,N,999,,,,,,Unknown,Unknown,N,https://quicket.me/events/breakfast-beats,Standard admission offering
+TIER_0005,EVT_0075,Admission Bundle,N,1444,,,,,,Unknown,Unknown,N,https://quicket.me/events/breakfast-beats,Includes breakfast drinks and priority entry
+TIER_0006,EVT_0076,Admission Scope Unconfirmed,N,300,,,,,,Unknown,Unknown,Y,https://quicket.me/events/yuki-matsuri-2026,Historical advertised price
+TIER_0007,EVT_0076,Admission Scope Unconfirmed,N,400,,,,,,Unknown,Unknown,Y,https://quicket.me/events/yuki-matsuri-2026,Historical advertised price
+TIER_0008,EVT_0076,Admission Scope Unconfirmed,N,500,,,,,,Unknown,Unknown,Y,https://quicket.me/events/yuki-matsuri-2026,Historical advertised price
+TIER_0009,EVT_0077,Admission Scope Unconfirmed,N,500,,,,,,Unknown,Unknown,N,https://quicket.me/events/abar-seshbar,Available until January 31 according to event description
+TIER_0010,EVT_0077,Admission Scope Unconfirmed,N,700,,,,,,Unknown,Unknown,N,https://quicket.me/events/abar-seshbar,Historical advertised price
+TIER_0011,EVT_0078,Admission Scope Unconfirmed,N,200,,,,,,Unknown,Unknown,N,https://quicket.me/events/eternel-last-suffer,Student admission
+TIER_0012,EVT_0078,Admission Scope Unconfirmed,N,300,,,,,,Unknown,Unknown,N,https://quicket.me/events/eternel-last-suffer,Economy admission
+TIER_0013,EVT_0078,Admission Scope Unconfirmed,N,500,,,,,,Unknown,Unknown,N,https://quicket.me/events/eternel-last-suffer,Business class admission
+TIER_0014,EVT_0078,Admission Scope Unconfirmed,N,700,,,,,,Unknown,Unknown,N,https://quicket.me/events/eternel-last-suffer,First class admission
+TIER_0015,EVT_0079,Admission Scope Unconfirmed,N,300,,,,,,Unknown,Unknown,N,https://quicket.me/events/haunted-halloween-dhaka-2024,Historical advertised price
+TIER_0016,EVT_0079,Admission Scope Unconfirmed,N,400,,,,,,Unknown,Unknown,N,https://quicket.me/events/haunted-halloween-dhaka-2024,Historical advertised price
+TIER_0017,EVT_0080,Admission Bundle,N,1500,,,,,,Unknown,Unknown,N,https://tickify.live/o/tickify/lets-pause,Includes food
+TIER_0018,EVT_0081,Admission Scope Unconfirmed,N,700,,,,,,Unknown,Unknown,N,https://tickify.live/o/tickify/oishorjer-gaan,Historical advertised price
+TIER_0019,EVT_0082,Admission Scope Unconfirmed,N,1000,,,,,,Unknown,Unknown,N,https://tickify.live/o/tickify/shure-lekha-golpo,Historical advertised price
+TIER_0020,EVT_0001,Admission Scope Unconfirmed,N,400,,,,,,Unknown,Unknown,N,https://quicket.me/events/megacon-bangladesh-2026,Standard entry pass
+TIER_0021,EVT_0001,Group or Promotional Bundle,N,400,,,,,,Unknown,Unknown,N,https://quicket.me/events/megacon-bangladesh-2026,Promotional offering with redemption conditions unverified
+TIER_0022,EVT_0001,Admission Scope Unconfirmed,N,1000,,,,,,Unknown,Unknown,N,https://quicket.me/events/megacon-bangladesh-2026,Includes additional benefits
+TIER_0023,EVT_0001,Competition or Registration,N,500,,,,,,Unknown,Unknown,N,https://quicket.me/events/megacon-bangladesh-2026,Admission and competition registration
+TIER_0024,EVT_0002,Admission Scope Unconfirmed,N,200,,,,,,Unknown,Unknown,N,https://quicket.me/events/8th-december-jaataa-comedy-open-mic-at-lap,Comedy session admission
+TIER_0025,EVT_0002,Admission Bundle,N,450,,,,,,Unknown,Unknown,N,https://quicket.me/events/8th-december-jaataa-comedy-open-mic-at-lap,Admission with drink
+TIER_0026,EVT_0003,Admission Scope Unconfirmed,N,300,,,,,,Unknown,Unknown,N,https://quicket.me/events/a-day-at-hogwarts-dhaka-2025,Historical online price
+TIER_0027,EVT_0003,Admission Scope Unconfirmed,N,400,,,,,,Unknown,Unknown,N,https://quicket.me/events/a-day-at-hogwarts-dhaka-2025,Historical gate price
+TIER_0028,EVT_0031,Admission Scope Unconfirmed,N,500,,,,,,Unknown,Unknown,N,https://quicket.me/bn/events/whispers-of-the-heart,Tier name not published
+TIER_0029,EVT_0031,Admission Scope Unconfirmed,N,300,,,,,,Unknown,Unknown,N,https://quicket.me/bn/events/whispers-of-the-heart,Tier name not published
+TIER_0030,EVT_0031,Admission Scope Unconfirmed,N,200,,,,,,Unknown,Unknown,N,https://quicket.me/bn/events/whispers-of-the-heart,Tier name not published
+TIER_0031,EVT_0031,Admission Scope Unconfirmed,N,120,,,,,,Unknown,Unknown,N,https://quicket.me/bn/events/whispers-of-the-heart,Explicit student price
+TIER_0032,EVT_0027,Individual Admission,Y,1999,,,1999.00,,1,Unknown,Cancelled,N,https://www.tickettomorrow.com.bd/event/x-force-presents-anuv-jain,One-person admission
+TIER_0033,EVT_0027,Individual Admission,Y,3999,,,3999.00,,1,Unknown,Cancelled,N,https://www.tickettomorrow.com.bd/event/x-force-presents-anuv-jain,One-person front row admission
+TIER_0034,EVT_0005,Individual Admission,Y,500,25,525.00,500.00,5.00,1,Base,Unknown,N,https://tickify.live/o/tickify/picture-books-art-crafts-pop-up,Open registration displayed; separate BDT 25 service fee
+TIER_0035,EVT_0006,Individual Admission,Y,1615,85,1700.00,1615.00,5.26,1,Base,Unknown,N,https://tickify.live/o/tickify/band-baja-barat,Open registration displayed; separate BDT 85 service fee
+TIER_0036,EVT_0008,Admission Bundle,N,50,,,,,,Unknown,Unknown,N,https://www.tickettomorrow.com.bd/event/quiz-mania,Three-day entry for eligible students
+TIER_0037,EVT_0012,Admission Scope Unconfirmed,N,300,,,,,,Unknown,Unknown,N,https://quicket.me/bn/events/khar-14,Standing admission
+TIER_0038,EVT_0012,Admission Scope Unconfirmed,N,500,,,,,,Unknown,Unknown,N,https://quicket.me/bn/events/khar-14,Gallery admission
+TIER_0039,EVT_0012,Admission Scope Unconfirmed,N,700,,,,,,Unknown,Unknown,N,https://quicket.me/bn/events/khar-14,Seated admission
+TIER_0040,EVT_0013,Admission Scope Unconfirmed,N,300,,,,,,Unknown,Unknown,N,https://quicket.me/bn/events/cafe-de-volte-3,General theatre admission
+TIER_0041,EVT_0013,Admission Scope Unconfirmed,N,500,,,,,,Unknown,Unknown,N,https://quicket.me/bn/events/cafe-de-volte-3,Front row theatre admission
+TIER_0042,EVT_0022,Individual Admission,Y,100,10,110.00,100.00,10.00,1,Base,Unknown,N,https://tickify.live/o/tickify/nripoti-noya-manush,Separate BDT 10 service fee
+TIER_0043,EVT_0022,Individual Admission,Y,300,15,315.00,300.00,5.00,1,Base,Unknown,N,https://tickify.live/o/tickify/nripoti-noya-manush,Separate BDT 15 service fee
+TIER_0044,EVT_0022,Admission Bundle,N,300,15,315.00,,5.00,1,Base,Unknown,N,https://tickify.live/o/tickify/nripoti-noya-manush,Combined admission; separate BDT 15 service fee
+TIER_0045,EVT_0022,Admission Bundle,N,200,15,215.00,,7.50,1,Base,Unknown,N,https://tickify.live/o/tickify/nripoti-noya-manush,Student combined admission; separate BDT 15 service fee
+TIER_0046,EVT_0023,Individual Admission,Y,250,15,265.00,250.00,6.00,1,Base,Unknown,N,https://tickify.live/o/tickify/1st-jubileean-national-science-festival,Open registration displayed; separate BDT 15 service fee
+TIER_0047,EVT_0042,Admission Scope Unconfirmed,N,300,,,,,,Unknown,Unknown,N,https://www.shohoz.com/event-tickets/here-i-m-2,Archived page explicitly displays Sold Out; merchandise and meal add-ons excluded
+TIER_0048,EVT_0043,Competition or Registration,N,500,,,,,1,Unknown,Unknown,N,https://www.shohoz.com/event-tickets/hyper-ninja-warrior-2026,Per participant; registration marked closed
+TIER_0049,EVT_0046,Admission Scope Unconfirmed,N,250,,,,,,Unknown,Unknown,N,https://tickyto.com/event/jiboner-jonno-gaan,Published ticket price
+TIER_0050,EVT_0045,Admission Bundle,N,250,,,,,,Unknown,Unknown,N,https://tickyto.com/event/sailor-presents-bijoyer-kuasha-uthsab,Visitor admission
+TIER_0051,EVT_0063,Admission Scope Unconfirmed,N,7000,,,,,,Unknown,Unknown,N,https://quicket.me/events/new-years-eve-celebration,Advertised promotional price
+TIER_0052,EVT_0063,Admission Scope Unconfirmed,N,10000,,,,,,Unknown,Unknown,N,https://quicket.me/events/new-years-eve-celebration,Advertised advance purchase price
+TIER_0053,EVT_0063,Admission Scope Unconfirmed,N,12000,,,,,,Unknown,Unknown,N,https://quicket.me/events/new-years-eve-celebration,Advertised regular price
+TIER_0054,EVT_0063,Admission Scope Unconfirmed,N,15000,,,,,,Unknown,Unknown,N,https://quicket.me/events/new-years-eve-celebration,Advertised event-day price
+TIER_0055,EVT_0064,Admission Scope Unconfirmed,N,4000,,,,,,Unknown,Unknown,N,https://quicket.me/events/full-moon-party,Historical pricing phase
+TIER_0056,EVT_0064,Admission Scope Unconfirmed,N,5000,,,,,,Unknown,Unknown,N,https://quicket.me/events/full-moon-party,Historical pricing phase
+TIER_0057,EVT_0064,Admission Scope Unconfirmed,N,6000,,,,,,Unknown,Unknown,N,https://quicket.me/events/full-moon-party,Gate price subject to availability
+TIER_0058,EVT_0065,Admission Scope Unconfirmed,N,3000,,,,,,Unknown,Unknown,N,https://quicket.me/events/full-moon-august-28,Historical pricing phase
+TIER_0059,EVT_0065,Admission Scope Unconfirmed,N,4000,,,,,,Unknown,Unknown,N,https://quicket.me/events/full-moon-august-28,Historical pricing phase
+TIER_0060,EVT_0065,Admission Scope Unconfirmed,N,5000,,,,,,Unknown,Unknown,N,https://quicket.me/events/full-moon-august-28,Historical pricing phase
+TIER_0061,EVT_0065,Admission Scope Unconfirmed,N,6000,,,,,,Unknown,Unknown,N,https://quicket.me/events/full-moon-august-28,Gate price subject to capacity
+TIER_0062,EVT_0068,Individual Admission,Y,300,,,300.00,,1,Unknown,Unknown,N,https://www.tickettomorrow.com.bd/event/the-alchemist,Tier name not published
+TIER_0063,EVT_0068,Individual Admission,Y,500,,,500.00,,1,Unknown,Unknown,N,https://www.tickettomorrow.com.bd/event/the-alchemist,Tier name not published
+TIER_0064,EVT_0068,Individual Admission,Y,1000,,,1000.00,,1,Unknown,Unknown,N,https://www.tickettomorrow.com.bd/event/the-alchemist,Tier name not published
+TIER_0065,EVT_0030,Admission Scope Unconfirmed,N,200,,,,,,Unknown,Unknown,N,https://quicket.me/events/pop-fest-2024,Published advance purchase price from November 5 to December 31
+TIER_0066,EVT_0030,Admission Scope Unconfirmed,N,300,,,,,,Unknown,Unknown,N,https://quicket.me/events/pop-fest-2024,Published advance purchase price from January 1 to February 15
+TIER_0067,EVT_0030,Individual Admission,Y,350,,,350.00,,1,Unknown,Unknown,N,https://quicket.me/events/pop-fest-2024,Event-day price per ticket
+TIER_0068,EVT_0049,Admission Scope Unconfirmed,N,300,,,,,,Unknown,Unknown,N,https://quicket.me/events/yuki-matsuri-2024,Historical advance purchase price
+TIER_0069,EVT_0049,Admission Scope Unconfirmed,N,400,,,,,,Unknown,Unknown,N,https://quicket.me/events/yuki-matsuri-2024,Historical gate price
+TIER_0070,EVT_0051,Admission Bundle,N,2000,,,,,,Unknown,Unknown,N,https://quicket.me/events/beat-rap,Admission with food and drink
+TIER_0071,EVT_0051,Admission Bundle,N,3000,,,,,,Unknown,Unknown,N,https://quicket.me/events/beat-rap,Admission with food and guided heritage tour
+TIER_0072,EVT_0053,Individual Admission,Y,200,,,200.00,,1,Unknown,Unknown,N,https://tickify.live/o/event-box/cultural-fest-season-3,Single day admission
+TIER_0073,EVT_0053,Individual Admission,Y,500,,,500.00,,1,Unknown,Unknown,N,https://tickify.live/o/event-box/cultural-fest-season-3,Single day admission with additional benefits
+TIER_0074,EVT_0053,Admission Bundle,N,700,,,,,1,Unknown,Unknown,N,https://tickify.live/o/event-box/cultural-fest-season-3,Two day admission with additional benefits
+TIER_0075,EVT_0033,Individual Admission,Y,3490,,,3490.00,,1,Unknown,Unknown,N,https://tickify.live/event/red-carpet-countdown/,Historical individual ticket offering
+TIER_0076,EVT_0033,Group or Promotional Bundle,N,6490,,,3245.00,,2,Unknown,Unknown,N,https://tickify.live/event/red-carpet-countdown/,Historical couple ticket offering
+TIER_0077,EVT_0033,Admission Scope Unconfirmed,N,11990,,,,,,Unknown,Unknown,N,https://tickify.live/event/red-carpet-countdown/,Number of admissions not established
+TIER_0078,EVT_0033,Admission Scope Unconfirmed,N,14990,,,,,,Unknown,Unknown,N,https://tickify.live/event/red-carpet-countdown/,Number of admissions not established
+TIER_0079,EVT_0055,Individual Admission,Y,300,,,300.00,,1,Unknown,Unknown,N,https://tickify.live/event/rishka-festival/,Festival admission only
+TIER_0080,EVT_0055,Individual Admission,Y,600,,,600.00,,1,Unknown,Unknown,N,https://tickify.live/event/rishka-festival/,Festival admission with film screening
+TIER_0081,EVT_0055,Individual Admission,Y,850,,,850.00,,1,Unknown,Unknown,N,https://tickify.live/event/rishka-festival/,Festival admission with music performance
+TIER_0082,EVT_0055,Admission Bundle,N,1100,,,,,1,Unknown,Unknown,N,https://tickify.live/event/rishka-festival/,Festival admission with film and music performance
+TIER_0083,EVT_0055,Workshop or Activity,N,750,,,,,1,Unknown,Unknown,N,https://tickify.live/event/rishka-festival/,Workshop offering rather than standard festival admission
+TIER_0084,EVT_0034,Competition or Registration,N,150,,,,,,Unknown,Unknown,N,https://tickify.live/event/grand-finale-2024/,Visitor registration fee
+TIER_0085,EVT_0032,Admission Bundle,N,400,,,,,1,Unknown,Unknown,N,https://tickify.live/o/tickify/plugged-out-session-1,Single admission with food
+TIER_0086,EVT_0032,Group or Promotional Bundle,N,700,,,350.00,,2,Unknown,Unknown,N,https://tickify.live/o/tickify/plugged-out-session-1,Couple admission with food
+TIER_0087,EVT_0048,Admission Scope Unconfirmed,N,500,,,,,,Unknown,Unknown,N,https://quicket.me/bn/events/shakrain-festival-1430,Published presale ticket price
+TIER_0088,EVT_0054,Admission Scope Unconfirmed,N,0,,,,,,Unknown,Unknown,N,https://tickify.live/event/airtel-popup-concert-20-june/,Registration explicitly described as free
+TIER_0089,EVT_0007,Individual Admission,Y,0,,,0.00,,1,Unknown,Unknown,N,https://www.tickettomorrow.com.bd/event/radio-carnival-7years-celebration,Free single day admission
+TIER_0090,EVT_0010,Admission Scope Unconfirmed,N,250,,,,,,Unknown,Unknown,N,https://www.tickettomorrow.com.bd/event/once-upon-a-time-in-chittagong,Published admission price without named category
+TIER_0091,EVT_0062,Individual Admission,Y,1650,66,1716.00,1650.00,4.00,1,Base,Unknown,N,https://tickify.live/o/tickify/shaam-e-surood,Separate BDT 66 service fee
+TIER_0092,EVT_0061,Admission Scope Unconfirmed,N,1450,,,,,,Unknown,Unknown,N,https://tickify.live/o/tickify/jashn-e-sama,Explicitly marked sold out; displayed reference price BDT 2000
+TIER_0093,EVT_0061,Admission Scope Unconfirmed,N,2000,50,2050.00,,2.50,,Base,Unknown,N,https://tickify.live/o/tickify/jashn-e-sama,Separate BDT 50 service fee; displayed reference price BDT 2350
+TIER_0094,EVT_0061,Admission Scope Unconfirmed,N,2350,50,2400.00,,2.13,,Base,Unknown,N,https://tickify.live/o/tickify/jashn-e-sama,Late bird offering with separate BDT 50 service fee
+TIER_0095,EVT_0014,Individual Admission,Y,1000,,,1000.00,,1,Unknown,Unknown,N,https://quicket.me/bn/events/ds-gitanjali,Published individual admission price
+TIER_0096,EVT_0014,Individual Admission,Y,850,,,850.00,,1,Unknown,Unknown,N,https://quicket.me/bn/events/ds-gitanjali,Published individual student admission price
+TIER_0097,EVT_0015,Admission Scope Unconfirmed,N,200,,,,,,Unknown,Unknown,N,https://quicket.me/bn/events/dhaka/,Single advertised amount; tier name unavailable; pricing evidence URL https://quicket.me/bn/events/dhaka/
+TIER_0098,EVT_0016,Admission Scope Unconfirmed,N,250,,,,,,Unknown,Unknown,N,https://quicket.me/bn/events/dhaka/,Single advertised amount; tier name unavailable; pricing evidence URL https://quicket.me/bn/events/dhaka/
+TIER_0099,EVT_0018,Workshop or Activity,N,1600,,,,,,Unknown,Unknown,N,https://quicket.me/bn/events/paint-and-matcha,Price per canvas rather than confirmed individual admission
+TIER_0100,EVT_0024,Individual Admission,Y,1000,50,1050.00,1000.00,5.00,1,Base,Unknown,N,https://ladyland.tickify.live/,Separate BDT 50 platform fee
+TIER_0101,EVT_0024,Individual Admission,Y,500,25,525.00,500.00,5.00,1,Base,Unknown,N,https://ladyland.tickify.live/,Separate BDT 25 platform fee
+TIER_0102,EVT_0024,Individual Admission,Y,500,25,525.00,500.00,5.00,1,Base,Unknown,N,https://ladyland.tickify.live/,Separate BDT 25 platform fee
+TIER_0103,EVT_0024,Individual Admission,Y,300,15,315.00,300.00,5.00,1,Base,Unknown,N,https://ladyland.tickify.live/,Separate BDT 15 platform fee
+TIER_0104,EVT_0024,Individual Admission,Y,300,15,315.00,300.00,5.00,1,Base,Unknown,N,https://ladyland.tickify.live/,Separate BDT 15 platform fee
+TIER_0105,EVT_0024,Individual Admission,Y,200,15,215.00,200.00,7.50,1,Base,Unknown,N,https://ladyland.tickify.live/,Separate BDT 15 platform fee
+TIER_0106,EVT_0024,Individual Admission,Y,100,10,110.00,100.00,10.00,1,Base,Unknown,N,https://ladyland.tickify.live/,Separate BDT 10 platform fee

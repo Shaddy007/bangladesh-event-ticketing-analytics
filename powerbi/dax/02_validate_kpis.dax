@@ -1,0 +1,18 @@
+EVALUATE
+UNION(
+    ROW("KPI ID", "KPI-001", "SQL Value", 82.0, "DAX Value", [Observed Listings], "Status", IF(NOT ISBLANK([Observed Listings]) && ABS(([Observed Listings]) - 82.0) <= 0.005001, "PASS", "FAIL")),
+    ROW("KPI ID", "KPI-002", "SQL Value", 5.0, "DAX Value", [Observed Platforms], "Status", IF(NOT ISBLANK([Observed Platforms]) && ABS(([Observed Platforms]) - 5.0) <= 0.005001, "PASS", "FAIL")),
+    ROW("KPI ID", "KPI-003", "SQL Value", 106.0, "DAX Value", [Ticket Offerings], "Status", IF(NOT ISBLANK([Ticket Offerings]) && ABS(([Ticket Offerings]) - 106.0) <= 0.005001, "PASS", "FAIL")),
+    ROW("KPI ID", "KPI-004", "SQL Value", 500.0, "DAX Value", [Median Listed Price], "Status", IF(NOT ISBLANK([Median Listed Price]) && ABS(([Median Listed Price]) - 500.0) <= 0.005001, "PASS", "FAIL")),
+    ROW("KPI ID", "KPI-005", "SQL Value", 1635.81, "DAX Value", [Mean Listed Price], "Status", IF(NOT ISBLANK([Mean Listed Price]) && ABS(([Mean Listed Price]) - 1635.81) <= 0.005001, "PASS", "FAIL")),
+    ROW("KPI ID", "KPI-006", "SQL Value", 59.76, "DAX Value", 100 * [Pricing Coverage], "Status", IF(NOT ISBLANK(100 * [Pricing Coverage]) && ABS((100 * [Pricing Coverage]) - 59.76) <= 0.005001, "PASS", "FAIL")),
+    ROW("KPI ID", "KPI-007", "SQL Value", 1058.0, "DAX Value", [Price IQR], "Status", IF(NOT ISBLANK([Price IQR]) && ABS(([Price IQR]) - 1058.0) <= 0.005001, "PASS", "FAIL")),
+    ROW("KPI ID", "KPI-008", "SQL Value", 23.0, "DAX Value", [Reported Incidents], "Status", IF(NOT ISBLANK([Reported Incidents]) && ABS(([Reported Incidents]) - 23.0) <= 0.005001, "PASS", "FAIL")),
+    ROW("KPI ID", "KPI-009", "SQL Value", 46.67, "DAX Value", 100 * [Documented Feature Coverage], "Status", IF(NOT ISBLANK(100 * [Documented Feature Coverage]) && ABS((100 * [Documented Feature Coverage]) - 46.67) <= 0.005001, "PASS", "FAIL")),
+    ROW("KPI ID", "KPI-010", "SQL Value", 46.67, "DAX Value", 100 * [Feature Evidence Completeness], "Status", IF(NOT ISBLANK(100 * [Feature Evidence Completeness]) && ABS((100 * [Feature Evidence Completeness]) - 46.67) <= 0.005001, "PASS", "FAIL")),
+    ROW("KPI ID", "KPI-011", "SQL Value", BLANK(), "DAX Value", [Average Review Rating], "Status", IF(ISBLANK([Average Review Rating]), "PASS", "FAIL")),
+    ROW("KPI ID", "KPI-012", "SQL Value", BLANK(), "DAX Value", [Low Rating Share], "Status", IF(ISBLANK([Low Rating Share]), "PASS", "FAIL")),
+    ROW("KPI ID", "KPI-013", "SQL Value", BLANK(), "DAX Value", [Complaint Theme Frequency], "Status", IF(ISBLANK([Complaint Theme Frequency]), "PASS", "FAIL")),
+    ROW("KPI ID", "KPI-014", "SQL Value", 100.0, "DAX Value", 100 * [Source Traceability Rate], "Status", IF(NOT ISBLANK(100 * [Source Traceability Rate]) && ABS((100 * [Source Traceability Rate]) - 100.0) <= 0.005001, "PASS", "FAIL"))
+)
+ORDER BY [KPI ID]

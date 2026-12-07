@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-12-07T14:50:46.517949+00:00",
+  "status": "PASS",
+  "scope": "Local event batch ingestion",
+  "collection_method": "Reviewed public event facts",
+  "live_source_verification_performed": false,
+  "batch_files": [
+    "batch_001.csv",
+    "batch_002.csv",
+    "batch_003.csv",
+    "batch_004.csv",
+    "batch_005.csv",
+    "batch_006.csv"
+  ],
+  "input_rows_processed": 82,
+  "previous_event_count": 72,
+  "new_event_count": 10,
+  "duplicate_rows_skipped": 72,
+  "total_events": 82,
+  "platform_counts": {
+    "Quicket": 28,
+    "Tickify": 31,
+    "Ticket Tomorrow": 16,
+    "Shohoz": 4,
+    "Tickyto": 3
+  },
+  "category_counts": {
+    "Festival": 23,
+    "Comedy": 2,
+    "Theater & Culture": 13,
+    "Other": 9,
+    "Sports": 7,
+    "Concert": 23,
+    "Tech & Business": 5
+  },
+  "year_counts": {
+    "2026": 42,
+    "2025": 21,
+    "2024": 18,
+    "2023": 1
+  }
+}

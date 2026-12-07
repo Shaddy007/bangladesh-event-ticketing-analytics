@@ -1,0 +1,1369 @@
+dataset_name,record_id,field_name,source_id,evidence_locator,observed_value,verification_status,checked_at,checked_date,notes
+platforms,PLT_0001,platform_name,SRC_0001,Official platform information,Quicket,Verified,,2026-12-07,Official Bangladesh event ticketing services and published event listings
+platforms,PLT_0001,official_url,SRC_0001,Official platform information,https://quicket.com.bd/,Verified,,2026-12-07,Official Bangladesh event ticketing services and published event listings
+platforms,PLT_0002,platform_name,SRC_0002,Official platform information,Tickify,Verified,,2026-12-07,Official company page confirms event booking and organizer ticketing services in Bangladesh
+platforms,PLT_0002,official_url,SRC_0002,Official platform information,https://tickify.live/,Verified,,2026-12-07,Official company page confirms event booking and organizer ticketing services in Bangladesh
+platforms,PLT_0003,platform_name,SRC_0003,Official platform information,Ticket Tomorrow,Verified,,2026-12-07,Official website displays upcoming and archived event listings
+platforms,PLT_0003,official_url,SRC_0003,Official platform information,https://www.tickettomorrow.com.bd/,Verified,,2026-12-07,Official website displays upcoming and archived event listings
+platforms,PLT_0004,platform_name,SRC_0004,Official platform information,Tickyto,Verified,,2026-12-07,Official company page confirms event ticket booking and organizer services
+platforms,PLT_0004,official_url,SRC_0004,Official platform information,https://tickyto.com/,Verified,,2026-12-07,Official company page confirms event ticket booking and organizer services
+platforms,PLT_0005,platform_name,SRC_0005,Official platform information,Shohoz,Verified,,2026-12-07,Official website confirms event ticketing as a service
+platforms,PLT_0005,official_url,SRC_0005,Official platform information,https://www.shohoz.com/,Verified,,2026-12-07,Official website confirms event ticketing as a service
+events,EVT_0001,event_name,SRC_0006,Published event listing,MEGACON BANGLADESH 2026,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0001,event_date,SRC_0006,Published event listing,2026-12-25,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0001,city,SRC_0006,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0001,venue,SRC_0006,Published event listing,International School Dhaka (ISD),Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0001,platform_id,SRC_0006,Published event listing,PLT_0001,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0001,category,SRC_0006,Event classification,Festival,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0002,event_name,SRC_0007,Published event listing,8th December Jaataa Comedy Open Mic at LAP,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0002,event_date,SRC_0007,Published event listing,2026-12-08,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0002,city,SRC_0007,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0002,venue,SRC_0007,Published event listing,Lapostrophe,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0002,platform_id,SRC_0007,Published event listing,PLT_0001,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0002,category,SRC_0007,Event classification,Comedy,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0003,event_name,SRC_0008,Published event listing,A Day at Hogwarts-Dhaka 2025,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0003,event_date,SRC_0008,Published event listing,2025-08-22,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0003,city,SRC_0008,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0003,venue,SRC_0008,Published event listing,Jamuna Future Park,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0003,platform_id,SRC_0008,Published event listing,PLT_0001,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0003,category,SRC_0008,Event classification,Festival,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0004,event_name,SRC_0009,Published event listing,Horror Folklore Fest Dhaka 2025,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0004,event_date,SRC_0009,Published event listing,2025-11-28,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0004,city,SRC_0009,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0004,venue,SRC_0009,Published event listing,Tokyo Square,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0004,platform_id,SRC_0009,Published event listing,PLT_0001,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0004,category,SRC_0009,Event classification,Festival,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0005,event_name,SRC_0010,Published event listing,Picture Books: Art & Crafts Pop Up,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0005,event_date,SRC_0010,Published event listing,2026-12-09,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0005,city,SRC_0010,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0005,venue,SRC_0010,Published event listing,"All Community Club, Rooftop",Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0005,platform_id,SRC_0010,Published event listing,PLT_0002,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0005,category,SRC_0010,Event classification,Theater & Culture,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0006,event_name,SRC_0011,Published event listing,Band Baja Barat,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0006,event_date,SRC_0011,Published event listing,2026-12-09,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0006,city,SRC_0011,Published event listing,Chattogram,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0006,venue,SRC_0011,Published event listing,"Sky Dine Lounge, Shopping Bag (Level - 3)",Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0006,platform_id,SRC_0011,Published event listing,PLT_0002,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0006,category,SRC_0011,Event classification,Other,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0007,event_name,SRC_0012,Published event listing,Radio Carnival 7 Years Celebration Powered By Cell Cure Aesthetic & Laser,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0007,event_date,SRC_0012,Published event listing,2026-12-25,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0007,city,SRC_0012,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0007,venue,SRC_0012,Published event listing,"Guide House Auditorium, New Baily Road",Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0007,platform_id,SRC_0012,Published event listing,PLT_0003,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0007,category,SRC_0012,Event classification,Other,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0008,event_name,SRC_0013,Published event listing,Quiz Mania 2.0,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0008,event_date,SRC_0013,Published event listing,2026-12-13,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0008,city,SRC_0013,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0008,venue,SRC_0013,Published event listing,American International University - Bangladesh (AIUB),Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0008,platform_id,SRC_0013,Published event listing,PLT_0003,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0008,category,SRC_0013,Event classification,Other,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0009,event_name,SRC_0014,Published event listing,Run for Dhaka 2025,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0009,event_date,SRC_0014,Published event listing,2025-06-13,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0009,city,SRC_0014,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0009,venue,SRC_0014,Published event listing,Hatirjheel Amphitheatre,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0009,platform_id,SRC_0014,Published event listing,PLT_0003,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0009,category,SRC_0014,Event classification,Sports,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0010,event_name,SRC_0015,Published event listing,Once Upon A Time In Chittagong,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0010,event_date,SRC_0015,Published event listing,2025-06-20,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0010,city,SRC_0015,Published event listing,Chattogram,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0010,venue,SRC_0015,Published event listing,Zilla Shilpokola Academy Auditorium,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0010,platform_id,SRC_0015,Published event listing,PLT_0003,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0010,category,SRC_0015,Event classification,Concert,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0011,event_name,SRC_0016,Published event listing,Nobanno Utsob 1431 Presents Madness Of Music,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0011,event_date,SRC_0016,Published event listing,2024-12-15,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0011,city,SRC_0016,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0011,venue,SRC_0016,Published event listing,Banani Bidyaniketon School & College,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0011,platform_id,SRC_0016,Published event listing,PLT_0003,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0011,category,SRC_0016,Event classification,Concert,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0012,event_name,SRC_0017,Published event listing,Khar 14,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0012,event_date,SRC_0017,Published event listing,2026-12-18,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0012,city,SRC_0017,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0012,venue,SRC_0017,Published event listing,Australian International School,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0012,platform_id,SRC_0017,Published event listing,PLT_0001,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0012,category,SRC_0017,Event classification,Sports,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0013,event_name,SRC_0018,Published event listing,Cafe de Volte,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0013,event_date,SRC_0018,Published event listing,2026-12-07,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0013,city,SRC_0018,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0013,venue,SRC_0018,Published event listing,"Studio Theater Hall, Bangladesh Shilpakala Academy",Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0013,platform_id,SRC_0018,Published event listing,PLT_0001,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0013,category,SRC_0018,Event classification,Theater & Culture,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0014,event_name,SRC_0019,Published event listing,The Story of Gitanjali,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0014,event_date,SRC_0019,Published event listing,2026-12-04,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0014,city,SRC_0019,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0014,venue,SRC_0019,Published event listing,Batighar Art Space,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0014,platform_id,SRC_0019,Published event listing,PLT_0001,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0014,category,SRC_0019,Event classification,Theater & Culture,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0015,event_name,SRC_0020,Published event listing,Honda Nation Bangladesh,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0015,event_date,SRC_0020,Published event listing,2026-12-04,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0015,city,SRC_0020,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0015,venue,SRC_0020,Published event listing,ICCB Hall 1,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0015,platform_id,SRC_0020,Published event listing,PLT_0001,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0015,category,SRC_0020,Event classification,Other,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0016,event_name,SRC_0021,Published event listing,23rd November Jaataa Comedy Open Mic at Food Loft,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0016,event_date,SRC_0021,Published event listing,2026-11-23,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0016,city,SRC_0021,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0016,venue,SRC_0021,Published event listing,Food Loft,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0016,platform_id,SRC_0021,Published event listing,PLT_0001,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0016,category,SRC_0021,Event classification,Comedy,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0017,event_name,SRC_0022,Published event listing,Cafe de Volte,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0017,event_date,SRC_0022,Published event listing,2026-11-20,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0017,city,SRC_0022,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0017,venue,SRC_0022,Published event listing,Jatra Biroti,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0017,platform_id,SRC_0022,Published event listing,PLT_0001,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0017,category,SRC_0022,Event classification,Theater & Culture,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0018,event_name,SRC_0023,Published event listing,Paint and Matcha,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0018,event_date,SRC_0023,Published event listing,2026-11-20,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0018,city,SRC_0023,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0018,venue,SRC_0023,Published event listing,"Da One Cafe, Gulshan-2",Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0018,platform_id,SRC_0023,Published event listing,PLT_0001,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0018,category,SRC_0023,Event classification,Theater & Culture,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0019,event_name,SRC_0024,Published event listing,Mastercard presents Rise Above All 10x Powered By MTB,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0019,event_date,SRC_0024,Published event listing,2026-11-27,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0019,city,SRC_0024,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0019,venue,SRC_0024,Published event listing,KIB Complex,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0019,platform_id,SRC_0024,Published event listing,PLT_0002,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0019,category,SRC_0024,Event classification,Tech & Business,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0020,event_name,SRC_0025,Published event listing,Dhaka Socials – The Autumn Fest 2026,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0020,event_date,SRC_0025,Published event listing,2026-10-31,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0020,city,SRC_0025,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0020,venue,SRC_0025,Published event listing,Gulshan Shooting Club,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0020,platform_id,SRC_0025,Published event listing,PLT_0002,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0020,category,SRC_0025,Event classification,Festival,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0021,event_name,SRC_0026,Published event listing,ART DHAKA,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0021,event_date,SRC_0026,Published event listing,2026-11-06,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0021,city,SRC_0026,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0021,venue,SRC_0026,Published event listing,"Aloki Limited, 211 Tejgaon Link Road",Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0021,platform_id,SRC_0026,Published event listing,PLT_0002,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0021,category,SRC_0026,Event classification,Theater & Culture,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0022,event_name,SRC_0027,Published event listing,"মঞ্চ নাটক ""নৃপতি"" এবং পূর্ণদৈর্ঘ্য চলচ্চিত্র ""নয়া মানুষ"" প্রদর্শনী",Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0022,event_date,SRC_0027,Published event listing,2026-12-07,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0022,city,SRC_0027,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0022,venue,SRC_0027,Published event listing,"জাতীয় নাট্যশালা, বাংলাদেশ শিল্পকলা একাডেমি",Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0022,platform_id,SRC_0027,Published event listing,PLT_0002,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0022,category,SRC_0027,Event classification,Theater & Culture,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0023,event_name,SRC_0028,Published event listing,1st Jubileean National Science Festival,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0023,event_date,SRC_0028,Published event listing,2026-12-11,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0023,city,SRC_0028,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0023,venue,SRC_0028,Published event listing,Kishori Lal Jubilee School & College,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0023,platform_id,SRC_0028,Published event listing,PLT_0002,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0023,category,SRC_0028,Event classification,Tech & Business,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0024,event_name,SRC_0029,Published event listing,PROJECT LADYLAND 2026,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0024,event_date,SRC_0029,Published event listing,2026-12-11,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0024,city,SRC_0029,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0024,venue,SRC_0029,Published event listing,"Main Auditorium, Bangladesh Shilpakala Academy",Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0024,platform_id,SRC_0029,Published event listing,PLT_0002,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0024,category,SRC_0029,Event classification,Theater & Culture,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0025,event_name,SRC_0030,Published event listing,The Escape Room,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0025,event_date,SRC_0030,Published event listing,2026-11-05,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0025,city,SRC_0030,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0025,platform_id,SRC_0030,Published event listing,PLT_0003,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0025,category,SRC_0030,Event classification,Concert,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0026,event_name,SRC_0031,Published event listing,X-Force Presents : Back in Balance,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0026,event_date,SRC_0031,Published event listing,2026-11-06,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0026,city,SRC_0031,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0026,venue,SRC_0031,Published event listing,Chayabithi Riverview Resort,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0026,platform_id,SRC_0031,Published event listing,PLT_0003,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0026,category,SRC_0031,Event classification,Other,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0027,event_name,SRC_0032,Published event listing,X Force Presents Anuv Jain,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0027,event_date,SRC_0032,Published event listing,2025-12-12,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0027,city,SRC_0032,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0027,venue,SRC_0032,Published event listing,"Courtside, Madani Avenue",Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0027,platform_id,SRC_0032,Published event listing,PLT_0003,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0027,category,SRC_0032,Event classification,Concert,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0027,event_status,SRC_0033,Event outcome report,Cancelled,Pending,,2026-12-07,Previously reviewed cancellation evidence.
+events,EVT_0028,event_name,SRC_0034,Published event listing,Paragon Catering Wedding Carnival,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0028,event_date,SRC_0034,Published event listing,2026-11-04,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0028,city,SRC_0034,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0028,venue,SRC_0034,Published event listing,Gulshan Shooting Club,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0028,platform_id,SRC_0034,Published event listing,PLT_0003,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0028,category,SRC_0034,Event classification,Festival,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0029,event_name,SRC_0035,Published event listing,New Year Celebration with Savanna,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0029,event_date,SRC_0035,Published event listing,2023-12-31,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0029,city,SRC_0035,Published event listing,Gopalganj,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0029,venue,SRC_0035,Published event listing,"Savanna Eco Resort, Gopalganj",Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0029,platform_id,SRC_0035,Published event listing,PLT_0001,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0029,category,SRC_0035,Event classification,Festival,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0030,event_name,SRC_0036,Published event listing,Dhaka POP & Cosplay Festival 2024,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0030,event_date,SRC_0036,Published event listing,2024-02-17,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0030,city,SRC_0036,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0030,venue,SRC_0036,Published event listing,Mirpur Convention Center,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0030,platform_id,SRC_0036,Published event listing,PLT_0001,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0030,category,SRC_0036,Event classification,Festival,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0031,event_name,SRC_0037,Published event listing,Whispers of the Heart,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0031,event_date,SRC_0037,Published event listing,2025-12-07,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0031,city,SRC_0037,Published event listing,Chattogram,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0031,venue,SRC_0037,Published event listing,Theater Institute Chittagong,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0031,platform_id,SRC_0037,Published event listing,PLT_0001,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0031,category,SRC_0037,Event classification,Theater & Culture,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0032,event_name,SRC_0038,Published event listing,Plugged Out Session 1.0,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0032,event_date,SRC_0038,Published event listing,2024-11-07,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0032,city,SRC_0038,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0032,venue,SRC_0038,Published event listing,"X Bite Restaurant, Hatirjheel Exit to Moghbazar",Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0032,platform_id,SRC_0038,Published event listing,PLT_0002,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0032,category,SRC_0038,Event classification,Concert,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0033,event_name,SRC_0039,Published event listing,Red Carpet Countdown,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0033,event_date,SRC_0039,Published event listing,2024-12-31,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0033,city,SRC_0039,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0033,venue,SRC_0039,Published event listing,"Grand Ball Room, Radisson Blu Dhaka Water Garden",Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0033,platform_id,SRC_0039,Published event listing,PLT_0002,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0033,category,SRC_0039,Event classification,Festival,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0034,event_name,SRC_0040,Published event listing,Mobile Mania 2024,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0034,event_date,SRC_0040,Published event listing,2024-07-12,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0034,city,SRC_0040,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0034,venue,SRC_0040,Published event listing,"Hall 2, ICCB",Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0034,platform_id,SRC_0040,Published event listing,PLT_0002,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0034,category,SRC_0040,Event classification,Sports,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0035,event_name,SRC_0041,Published event listing,BPL 2025 Music Festival - Chattogram,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0035,event_date,SRC_0041,Published event listing,2024-12-28,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0035,city,SRC_0041,Published event listing,Chattogram,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0035,venue,SRC_0041,Published event listing,M. A. Aziz Stadium,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0035,platform_id,SRC_0041,Published event listing,PLT_0002,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0035,category,SRC_0041,Event classification,Concert,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0036,event_name,SRC_0042,Published event listing,Acoustic Session,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0036,event_date,SRC_0042,Published event listing,2024-11-08,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0036,city,SRC_0042,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0036,venue,SRC_0042,Published event listing,Dhaka Residential Model College - Auditorium,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0036,platform_id,SRC_0042,Published event listing,PLT_0002,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0036,category,SRC_0042,Event classification,Concert,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0037,event_name,SRC_0043,Published event listing,Arka Fashion Week Summer '24,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0037,event_date,SRC_0043,Published event listing,2024-06-13,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0037,city,SRC_0043,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0037,venue,SRC_0043,Published event listing,"Aloki Convention Centre, Tejgaon",Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0037,platform_id,SRC_0043,Published event listing,PLT_0002,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0037,category,SRC_0043,Event classification,Festival,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0038,event_name,SRC_0044,Published event listing,12th ISTARC Science and Technology Festival,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0038,event_date,SRC_0044,Published event listing,2024-11-14,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0038,city,SRC_0044,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0038,venue,SRC_0044,Published event listing,"Ideal School and College, Motijheel",Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0038,platform_id,SRC_0044,Published event listing,PLT_0002,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0038,category,SRC_0044,Event classification,Tech & Business,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0039,event_name,SRC_0045,Published event listing,oraimo SpaceBuds Z Presents Magical Night 2.0 Powered By foodi,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0039,event_date,SRC_0045,Published event listing,2024-11-29,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0039,city,SRC_0045,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0039,venue,SRC_0045,Published event listing,Bangladesh Army Stadium,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0039,platform_id,SRC_0045,Published event listing,PLT_0003,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0039,category,SRC_0045,Event classification,Concert,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0040,event_name,SRC_0046,Published event listing,Let’s Vibe presents BUP Marketing Night,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0040,event_date,SRC_0046,Published event listing,2025-06-28,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0040,city,SRC_0046,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0040,venue,SRC_0046,Published event listing,Hotel Intercontinental,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0040,platform_id,SRC_0046,Published event listing,PLT_0003,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0040,category,SRC_0046,Event classification,Other,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0041,event_name,SRC_0047,Published event listing,Tribute to Originals | MJ x Warfaze,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0041,event_date,SRC_0047,Published event listing,2026-07-02,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0041,city,SRC_0047,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0041,venue,SRC_0047,Published event listing,Bangladesh China Conference Centre,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0041,platform_id,SRC_0047,Published event listing,PLT_0003,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0041,category,SRC_0047,Event classification,Concert,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0042,event_name,SRC_0048,Published event listing,Here I M 2025,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0042,event_date,SRC_0048,Published event listing,2025-10-24,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0042,city,SRC_0048,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0042,venue,SRC_0048,Published event listing,"KIB Complex Auditorium, Khamarbari",Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0042,platform_id,SRC_0048,Published event listing,PLT_0005,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0042,category,SRC_0048,Event classification,Theater & Culture,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0043,event_name,SRC_0049,Published event listing,Hyper Ninja Warrior Challenge - 2026,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0043,event_date,SRC_0049,Published event listing,2026-01-02,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0043,city,SRC_0049,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0043,venue,SRC_0049,Published event listing,"Wonderland Amusement Park, UIU Road, Satarkul",Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0043,platform_id,SRC_0049,Published event listing,PLT_0005,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0043,category,SRC_0049,Event classification,Sports,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0044,event_name,SRC_0050,Published event listing,Mr. Chattogram Open Bodybuilding Competition 2025,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0044,event_date,SRC_0050,Published event listing,2025-11-21,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0044,city,SRC_0050,Published event listing,Chattogram,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0044,venue,SRC_0050,Published event listing,Institution of Engineers,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0044,platform_id,SRC_0050,Published event listing,PLT_0005,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0044,category,SRC_0050,Event classification,Sports,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0045,event_name,SRC_0051,Published event listing,Sailor Presents: বিজয়ের কুয়াশা উৎসব সিলেট ২০২৫,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0045,event_date,SRC_0051,Published event listing,2025-12-16,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0045,city,SRC_0051,Published event listing,Sylhet,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0045,venue,SRC_0051,Published event listing,Army IBA Field,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0045,platform_id,SRC_0051,Published event listing,PLT_0004,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0045,category,SRC_0051,Event classification,Festival,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0046,event_name,SRC_0052,Published event listing,Jiboner Jonno Gaan - জীবনের জন্য গান,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0046,event_date,SRC_0052,Published event listing,2025-11-23,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0046,city,SRC_0052,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0046,venue,SRC_0052,Published event listing,Jagannath University Science Faculty Field,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0046,platform_id,SRC_0052,Published event listing,PLT_0004,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0046,category,SRC_0052,Event classification,Concert,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0047,event_name,SRC_0053,Published event listing,( MEET & GREET) Ali Azmat & Nagarbaul James Live in Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0047,event_date,SRC_0053,Published event listing,2025-11-14,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0047,city,SRC_0053,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0047,venue,SRC_0053,Published event listing,UNITED CONVENTION CENTER,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0047,platform_id,SRC_0053,Published event listing,PLT_0004,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0047,category,SRC_0053,Event classification,Concert,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0048,event_name,SRC_0054,Published event listing,SHAKRAIN FESTIVAL 1430 The New Dhaka Celebration,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0048,event_date,SRC_0054,Published event listing,2024-01-26,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0048,city,SRC_0054,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0048,venue,SRC_0054,Published event listing,Jamuna Future Park Rooftop,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0048,platform_id,SRC_0054,Published event listing,PLT_0001,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0048,category,SRC_0054,Event classification,Festival,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0049,event_name,SRC_0055,Published event listing,AnimeCon Dhaka presents Yuki Matsuri - 金 2024,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0049,event_date,SRC_0055,Published event listing,2024-11-29,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0049,city,SRC_0055,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0049,venue,SRC_0055,Published event listing,Tokyo Square Convention Center,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0049,platform_id,SRC_0055,Published event listing,PLT_0001,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0049,category,SRC_0055,Event classification,Festival,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0050,event_name,SRC_0056,Published event listing,K-Pop Fancy Fest Dhaka 2024,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0050,event_date,SRC_0056,Published event listing,2024-12-20,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0050,city,SRC_0056,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0050,venue,SRC_0056,Published event listing,Tokyo Square Convention Center,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0050,platform_id,SRC_0056,Published event listing,PLT_0001,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0050,category,SRC_0056,Event classification,Festival,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0051,event_name,SRC_0057,Published event listing,Beat পরোটা Rap,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0051,event_date,SRC_0057,Published event listing,2025-10-11,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0051,city,SRC_0057,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0051,venue,SRC_0057,Published event listing,Beauty Boarding,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0051,platform_id,SRC_0057,Published event listing,PLT_0001,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0051,category,SRC_0057,Event classification,Concert,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0052,event_name,SRC_0058,Published event listing,Pop Up Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0052,event_date,SRC_0058,Published event listing,2025-05-28,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0052,city,SRC_0058,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0052,venue,SRC_0058,Published event listing,"Sheraton Hotel, Banani",Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0052,platform_id,SRC_0058,Published event listing,PLT_0002,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0052,category,SRC_0058,Event classification,Festival,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0053,event_name,SRC_0059,Published event listing,Cultural Fest Season 3,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0053,event_date,SRC_0059,Published event listing,2025-10-31,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0053,city,SRC_0059,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0053,venue,SRC_0059,Published event listing,Aloki,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0053,platform_id,SRC_0059,Published event listing,PLT_0002,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0053,category,SRC_0059,Event classification,Festival,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0054,event_name,SRC_0060,Published event listing,Airtel Popup Concert,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0054,event_date,SRC_0060,Published event listing,2025-06-20,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0054,city,SRC_0060,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0054,venue,SRC_0060,Published event listing,"Attention Network, Dhaka Trade Centre",Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0054,platform_id,SRC_0060,Published event listing,PLT_0002,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0054,category,SRC_0060,Event classification,Concert,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0055,event_name,SRC_0061,Published event listing,Rishka Festival,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0055,event_date,SRC_0061,Published event listing,2024-11-29,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0055,city,SRC_0061,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0055,venue,SRC_0061,Published event listing,"Aloki, 211 Gulshan-Tejgaon Link Road",Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0055,platform_id,SRC_0061,Published event listing,PLT_0002,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0055,category,SRC_0061,Event classification,Festival,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0056,event_name,SRC_0062,Published event listing,Rise Up by Deep In Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0056,event_date,SRC_0062,Published event listing,2024-09-12,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0056,city,SRC_0062,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0056,venue,SRC_0062,Published event listing,"Players Club, Jamuna Future Park",Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0056,platform_id,SRC_0062,Published event listing,PLT_0002,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0056,category,SRC_0062,Event classification,Other,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0057,event_name,SRC_0063,Published event listing,KHARNIVAL,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0057,event_date,SRC_0063,Published event listing,2025-12-19,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0057,city,SRC_0063,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0057,venue,SRC_0063,Published event listing,Australian International School,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0057,platform_id,SRC_0063,Published event listing,PLT_0002,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0057,category,SRC_0063,Event classification,Sports,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0058,event_name,SRC_0064,Published event listing,Dhaka Melancholy,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0058,event_date,SRC_0064,Published event listing,2024-07-12,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0058,city,SRC_0064,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0058,venue,SRC_0064,Published event listing,Hatirjheel Amphitheatre,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0058,platform_id,SRC_0064,Published event listing,PLT_0002,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0058,category,SRC_0064,Event classification,Concert,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0059,event_name,SRC_0065,Published event listing,Dhaka Socials: The Autumn Fest 2025,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0059,event_date,SRC_0065,Published event listing,2025-09-12,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0059,city,SRC_0065,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0059,venue,SRC_0065,Published event listing,Aloki,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0059,platform_id,SRC_0065,Published event listing,PLT_0002,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0059,category,SRC_0065,Event classification,Festival,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0060,event_name,SRC_0066,Published event listing,Midwinter Masquerade - Winter Pop Fest,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0060,event_date,SRC_0066,Published event listing,2025-12-18,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0060,city,SRC_0066,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0060,venue,SRC_0066,Published event listing,Aloki Convention Center,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0060,platform_id,SRC_0066,Published event listing,PLT_0002,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0060,category,SRC_0066,Event classification,Festival,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0061,event_name,SRC_0067,Published event listing,Jashn e Sama,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0061,event_date,SRC_0067,Published event listing,2026-12-24,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0061,city,SRC_0067,Published event listing,Chattogram,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0061,venue,SRC_0067,Published event listing,"Galleria, Ambience Banquet Hall",Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0061,platform_id,SRC_0067,Published event listing,PLT_0002,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0061,category,SRC_0067,Event classification,Concert,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0062,event_name,SRC_0068,Published event listing,Shaam-E-Surood,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0062,event_date,SRC_0068,Published event listing,2026-12-22,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0062,city,SRC_0068,Published event listing,Chattogram,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0062,venue,SRC_0068,Published event listing,Sea Mermaid Restaurant,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0062,platform_id,SRC_0068,Published event listing,PLT_0002,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0062,category,SRC_0068,Event classification,Festival,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0063,event_name,SRC_0069,Published event listing,New Years Eve Celebration,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0063,event_date,SRC_0069,Published event listing,2026-12-31,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0063,city,SRC_0069,Published event listing,Cox's Bazar,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0063,venue,SRC_0069,Published event listing,Mermaid Beach Resort,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0063,platform_id,SRC_0069,Published event listing,PLT_0001,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0063,category,SRC_0069,Event classification,Festival,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0064,event_name,SRC_0070,Published event listing,FULL MOON OCTOBER AFTER,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0064,event_date,SRC_0070,Published event listing,2026-10-23,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0064,city,SRC_0070,Published event listing,Cox's Bazar,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0064,venue,SRC_0070,Published event listing,Mermaid Beach Resort,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0064,platform_id,SRC_0070,Published event listing,PLT_0001,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0064,category,SRC_0070,Event classification,Concert,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0065,event_name,SRC_0071,Published event listing,FULL MOON AUGUST 28,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0065,event_date,SRC_0071,Published event listing,2026-08-28,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0065,city,SRC_0071,Published event listing,Cox's Bazar,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0065,venue,SRC_0071,Published event listing,Mermaid Beach Resort,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0065,platform_id,SRC_0071,Published event listing,PLT_0001,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0065,category,SRC_0071,Event classification,Concert,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0066,event_name,SRC_0072,Published event listing,BPL 2025 Music Festival - Sylhet,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0066,event_date,SRC_0072,Published event listing,2024-12-25,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0066,city,SRC_0072,Published event listing,Sylhet,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0066,venue,SRC_0072,Published event listing,Sylhet District Stadium,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0066,platform_id,SRC_0072,Published event listing,PLT_0002,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0066,category,SRC_0072,Event classification,Concert,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0067,event_name,SRC_0073,Published event listing,Lens-e-Uthsob 2.0: National Photography Contest & Exhibition,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0067,event_date,SRC_0073,Published event listing,2026-10-06,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0067,city,SRC_0073,Published event listing,Chattogram,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0067,venue,SRC_0073,Published event listing,East Delta University,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0067,platform_id,SRC_0073,Published event listing,PLT_0002,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0067,category,SRC_0073,Event classification,Theater & Culture,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0068,event_name,SRC_0074,Published event listing,The Alchemist - ‘সুবর্ণস্রষ্টা’,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0068,event_date,SRC_0074,Published event listing,2026-09-17,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0068,city,SRC_0074,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0068,venue,SRC_0074,Published event listing,"Experimental Theatre Hall, Bangladesh Shilpakala Academy",Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0068,platform_id,SRC_0074,Published event listing,PLT_0003,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0068,category,SRC_0074,Event classification,Theater & Culture,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0069,event_name,SRC_0075,Published event listing,THE SWEAT BOX PRESENTS: CONCRETE FREQUENCY,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0069,event_date,SRC_0075,Published event listing,2026-10-15,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0069,city,SRC_0075,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0069,platform_id,SRC_0075,Published event listing,PLT_0003,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0069,category,SRC_0075,Event classification,Concert,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0070,event_name,SRC_0076,Published event listing,Coffee with Maestros | Season 03,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0070,event_date,SRC_0076,Published event listing,2026-10-12,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0070,city,SRC_0076,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0070,venue,SRC_0076,Published event listing,"Army Institute of Business Administration, Savar",Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0070,platform_id,SRC_0076,Published event listing,PLT_0003,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0070,category,SRC_0076,Event classification,Tech & Business,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0071,event_name,SRC_0077,Published event listing,X force Presents FanFest Vol. 2.0 Powered By Shah Cement Co-Powered By Ecoflow,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0071,event_date,SRC_0077,Published event listing,2026-07-14,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0071,city,SRC_0077,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0071,venue,SRC_0077,Published event listing,Banani Puja Field,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0071,platform_id,SRC_0077,Published event listing,PLT_0003,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0071,category,SRC_0077,Event classification,Festival,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0072,event_name,SRC_0078,Published event listing,Annual HR Conference 2026,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0072,event_date,SRC_0078,Published event listing,2026-10-09,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0072,city,SRC_0078,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0072,venue,SRC_0078,Published event listing,Radisson Blu Water Garden Hotel,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0072,platform_id,SRC_0078,Published event listing,PLT_0005,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0072,category,SRC_0078,Event classification,Tech & Business,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0073,event_name,SRC_0079,Published event listing,Shuttle Battle Championship - Season 2,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0073,event_date,SRC_0079,Published event listing,2026-12-25,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0073,city,SRC_0079,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0073,venue,SRC_0079,Published event listing,Lalmatia C Block Jam-E Mosjid Field,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0073,platform_id,SRC_0079,Published event listing,PLT_0001,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0073,category,SRC_0079,Event classification,Sports,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0074,event_name,SRC_0080,Published event listing,Wrath of the Underground - Edition 1,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0074,event_date,SRC_0080,Published event listing,2026-12-11,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0074,city,SRC_0080,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0074,venue,SRC_0080,Published event listing,"Bangladesh National Library Auditorium, Agargaon",Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0074,platform_id,SRC_0080,Published event listing,PLT_0001,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0074,category,SRC_0080,Event classification,Concert,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0075,event_name,SRC_0081,Published event listing,BREAKFAST BEATS,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0075,event_date,SRC_0081,Published event listing,2026-12-11,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0075,city,SRC_0081,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0075,venue,SRC_0081,Published event listing,Jatra Biroti,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0075,platform_id,SRC_0081,Published event listing,PLT_0001,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0075,category,SRC_0081,Event classification,Other,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0076,event_name,SRC_0082,Published event listing,YUKI MATSURI 2026,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0076,event_date,SRC_0082,Published event listing,2026-11-20,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0076,city,SRC_0082,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0076,venue,SRC_0082,Published event listing,Tokyo Square Convention Center And British Council hub,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0076,platform_id,SRC_0082,Published event listing,PLT_0001,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0076,category,SRC_0082,Event classification,Festival,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0077,event_name,SRC_0083,Published event listing,আবার / শেষবার,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0077,event_date,SRC_0083,Published event listing,2025-02-07,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0077,city,SRC_0083,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0077,venue,SRC_0083,Published event listing,National Library Auditorium,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0077,platform_id,SRC_0083,Published event listing,PLT_0001,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0077,category,SRC_0083,Event classification,Concert,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0078,event_name,SRC_0084,Published event listing,Éternel – A Journey Beyond Last Suffer,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0078,event_date,SRC_0084,Published event listing,2025-09-24,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0078,city,SRC_0084,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0078,venue,SRC_0084,Published event listing,"National Drama Theatre, Bangladesh Shilpakala Academy",Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0078,platform_id,SRC_0084,Published event listing,PLT_0001,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0078,category,SRC_0084,Event classification,Theater & Culture,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0079,event_name,SRC_0085,Published event listing,Haunted Halloween Dhaka 2024,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0079,event_date,SRC_0085,Published event listing,2024-10-26,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0079,city,SRC_0085,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0079,venue,SRC_0085,Published event listing,Tokyo Square Convention Center,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0079,platform_id,SRC_0085,Published event listing,PLT_0001,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0079,category,SRC_0085,Event classification,Festival,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0080,event_name,SRC_0086,Published event listing,Let's Pause,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0080,event_date,SRC_0086,Published event listing,2026-09-25,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0080,city,SRC_0086,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0080,venue,SRC_0086,Published event listing,"Platinum Grand, Banani",Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0080,platform_id,SRC_0086,Published event listing,PLT_0002,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0080,category,SRC_0086,Event classification,Other,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0081,event_name,SRC_0087,Published event listing,ঐশ্বর্যের গান,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0081,event_date,SRC_0087,Published event listing,2026-10-19,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0081,city,SRC_0087,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0081,venue,SRC_0087,Published event listing,"Platinum Grand, Banani",Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0081,platform_id,SRC_0087,Published event listing,PLT_0002,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0081,category,SRC_0087,Event classification,Concert,Pending,,2026-12-07,Analyst-defined category.
+events,EVT_0082,event_name,SRC_0088,Published event listing,সুরে লেখা গল্প,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0082,event_date,SRC_0088,Published event listing,2026-09-11,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0082,city,SRC_0088,Published event listing,Dhaka,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0082,venue,SRC_0088,Published event listing,"Platinum Grand, Banani",Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0082,platform_id,SRC_0088,Published event listing,PLT_0002,Pending,,2026-12-07,Listing evidence does not prove event occurrence.
+events,EVT_0082,category,SRC_0088,Event classification,Concert,Pending,,2026-12-07,Analyst-defined category.
+ticket_tiers,TIER_0001,tier_name,SRC_0079,Entry Fee,Single,Pending,,2026-12-07,Competition registration fee
+ticket_tiers,TIER_0001,price_bdt,SRC_0079,Entry Fee,430,Pending,,2026-12-07,Competition registration fee
+ticket_tiers,TIER_0001,price_basis,SRC_0079,Entry Fee,Unknown,Inconclusive,,2026-12-07,Competition registration fee
+ticket_tiers,TIER_0001,group_size,SRC_0079,Entry Fee,1,Pending,,2026-12-07,Competition registration fee
+ticket_tiers,TIER_0001,sold_out,SRC_0079,Entry Fee,Unknown,Inconclusive,,2026-12-07,Competition registration fee
+ticket_tiers,TIER_0001,tier_type,SRC_0079,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0002,tier_name,SRC_0079,Entry Fee,Double,Pending,,2026-12-07,Doubles competition registration fee
+ticket_tiers,TIER_0002,price_bdt,SRC_0079,Entry Fee,850,Pending,,2026-12-07,Doubles competition registration fee
+ticket_tiers,TIER_0002,price_basis,SRC_0079,Entry Fee,Unknown,Inconclusive,,2026-12-07,Doubles competition registration fee
+ticket_tiers,TIER_0002,group_size,SRC_0079,Entry Fee,2,Pending,,2026-12-07,Doubles competition registration fee
+ticket_tiers,TIER_0002,sold_out,SRC_0079,Entry Fee,Unknown,Inconclusive,,2026-12-07,Doubles competition registration fee
+ticket_tiers,TIER_0002,tier_type,SRC_0079,Ticket classification,Group,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0003,tier_name,SRC_0080,Event Details,Regular Ticket,Pending,,2026-12-07,Advertised regular ticket price
+ticket_tiers,TIER_0003,price_bdt,SRC_0080,Event Details,430,Pending,,2026-12-07,Advertised regular ticket price
+ticket_tiers,TIER_0003,price_basis,SRC_0080,Event Details,Unknown,Inconclusive,,2026-12-07,Advertised regular ticket price
+ticket_tiers,TIER_0003,sold_out,SRC_0080,Event Details,Unknown,Inconclusive,,2026-12-07,Advertised regular ticket price
+ticket_tiers,TIER_0003,tier_type,SRC_0080,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0004,tier_name,SRC_0081,Select Category,General Pass,Pending,,2026-12-07,Standard admission offering
+ticket_tiers,TIER_0004,price_bdt,SRC_0081,Select Category,999,Pending,,2026-12-07,Standard admission offering
+ticket_tiers,TIER_0004,price_basis,SRC_0081,Select Category,Unknown,Inconclusive,,2026-12-07,Standard admission offering
+ticket_tiers,TIER_0004,sold_out,SRC_0081,Select Category,Unknown,Inconclusive,,2026-12-07,Standard admission offering
+ticket_tiers,TIER_0004,tier_type,SRC_0081,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0005,tier_name,SRC_0081,Select Category,Premium Pass,Pending,,2026-12-07,Includes breakfast drinks and priority entry
+ticket_tiers,TIER_0005,price_bdt,SRC_0081,Select Category,1444,Pending,,2026-12-07,Includes breakfast drinks and priority entry
+ticket_tiers,TIER_0005,price_basis,SRC_0081,Select Category,Unknown,Inconclusive,,2026-12-07,Includes breakfast drinks and priority entry
+ticket_tiers,TIER_0005,sold_out,SRC_0081,Select Category,Unknown,Inconclusive,,2026-12-07,Includes breakfast drinks and priority entry
+ticket_tiers,TIER_0005,tier_type,SRC_0081,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0006,tier_name,SRC_0082,Ticket Prices,Early Bird,Pending,,2026-12-07,Historical advertised price
+ticket_tiers,TIER_0006,price_bdt,SRC_0082,Ticket Prices,300,Pending,,2026-12-07,Historical advertised price
+ticket_tiers,TIER_0006,price_basis,SRC_0082,Ticket Prices,Unknown,Inconclusive,,2026-12-07,Historical advertised price
+ticket_tiers,TIER_0006,sold_out,SRC_0082,Ticket Prices,Unknown,Inconclusive,,2026-12-07,Historical advertised price
+ticket_tiers,TIER_0006,tier_type,SRC_0082,Ticket classification,Early Bird,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0007,tier_name,SRC_0082,Ticket Prices,Online,Pending,,2026-12-07,Historical advertised price
+ticket_tiers,TIER_0007,price_bdt,SRC_0082,Ticket Prices,400,Pending,,2026-12-07,Historical advertised price
+ticket_tiers,TIER_0007,price_basis,SRC_0082,Ticket Prices,Unknown,Inconclusive,,2026-12-07,Historical advertised price
+ticket_tiers,TIER_0007,sold_out,SRC_0082,Ticket Prices,Unknown,Inconclusive,,2026-12-07,Historical advertised price
+ticket_tiers,TIER_0007,tier_type,SRC_0082,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0008,tier_name,SRC_0082,Ticket Prices,On-Spot,Pending,,2026-12-07,Historical advertised price
+ticket_tiers,TIER_0008,price_bdt,SRC_0082,Ticket Prices,500,Pending,,2026-12-07,Historical advertised price
+ticket_tiers,TIER_0008,price_basis,SRC_0082,Ticket Prices,Unknown,Inconclusive,,2026-12-07,Historical advertised price
+ticket_tiers,TIER_0008,sold_out,SRC_0082,Ticket Prices,Unknown,Inconclusive,,2026-12-07,Historical advertised price
+ticket_tiers,TIER_0008,tier_type,SRC_0082,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0009,tier_name,SRC_0083,Ticket Category,Early Bird Tickets,Pending,,2026-12-07,Available until January 31 according to event description
+ticket_tiers,TIER_0009,price_bdt,SRC_0083,Ticket Category,500,Pending,,2026-12-07,Available until January 31 according to event description
+ticket_tiers,TIER_0009,price_basis,SRC_0083,Ticket Category,Unknown,Inconclusive,,2026-12-07,Available until January 31 according to event description
+ticket_tiers,TIER_0009,sold_out,SRC_0083,Ticket Category,Unknown,Inconclusive,,2026-12-07,Available until January 31 according to event description
+ticket_tiers,TIER_0009,tier_type,SRC_0083,Ticket classification,Early Bird,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0010,tier_name,SRC_0083,Ticket Category,Regular Tickets,Pending,,2026-12-07,Historical advertised price
+ticket_tiers,TIER_0010,price_bdt,SRC_0083,Ticket Category,700,Pending,,2026-12-07,Historical advertised price
+ticket_tiers,TIER_0010,price_basis,SRC_0083,Ticket Category,Unknown,Inconclusive,,2026-12-07,Historical advertised price
+ticket_tiers,TIER_0010,sold_out,SRC_0083,Ticket Category,Unknown,Inconclusive,,2026-12-07,Historical advertised price
+ticket_tiers,TIER_0010,tier_type,SRC_0083,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0011,tier_name,SRC_0084,Ticket Category,Student Ticket,Pending,,2026-12-07,Student admission
+ticket_tiers,TIER_0011,price_bdt,SRC_0084,Ticket Category,200,Pending,,2026-12-07,Student admission
+ticket_tiers,TIER_0011,price_basis,SRC_0084,Ticket Category,Unknown,Inconclusive,,2026-12-07,Student admission
+ticket_tiers,TIER_0011,sold_out,SRC_0084,Ticket Category,Unknown,Inconclusive,,2026-12-07,Student admission
+ticket_tiers,TIER_0011,tier_type,SRC_0084,Ticket classification,Student,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0012,tier_name,SRC_0084,Ticket Category,Economy Class,Pending,,2026-12-07,Economy admission
+ticket_tiers,TIER_0012,price_bdt,SRC_0084,Ticket Category,300,Pending,,2026-12-07,Economy admission
+ticket_tiers,TIER_0012,price_basis,SRC_0084,Ticket Category,Unknown,Inconclusive,,2026-12-07,Economy admission
+ticket_tiers,TIER_0012,sold_out,SRC_0084,Ticket Category,Unknown,Inconclusive,,2026-12-07,Economy admission
+ticket_tiers,TIER_0012,tier_type,SRC_0084,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0013,tier_name,SRC_0084,Ticket Category,Business Class,Pending,,2026-12-07,Business class admission
+ticket_tiers,TIER_0013,price_bdt,SRC_0084,Ticket Category,500,Pending,,2026-12-07,Business class admission
+ticket_tiers,TIER_0013,price_basis,SRC_0084,Ticket Category,Unknown,Inconclusive,,2026-12-07,Business class admission
+ticket_tiers,TIER_0013,sold_out,SRC_0084,Ticket Category,Unknown,Inconclusive,,2026-12-07,Business class admission
+ticket_tiers,TIER_0013,tier_type,SRC_0084,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0014,tier_name,SRC_0084,Ticket Category,First class,Pending,,2026-12-07,First class admission
+ticket_tiers,TIER_0014,price_bdt,SRC_0084,Ticket Category,700,Pending,,2026-12-07,First class admission
+ticket_tiers,TIER_0014,price_basis,SRC_0084,Ticket Category,Unknown,Inconclusive,,2026-12-07,First class admission
+ticket_tiers,TIER_0014,sold_out,SRC_0084,Ticket Category,Unknown,Inconclusive,,2026-12-07,First class admission
+ticket_tiers,TIER_0014,tier_type,SRC_0084,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0015,tier_name,SRC_0085,Event Description,Early bird,Pending,,2026-12-07,Historical advertised price
+ticket_tiers,TIER_0015,price_bdt,SRC_0085,Event Description,300,Pending,,2026-12-07,Historical advertised price
+ticket_tiers,TIER_0015,price_basis,SRC_0085,Event Description,Unknown,Inconclusive,,2026-12-07,Historical advertised price
+ticket_tiers,TIER_0015,sold_out,SRC_0085,Event Description,Unknown,Inconclusive,,2026-12-07,Historical advertised price
+ticket_tiers,TIER_0015,tier_type,SRC_0085,Ticket classification,Early Bird,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0016,tier_name,SRC_0085,Event Description,On spot,Pending,,2026-12-07,Historical advertised price
+ticket_tiers,TIER_0016,price_bdt,SRC_0085,Event Description,400,Pending,,2026-12-07,Historical advertised price
+ticket_tiers,TIER_0016,price_basis,SRC_0085,Event Description,Unknown,Inconclusive,,2026-12-07,Historical advertised price
+ticket_tiers,TIER_0016,sold_out,SRC_0085,Event Description,Unknown,Inconclusive,,2026-12-07,Historical advertised price
+ticket_tiers,TIER_0016,tier_type,SRC_0085,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0017,tier_name,SRC_0086,What to expect,Ticket,Pending,,2026-12-07,Includes food
+ticket_tiers,TIER_0017,price_bdt,SRC_0086,What to expect,1500,Pending,,2026-12-07,Includes food
+ticket_tiers,TIER_0017,price_basis,SRC_0086,What to expect,Unknown,Inconclusive,,2026-12-07,Includes food
+ticket_tiers,TIER_0017,sold_out,SRC_0086,What to expect,Unknown,Inconclusive,,2026-12-07,Includes food
+ticket_tiers,TIER_0017,tier_type,SRC_0086,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0018,tier_name,SRC_0087,What to expect,Ticket,Pending,,2026-12-07,Historical advertised price
+ticket_tiers,TIER_0018,price_bdt,SRC_0087,What to expect,700,Pending,,2026-12-07,Historical advertised price
+ticket_tiers,TIER_0018,price_basis,SRC_0087,What to expect,Unknown,Inconclusive,,2026-12-07,Historical advertised price
+ticket_tiers,TIER_0018,sold_out,SRC_0087,What to expect,Unknown,Inconclusive,,2026-12-07,Historical advertised price
+ticket_tiers,TIER_0018,tier_type,SRC_0087,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0019,tier_name,SRC_0088,What to expect,Ticket Price,Pending,,2026-12-07,Historical advertised price
+ticket_tiers,TIER_0019,price_bdt,SRC_0088,What to expect,1000,Pending,,2026-12-07,Historical advertised price
+ticket_tiers,TIER_0019,price_basis,SRC_0088,What to expect,Unknown,Inconclusive,,2026-12-07,Historical advertised price
+ticket_tiers,TIER_0019,sold_out,SRC_0088,What to expect,Unknown,Inconclusive,,2026-12-07,Historical advertised price
+ticket_tiers,TIER_0019,tier_type,SRC_0088,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0020,tier_name,SRC_0006,Select Category,Regular Ticket,Pending,,2026-12-07,Standard entry pass
+ticket_tiers,TIER_0020,price_bdt,SRC_0006,Select Category,400,Pending,,2026-12-07,Standard entry pass
+ticket_tiers,TIER_0020,price_basis,SRC_0006,Select Category,Unknown,Inconclusive,,2026-12-07,Standard entry pass
+ticket_tiers,TIER_0020,sold_out,SRC_0006,Select Category,Unknown,Inconclusive,,2026-12-07,Standard entry pass
+ticket_tiers,TIER_0020,tier_type,SRC_0006,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0021,tier_name,SRC_0006,Select Category,Buy 1 Get 1,Pending,,2026-12-07,Promotional offering with redemption conditions unverified
+ticket_tiers,TIER_0021,price_bdt,SRC_0006,Select Category,400,Pending,,2026-12-07,Promotional offering with redemption conditions unverified
+ticket_tiers,TIER_0021,price_basis,SRC_0006,Select Category,Unknown,Inconclusive,,2026-12-07,Promotional offering with redemption conditions unverified
+ticket_tiers,TIER_0021,sold_out,SRC_0006,Select Category,Unknown,Inconclusive,,2026-12-07,Promotional offering with redemption conditions unverified
+ticket_tiers,TIER_0021,tier_type,SRC_0006,Ticket classification,Group,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0022,tier_name,SRC_0006,Select Category,Primum Pass,Pending,,2026-12-07,Includes additional benefits
+ticket_tiers,TIER_0022,price_bdt,SRC_0006,Select Category,1000,Pending,,2026-12-07,Includes additional benefits
+ticket_tiers,TIER_0022,price_basis,SRC_0006,Select Category,Unknown,Inconclusive,,2026-12-07,Includes additional benefits
+ticket_tiers,TIER_0022,sold_out,SRC_0006,Select Category,Unknown,Inconclusive,,2026-12-07,Includes additional benefits
+ticket_tiers,TIER_0022,tier_type,SRC_0006,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0023,tier_name,SRC_0006,Select Category,MegaCon Bayblade Championship,Pending,,2026-12-07,Admission and competition registration
+ticket_tiers,TIER_0023,price_bdt,SRC_0006,Select Category,500,Pending,,2026-12-07,Admission and competition registration
+ticket_tiers,TIER_0023,price_basis,SRC_0006,Select Category,Unknown,Inconclusive,,2026-12-07,Admission and competition registration
+ticket_tiers,TIER_0023,sold_out,SRC_0006,Select Category,Unknown,Inconclusive,,2026-12-07,Admission and competition registration
+ticket_tiers,TIER_0023,tier_type,SRC_0006,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0024,tier_name,SRC_0007,Select Category,General,Pending,,2026-12-07,Comedy session admission
+ticket_tiers,TIER_0024,price_bdt,SRC_0007,Select Category,200,Pending,,2026-12-07,Comedy session admission
+ticket_tiers,TIER_0024,price_basis,SRC_0007,Select Category,Unknown,Inconclusive,,2026-12-07,Comedy session admission
+ticket_tiers,TIER_0024,sold_out,SRC_0007,Select Category,Unknown,Inconclusive,,2026-12-07,Comedy session admission
+ticket_tiers,TIER_0024,tier_type,SRC_0007,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0025,tier_name,SRC_0007,Select Category,Attendance+Drinks,Pending,,2026-12-07,Admission with drink
+ticket_tiers,TIER_0025,price_bdt,SRC_0007,Select Category,450,Pending,,2026-12-07,Admission with drink
+ticket_tiers,TIER_0025,price_basis,SRC_0007,Select Category,Unknown,Inconclusive,,2026-12-07,Admission with drink
+ticket_tiers,TIER_0025,sold_out,SRC_0007,Select Category,Unknown,Inconclusive,,2026-12-07,Admission with drink
+ticket_tiers,TIER_0025,tier_type,SRC_0007,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0026,tier_name,SRC_0008,About,Online Ticket,Pending,,2026-12-07,Historical online price
+ticket_tiers,TIER_0026,price_bdt,SRC_0008,About,300,Pending,,2026-12-07,Historical online price
+ticket_tiers,TIER_0026,price_basis,SRC_0008,About,Unknown,Inconclusive,,2026-12-07,Historical online price
+ticket_tiers,TIER_0026,sold_out,SRC_0008,About,Unknown,Inconclusive,,2026-12-07,Historical online price
+ticket_tiers,TIER_0026,tier_type,SRC_0008,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0027,tier_name,SRC_0008,About,On-Spot Ticket,Pending,,2026-12-07,Historical gate price
+ticket_tiers,TIER_0027,price_bdt,SRC_0008,About,400,Pending,,2026-12-07,Historical gate price
+ticket_tiers,TIER_0027,price_basis,SRC_0008,About,Unknown,Inconclusive,,2026-12-07,Historical gate price
+ticket_tiers,TIER_0027,sold_out,SRC_0008,About,Unknown,Inconclusive,,2026-12-07,Historical gate price
+ticket_tiers,TIER_0027,tier_type,SRC_0008,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0028,tier_name,SRC_0037,Event Ticket,Unspecified (BDT 500),Pending,,2026-12-07,Tier name not published
+ticket_tiers,TIER_0028,price_bdt,SRC_0037,Event Ticket,500,Pending,,2026-12-07,Tier name not published
+ticket_tiers,TIER_0028,price_basis,SRC_0037,Event Ticket,Unknown,Inconclusive,,2026-12-07,Tier name not published
+ticket_tiers,TIER_0028,sold_out,SRC_0037,Event Ticket,Unknown,Inconclusive,,2026-12-07,Tier name not published
+ticket_tiers,TIER_0028,tier_type,SRC_0037,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0029,tier_name,SRC_0037,Event Ticket,Unspecified (BDT 300),Pending,,2026-12-07,Tier name not published
+ticket_tiers,TIER_0029,price_bdt,SRC_0037,Event Ticket,300,Pending,,2026-12-07,Tier name not published
+ticket_tiers,TIER_0029,price_basis,SRC_0037,Event Ticket,Unknown,Inconclusive,,2026-12-07,Tier name not published
+ticket_tiers,TIER_0029,sold_out,SRC_0037,Event Ticket,Unknown,Inconclusive,,2026-12-07,Tier name not published
+ticket_tiers,TIER_0029,tier_type,SRC_0037,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0030,tier_name,SRC_0037,Event Ticket,Unspecified (BDT 200),Pending,,2026-12-07,Tier name not published
+ticket_tiers,TIER_0030,price_bdt,SRC_0037,Event Ticket,200,Pending,,2026-12-07,Tier name not published
+ticket_tiers,TIER_0030,price_basis,SRC_0037,Event Ticket,Unknown,Inconclusive,,2026-12-07,Tier name not published
+ticket_tiers,TIER_0030,sold_out,SRC_0037,Event Ticket,Unknown,Inconclusive,,2026-12-07,Tier name not published
+ticket_tiers,TIER_0030,tier_type,SRC_0037,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0031,tier_name,SRC_0037,Event Ticket,Student Price,Pending,,2026-12-07,Explicit student price
+ticket_tiers,TIER_0031,price_bdt,SRC_0037,Event Ticket,120,Pending,,2026-12-07,Explicit student price
+ticket_tiers,TIER_0031,price_basis,SRC_0037,Event Ticket,Unknown,Inconclusive,,2026-12-07,Explicit student price
+ticket_tiers,TIER_0031,sold_out,SRC_0037,Event Ticket,Unknown,Inconclusive,,2026-12-07,Explicit student price
+ticket_tiers,TIER_0031,tier_type,SRC_0037,Ticket classification,Student,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0032,tier_name,SRC_0032,Tickets and Event Policies,General,Pending,,2026-12-07,One-person admission
+ticket_tiers,TIER_0032,price_bdt,SRC_0032,Tickets and Event Policies,1999,Pending,,2026-12-07,One-person admission
+ticket_tiers,TIER_0032,price_basis,SRC_0032,Tickets and Event Policies,Unknown,Inconclusive,,2026-12-07,One-person admission
+ticket_tiers,TIER_0032,group_size,SRC_0032,Tickets and Event Policies,1,Pending,,2026-12-07,One-person admission
+ticket_tiers,TIER_0032,sold_out,SRC_0032,Tickets and Event Policies,Unknown,Inconclusive,,2026-12-07,One-person admission
+ticket_tiers,TIER_0032,tier_type,SRC_0032,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0033,tier_name,SRC_0032,Tickets and Event Policies,Front Row,Pending,,2026-12-07,One-person front row admission
+ticket_tiers,TIER_0033,price_bdt,SRC_0032,Tickets and Event Policies,3999,Pending,,2026-12-07,One-person front row admission
+ticket_tiers,TIER_0033,price_basis,SRC_0032,Tickets and Event Policies,Unknown,Inconclusive,,2026-12-07,One-person front row admission
+ticket_tiers,TIER_0033,group_size,SRC_0032,Tickets and Event Policies,1,Pending,,2026-12-07,One-person front row admission
+ticket_tiers,TIER_0033,sold_out,SRC_0032,Tickets and Event Policies,Unknown,Inconclusive,,2026-12-07,One-person front row admission
+ticket_tiers,TIER_0033,tier_type,SRC_0032,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0034,tier_name,SRC_0010,Registration,General admission,Pending,,2026-12-07,Open registration displayed; separate BDT 25 service fee
+ticket_tiers,TIER_0034,price_bdt,SRC_0010,Registration,500,Pending,,2026-12-07,Open registration displayed; separate BDT 25 service fee
+ticket_tiers,TIER_0034,price_basis,SRC_0010,Registration,Base,Pending,,2026-12-07,Open registration displayed; separate BDT 25 service fee
+ticket_tiers,TIER_0034,service_fee_bdt,SRC_0010,Registration,25,Pending,,2026-12-07,Open registration displayed; separate BDT 25 service fee
+ticket_tiers,TIER_0034,group_size,SRC_0010,Registration,1,Pending,,2026-12-07,Open registration displayed; separate BDT 25 service fee
+ticket_tiers,TIER_0034,sold_out,SRC_0010,Registration,N,Pending,,2026-12-07,Open registration displayed; separate BDT 25 service fee
+ticket_tiers,TIER_0034,tier_type,SRC_0010,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0035,tier_name,SRC_0011,Registration,Entry Pass,Pending,,2026-12-07,Open registration displayed; separate BDT 85 service fee
+ticket_tiers,TIER_0035,price_bdt,SRC_0011,Registration,1615,Pending,,2026-12-07,Open registration displayed; separate BDT 85 service fee
+ticket_tiers,TIER_0035,price_basis,SRC_0011,Registration,Base,Pending,,2026-12-07,Open registration displayed; separate BDT 85 service fee
+ticket_tiers,TIER_0035,service_fee_bdt,SRC_0011,Registration,85,Pending,,2026-12-07,Open registration displayed; separate BDT 85 service fee
+ticket_tiers,TIER_0035,group_size,SRC_0011,Registration,1,Pending,,2026-12-07,Open registration displayed; separate BDT 85 service fee
+ticket_tiers,TIER_0035,sold_out,SRC_0011,Registration,N,Pending,,2026-12-07,Open registration displayed; separate BDT 85 service fee
+ticket_tiers,TIER_0035,tier_type,SRC_0011,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0036,tier_name,SRC_0013,Tickets,Quiz Mania 2.0,Pending,,2026-12-07,Three-day entry for eligible students
+ticket_tiers,TIER_0036,price_bdt,SRC_0013,Tickets,50,Pending,,2026-12-07,Three-day entry for eligible students
+ticket_tiers,TIER_0036,price_basis,SRC_0013,Tickets,Unknown,Inconclusive,,2026-12-07,Three-day entry for eligible students
+ticket_tiers,TIER_0036,sold_out,SRC_0013,Tickets,Unknown,Inconclusive,,2026-12-07,Three-day entry for eligible students
+ticket_tiers,TIER_0036,tier_type,SRC_0013,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0037,tier_name,SRC_0017,Ticket Categories,Standing Pass,Pending,,2026-12-07,Standing admission
+ticket_tiers,TIER_0037,price_bdt,SRC_0017,Ticket Categories,300,Pending,,2026-12-07,Standing admission
+ticket_tiers,TIER_0037,price_basis,SRC_0017,Ticket Categories,Unknown,Inconclusive,,2026-12-07,Standing admission
+ticket_tiers,TIER_0037,sold_out,SRC_0017,Ticket Categories,Unknown,Inconclusive,,2026-12-07,Standing admission
+ticket_tiers,TIER_0037,tier_type,SRC_0017,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0038,tier_name,SRC_0017,Ticket Categories,Gallery Pass,Pending,,2026-12-07,Gallery admission
+ticket_tiers,TIER_0038,price_bdt,SRC_0017,Ticket Categories,500,Pending,,2026-12-07,Gallery admission
+ticket_tiers,TIER_0038,price_basis,SRC_0017,Ticket Categories,Unknown,Inconclusive,,2026-12-07,Gallery admission
+ticket_tiers,TIER_0038,sold_out,SRC_0017,Ticket Categories,Unknown,Inconclusive,,2026-12-07,Gallery admission
+ticket_tiers,TIER_0038,tier_type,SRC_0017,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0039,tier_name,SRC_0017,Ticket Categories,Seating Pass,Pending,,2026-12-07,Seated admission
+ticket_tiers,TIER_0039,price_bdt,SRC_0017,Ticket Categories,700,Pending,,2026-12-07,Seated admission
+ticket_tiers,TIER_0039,price_basis,SRC_0017,Ticket Categories,Unknown,Inconclusive,,2026-12-07,Seated admission
+ticket_tiers,TIER_0039,sold_out,SRC_0017,Ticket Categories,Unknown,Inconclusive,,2026-12-07,Seated admission
+ticket_tiers,TIER_0039,tier_type,SRC_0017,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0040,tier_name,SRC_0018,Ticket Categories,General Pass,Pending,,2026-12-07,General theatre admission
+ticket_tiers,TIER_0040,price_bdt,SRC_0018,Ticket Categories,300,Pending,,2026-12-07,General theatre admission
+ticket_tiers,TIER_0040,price_basis,SRC_0018,Ticket Categories,Unknown,Inconclusive,,2026-12-07,General theatre admission
+ticket_tiers,TIER_0040,sold_out,SRC_0018,Ticket Categories,Unknown,Inconclusive,,2026-12-07,General theatre admission
+ticket_tiers,TIER_0040,tier_type,SRC_0018,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0041,tier_name,SRC_0018,Ticket Categories,Front Row Pass,Pending,,2026-12-07,Front row theatre admission
+ticket_tiers,TIER_0041,price_bdt,SRC_0018,Ticket Categories,500,Pending,,2026-12-07,Front row theatre admission
+ticket_tiers,TIER_0041,price_basis,SRC_0018,Ticket Categories,Unknown,Inconclusive,,2026-12-07,Front row theatre admission
+ticket_tiers,TIER_0041,sold_out,SRC_0018,Ticket Categories,Unknown,Inconclusive,,2026-12-07,Front row theatre admission
+ticket_tiers,TIER_0041,tier_type,SRC_0018,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0042,tier_name,SRC_0027,Registration,সিনেমা,Pending,,2026-12-07,Separate BDT 10 service fee
+ticket_tiers,TIER_0042,price_bdt,SRC_0027,Registration,100,Pending,,2026-12-07,Separate BDT 10 service fee
+ticket_tiers,TIER_0042,price_basis,SRC_0027,Registration,Base,Pending,,2026-12-07,Separate BDT 10 service fee
+ticket_tiers,TIER_0042,service_fee_bdt,SRC_0027,Registration,10,Pending,,2026-12-07,Separate BDT 10 service fee
+ticket_tiers,TIER_0042,group_size,SRC_0027,Registration,1,Pending,,2026-12-07,Separate BDT 10 service fee
+ticket_tiers,TIER_0042,sold_out,SRC_0027,Registration,Unknown,Inconclusive,,2026-12-07,Separate BDT 10 service fee
+ticket_tiers,TIER_0042,tier_type,SRC_0027,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0043,tier_name,SRC_0027,Registration,মঞ্চ নাটক,Pending,,2026-12-07,Separate BDT 15 service fee
+ticket_tiers,TIER_0043,price_bdt,SRC_0027,Registration,300,Pending,,2026-12-07,Separate BDT 15 service fee
+ticket_tiers,TIER_0043,price_basis,SRC_0027,Registration,Base,Pending,,2026-12-07,Separate BDT 15 service fee
+ticket_tiers,TIER_0043,service_fee_bdt,SRC_0027,Registration,15,Pending,,2026-12-07,Separate BDT 15 service fee
+ticket_tiers,TIER_0043,group_size,SRC_0027,Registration,1,Pending,,2026-12-07,Separate BDT 15 service fee
+ticket_tiers,TIER_0043,sold_out,SRC_0027,Registration,Unknown,Inconclusive,,2026-12-07,Separate BDT 15 service fee
+ticket_tiers,TIER_0043,tier_type,SRC_0027,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0044,tier_name,SRC_0027,Registration,সিনেমা ও নাটক,Pending,,2026-12-07,Combined admission; separate BDT 15 service fee
+ticket_tiers,TIER_0044,price_bdt,SRC_0027,Registration,300,Pending,,2026-12-07,Combined admission; separate BDT 15 service fee
+ticket_tiers,TIER_0044,price_basis,SRC_0027,Registration,Base,Pending,,2026-12-07,Combined admission; separate BDT 15 service fee
+ticket_tiers,TIER_0044,service_fee_bdt,SRC_0027,Registration,15,Pending,,2026-12-07,Combined admission; separate BDT 15 service fee
+ticket_tiers,TIER_0044,group_size,SRC_0027,Registration,1,Pending,,2026-12-07,Combined admission; separate BDT 15 service fee
+ticket_tiers,TIER_0044,sold_out,SRC_0027,Registration,Unknown,Inconclusive,,2026-12-07,Combined admission; separate BDT 15 service fee
+ticket_tiers,TIER_0044,tier_type,SRC_0027,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0045,tier_name,SRC_0027,Registration,স্টুডেন্ট টিকেট (both),Pending,,2026-12-07,Student combined admission; separate BDT 15 service fee
+ticket_tiers,TIER_0045,price_bdt,SRC_0027,Registration,200,Pending,,2026-12-07,Student combined admission; separate BDT 15 service fee
+ticket_tiers,TIER_0045,price_basis,SRC_0027,Registration,Base,Pending,,2026-12-07,Student combined admission; separate BDT 15 service fee
+ticket_tiers,TIER_0045,service_fee_bdt,SRC_0027,Registration,15,Pending,,2026-12-07,Student combined admission; separate BDT 15 service fee
+ticket_tiers,TIER_0045,group_size,SRC_0027,Registration,1,Pending,,2026-12-07,Student combined admission; separate BDT 15 service fee
+ticket_tiers,TIER_0045,sold_out,SRC_0027,Registration,Unknown,Inconclusive,,2026-12-07,Student combined admission; separate BDT 15 service fee
+ticket_tiers,TIER_0045,tier_type,SRC_0027,Ticket classification,Student,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0046,tier_name,SRC_0028,Registration,Registration,Pending,,2026-12-07,Open registration displayed; separate BDT 15 service fee
+ticket_tiers,TIER_0046,price_bdt,SRC_0028,Registration,250,Pending,,2026-12-07,Open registration displayed; separate BDT 15 service fee
+ticket_tiers,TIER_0046,price_basis,SRC_0028,Registration,Base,Pending,,2026-12-07,Open registration displayed; separate BDT 15 service fee
+ticket_tiers,TIER_0046,service_fee_bdt,SRC_0028,Registration,15,Pending,,2026-12-07,Open registration displayed; separate BDT 15 service fee
+ticket_tiers,TIER_0046,group_size,SRC_0028,Registration,1,Pending,,2026-12-07,Open registration displayed; separate BDT 15 service fee
+ticket_tiers,TIER_0046,sold_out,SRC_0028,Registration,N,Pending,,2026-12-07,Open registration displayed; separate BDT 15 service fee
+ticket_tiers,TIER_0046,tier_type,SRC_0028,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0047,tier_name,SRC_0048,Event Details and Availability,Event Registration,Pending,,2026-12-07,Archived page explicitly displays Sold Out; merchandise and meal add-ons excluded
+ticket_tiers,TIER_0047,price_bdt,SRC_0048,Event Details and Availability,300,Pending,,2026-12-07,Archived page explicitly displays Sold Out; merchandise and meal add-ons excluded
+ticket_tiers,TIER_0047,price_basis,SRC_0048,Event Details and Availability,Unknown,Inconclusive,,2026-12-07,Archived page explicitly displays Sold Out; merchandise and meal add-ons excluded
+ticket_tiers,TIER_0047,sold_out,SRC_0048,Event Details and Availability,Y,Pending,,2026-12-07,Archived page explicitly displays Sold Out; merchandise and meal add-ons excluded
+ticket_tiers,TIER_0047,tier_type,SRC_0048,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0048,tier_name,SRC_0049,Event Details,Registration,Pending,,2026-12-07,Per participant; registration marked closed
+ticket_tiers,TIER_0048,price_bdt,SRC_0049,Event Details,500,Pending,,2026-12-07,Per participant; registration marked closed
+ticket_tiers,TIER_0048,price_basis,SRC_0049,Event Details,Unknown,Inconclusive,,2026-12-07,Per participant; registration marked closed
+ticket_tiers,TIER_0048,group_size,SRC_0049,Event Details,1,Pending,,2026-12-07,Per participant; registration marked closed
+ticket_tiers,TIER_0048,sold_out,SRC_0049,Event Details,Unknown,Inconclusive,,2026-12-07,Per participant; registration marked closed
+ticket_tiers,TIER_0048,tier_type,SRC_0049,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0049,tier_name,SRC_0052,About,Unspecified (BDT 250),Pending,,2026-12-07,Published ticket price
+ticket_tiers,TIER_0049,price_bdt,SRC_0052,About,250,Pending,,2026-12-07,Published ticket price
+ticket_tiers,TIER_0049,price_basis,SRC_0052,About,Unknown,Inconclusive,,2026-12-07,Published ticket price
+ticket_tiers,TIER_0049,sold_out,SRC_0052,About,Unknown,Inconclusive,,2026-12-07,Published ticket price
+ticket_tiers,TIER_0049,tier_type,SRC_0052,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0050,tier_name,SRC_0051,Ticket and Entry Info,All Access,Pending,,2026-12-07,Visitor admission
+ticket_tiers,TIER_0050,price_bdt,SRC_0051,Ticket and Entry Info,250,Pending,,2026-12-07,Visitor admission
+ticket_tiers,TIER_0050,price_basis,SRC_0051,Ticket and Entry Info,Unknown,Inconclusive,,2026-12-07,Visitor admission
+ticket_tiers,TIER_0050,sold_out,SRC_0051,Ticket and Entry Info,Unknown,Inconclusive,,2026-12-07,Visitor admission
+ticket_tiers,TIER_0050,tier_type,SRC_0051,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0051,tier_name,SRC_0069,Ticket Pricing,Special Deal,Pending,,2026-12-07,Advertised promotional price
+ticket_tiers,TIER_0051,price_bdt,SRC_0069,Ticket Pricing,7000,Pending,,2026-12-07,Advertised promotional price
+ticket_tiers,TIER_0051,price_basis,SRC_0069,Ticket Pricing,Unknown,Inconclusive,,2026-12-07,Advertised promotional price
+ticket_tiers,TIER_0051,sold_out,SRC_0069,Ticket Pricing,Unknown,Inconclusive,,2026-12-07,Advertised promotional price
+ticket_tiers,TIER_0051,tier_type,SRC_0069,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0052,tier_name,SRC_0069,Ticket Pricing,Early Bird,Pending,,2026-12-07,Advertised advance purchase price
+ticket_tiers,TIER_0052,price_bdt,SRC_0069,Ticket Pricing,10000,Pending,,2026-12-07,Advertised advance purchase price
+ticket_tiers,TIER_0052,price_basis,SRC_0069,Ticket Pricing,Unknown,Inconclusive,,2026-12-07,Advertised advance purchase price
+ticket_tiers,TIER_0052,sold_out,SRC_0069,Ticket Pricing,Unknown,Inconclusive,,2026-12-07,Advertised advance purchase price
+ticket_tiers,TIER_0052,tier_type,SRC_0069,Ticket classification,Early Bird,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0053,tier_name,SRC_0069,Ticket Pricing,Regular,Pending,,2026-12-07,Advertised regular price
+ticket_tiers,TIER_0053,price_bdt,SRC_0069,Ticket Pricing,12000,Pending,,2026-12-07,Advertised regular price
+ticket_tiers,TIER_0053,price_basis,SRC_0069,Ticket Pricing,Unknown,Inconclusive,,2026-12-07,Advertised regular price
+ticket_tiers,TIER_0053,sold_out,SRC_0069,Ticket Pricing,Unknown,Inconclusive,,2026-12-07,Advertised regular price
+ticket_tiers,TIER_0053,tier_type,SRC_0069,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0054,tier_name,SRC_0069,Ticket Pricing,Gate Entry,Pending,,2026-12-07,Advertised event-day price
+ticket_tiers,TIER_0054,price_bdt,SRC_0069,Ticket Pricing,15000,Pending,,2026-12-07,Advertised event-day price
+ticket_tiers,TIER_0054,price_basis,SRC_0069,Ticket Pricing,Unknown,Inconclusive,,2026-12-07,Advertised event-day price
+ticket_tiers,TIER_0054,sold_out,SRC_0069,Ticket Pricing,Unknown,Inconclusive,,2026-12-07,Advertised event-day price
+ticket_tiers,TIER_0054,tier_type,SRC_0069,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0055,tier_name,SRC_0070,Tickets,Wave 2,Pending,,2026-12-07,Historical pricing phase
+ticket_tiers,TIER_0055,price_bdt,SRC_0070,Tickets,4000,Pending,,2026-12-07,Historical pricing phase
+ticket_tiers,TIER_0055,price_basis,SRC_0070,Tickets,Unknown,Inconclusive,,2026-12-07,Historical pricing phase
+ticket_tiers,TIER_0055,sold_out,SRC_0070,Tickets,Unknown,Inconclusive,,2026-12-07,Historical pricing phase
+ticket_tiers,TIER_0055,tier_type,SRC_0070,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0056,tier_name,SRC_0070,Tickets,Wave 3,Pending,,2026-12-07,Historical pricing phase
+ticket_tiers,TIER_0056,price_bdt,SRC_0070,Tickets,5000,Pending,,2026-12-07,Historical pricing phase
+ticket_tiers,TIER_0056,price_basis,SRC_0070,Tickets,Unknown,Inconclusive,,2026-12-07,Historical pricing phase
+ticket_tiers,TIER_0056,sold_out,SRC_0070,Tickets,Unknown,Inconclusive,,2026-12-07,Historical pricing phase
+ticket_tiers,TIER_0056,tier_type,SRC_0070,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0057,tier_name,SRC_0070,Tickets,Gate,Pending,,2026-12-07,Gate price subject to availability
+ticket_tiers,TIER_0057,price_bdt,SRC_0070,Tickets,6000,Pending,,2026-12-07,Gate price subject to availability
+ticket_tiers,TIER_0057,price_basis,SRC_0070,Tickets,Unknown,Inconclusive,,2026-12-07,Gate price subject to availability
+ticket_tiers,TIER_0057,sold_out,SRC_0070,Tickets,Unknown,Inconclusive,,2026-12-07,Gate price subject to availability
+ticket_tiers,TIER_0057,tier_type,SRC_0070,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0058,tier_name,SRC_0071,Ticket Waves,Wave 1,Pending,,2026-12-07,Historical pricing phase
+ticket_tiers,TIER_0058,price_bdt,SRC_0071,Ticket Waves,3000,Pending,,2026-12-07,Historical pricing phase
+ticket_tiers,TIER_0058,price_basis,SRC_0071,Ticket Waves,Unknown,Inconclusive,,2026-12-07,Historical pricing phase
+ticket_tiers,TIER_0058,sold_out,SRC_0071,Ticket Waves,Unknown,Inconclusive,,2026-12-07,Historical pricing phase
+ticket_tiers,TIER_0058,tier_type,SRC_0071,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0059,tier_name,SRC_0071,Ticket Waves,Wave 2,Pending,,2026-12-07,Historical pricing phase
+ticket_tiers,TIER_0059,price_bdt,SRC_0071,Ticket Waves,4000,Pending,,2026-12-07,Historical pricing phase
+ticket_tiers,TIER_0059,price_basis,SRC_0071,Ticket Waves,Unknown,Inconclusive,,2026-12-07,Historical pricing phase
+ticket_tiers,TIER_0059,sold_out,SRC_0071,Ticket Waves,Unknown,Inconclusive,,2026-12-07,Historical pricing phase
+ticket_tiers,TIER_0059,tier_type,SRC_0071,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0060,tier_name,SRC_0071,Ticket Waves,Wave 3,Pending,,2026-12-07,Historical pricing phase
+ticket_tiers,TIER_0060,price_bdt,SRC_0071,Ticket Waves,5000,Pending,,2026-12-07,Historical pricing phase
+ticket_tiers,TIER_0060,price_basis,SRC_0071,Ticket Waves,Unknown,Inconclusive,,2026-12-07,Historical pricing phase
+ticket_tiers,TIER_0060,sold_out,SRC_0071,Ticket Waves,Unknown,Inconclusive,,2026-12-07,Historical pricing phase
+ticket_tiers,TIER_0060,tier_type,SRC_0071,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0061,tier_name,SRC_0071,Ticket Waves,Gate Entry,Pending,,2026-12-07,Gate price subject to capacity
+ticket_tiers,TIER_0061,price_bdt,SRC_0071,Ticket Waves,6000,Pending,,2026-12-07,Gate price subject to capacity
+ticket_tiers,TIER_0061,price_basis,SRC_0071,Ticket Waves,Unknown,Inconclusive,,2026-12-07,Gate price subject to capacity
+ticket_tiers,TIER_0061,sold_out,SRC_0071,Ticket Waves,Unknown,Inconclusive,,2026-12-07,Gate price subject to capacity
+ticket_tiers,TIER_0061,tier_type,SRC_0071,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0062,tier_name,SRC_0074,About and Event Policies,Unspecified (BDT 300),Pending,,2026-12-07,Tier name not published
+ticket_tiers,TIER_0062,price_bdt,SRC_0074,About and Event Policies,300,Pending,,2026-12-07,Tier name not published
+ticket_tiers,TIER_0062,price_basis,SRC_0074,About and Event Policies,Unknown,Inconclusive,,2026-12-07,Tier name not published
+ticket_tiers,TIER_0062,group_size,SRC_0074,About and Event Policies,1,Pending,,2026-12-07,Tier name not published
+ticket_tiers,TIER_0062,sold_out,SRC_0074,About and Event Policies,Unknown,Inconclusive,,2026-12-07,Tier name not published
+ticket_tiers,TIER_0062,tier_type,SRC_0074,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0063,tier_name,SRC_0074,About and Event Policies,Unspecified (BDT 500),Pending,,2026-12-07,Tier name not published
+ticket_tiers,TIER_0063,price_bdt,SRC_0074,About and Event Policies,500,Pending,,2026-12-07,Tier name not published
+ticket_tiers,TIER_0063,price_basis,SRC_0074,About and Event Policies,Unknown,Inconclusive,,2026-12-07,Tier name not published
+ticket_tiers,TIER_0063,group_size,SRC_0074,About and Event Policies,1,Pending,,2026-12-07,Tier name not published
+ticket_tiers,TIER_0063,sold_out,SRC_0074,About and Event Policies,Unknown,Inconclusive,,2026-12-07,Tier name not published
+ticket_tiers,TIER_0063,tier_type,SRC_0074,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0064,tier_name,SRC_0074,About and Event Policies,Unspecified (BDT 1000),Pending,,2026-12-07,Tier name not published
+ticket_tiers,TIER_0064,price_bdt,SRC_0074,About and Event Policies,1000,Pending,,2026-12-07,Tier name not published
+ticket_tiers,TIER_0064,price_basis,SRC_0074,About and Event Policies,Unknown,Inconclusive,,2026-12-07,Tier name not published
+ticket_tiers,TIER_0064,group_size,SRC_0074,About and Event Policies,1,Pending,,2026-12-07,Tier name not published
+ticket_tiers,TIER_0064,sold_out,SRC_0074,About and Event Policies,Unknown,Inconclusive,,2026-12-07,Tier name not published
+ticket_tiers,TIER_0064,tier_type,SRC_0074,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0065,tier_name,SRC_0036,Ticket Information,Pre-event (Nov-Dec 2023),Pending,,2026-12-07,Published advance purchase price from November 5 to December 31
+ticket_tiers,TIER_0065,price_bdt,SRC_0036,Ticket Information,200,Pending,,2026-12-07,Published advance purchase price from November 5 to December 31
+ticket_tiers,TIER_0065,price_basis,SRC_0036,Ticket Information,Unknown,Inconclusive,,2026-12-07,Published advance purchase price from November 5 to December 31
+ticket_tiers,TIER_0065,sold_out,SRC_0036,Ticket Information,Unknown,Inconclusive,,2026-12-07,Published advance purchase price from November 5 to December 31
+ticket_tiers,TIER_0065,tier_type,SRC_0036,Ticket classification,Early Bird,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0066,tier_name,SRC_0036,Ticket Information,Pre-event (Jan-Feb 2024),Pending,,2026-12-07,Published advance purchase price from January 1 to February 15
+ticket_tiers,TIER_0066,price_bdt,SRC_0036,Ticket Information,300,Pending,,2026-12-07,Published advance purchase price from January 1 to February 15
+ticket_tiers,TIER_0066,price_basis,SRC_0036,Ticket Information,Unknown,Inconclusive,,2026-12-07,Published advance purchase price from January 1 to February 15
+ticket_tiers,TIER_0066,sold_out,SRC_0036,Ticket Information,Unknown,Inconclusive,,2026-12-07,Published advance purchase price from January 1 to February 15
+ticket_tiers,TIER_0066,tier_type,SRC_0036,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0067,tier_name,SRC_0036,Ticket Information,On-Spot Ticket,Pending,,2026-12-07,Event-day price per ticket
+ticket_tiers,TIER_0067,price_bdt,SRC_0036,Ticket Information,350,Pending,,2026-12-07,Event-day price per ticket
+ticket_tiers,TIER_0067,price_basis,SRC_0036,Ticket Information,Unknown,Inconclusive,,2026-12-07,Event-day price per ticket
+ticket_tiers,TIER_0067,group_size,SRC_0036,Ticket Information,1,Pending,,2026-12-07,Event-day price per ticket
+ticket_tiers,TIER_0067,sold_out,SRC_0036,Ticket Information,Unknown,Inconclusive,,2026-12-07,Event-day price per ticket
+ticket_tiers,TIER_0067,tier_type,SRC_0036,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0068,tier_name,SRC_0055,Ticket Details,Online presale,Pending,,2026-12-07,Historical advance purchase price
+ticket_tiers,TIER_0068,price_bdt,SRC_0055,Ticket Details,300,Pending,,2026-12-07,Historical advance purchase price
+ticket_tiers,TIER_0068,price_basis,SRC_0055,Ticket Details,Unknown,Inconclusive,,2026-12-07,Historical advance purchase price
+ticket_tiers,TIER_0068,sold_out,SRC_0055,Ticket Details,Unknown,Inconclusive,,2026-12-07,Historical advance purchase price
+ticket_tiers,TIER_0068,tier_type,SRC_0055,Ticket classification,Early Bird,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0069,tier_name,SRC_0055,Ticket Details,On spot,Pending,,2026-12-07,Historical gate price
+ticket_tiers,TIER_0069,price_bdt,SRC_0055,Ticket Details,400,Pending,,2026-12-07,Historical gate price
+ticket_tiers,TIER_0069,price_basis,SRC_0055,Ticket Details,Unknown,Inconclusive,,2026-12-07,Historical gate price
+ticket_tiers,TIER_0069,sold_out,SRC_0055,Ticket Details,Unknown,Inconclusive,,2026-12-07,Historical gate price
+ticket_tiers,TIER_0069,tier_type,SRC_0055,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0070,tier_name,SRC_0057,Ticket Categories,Entry + Drink + Breakfast,Pending,,2026-12-07,Admission with food and drink
+ticket_tiers,TIER_0070,price_bdt,SRC_0057,Ticket Categories,2000,Pending,,2026-12-07,Admission with food and drink
+ticket_tiers,TIER_0070,price_basis,SRC_0057,Ticket Categories,Unknown,Inconclusive,,2026-12-07,Admission with food and drink
+ticket_tiers,TIER_0070,sold_out,SRC_0057,Ticket Categories,Unknown,Inconclusive,,2026-12-07,Admission with food and drink
+ticket_tiers,TIER_0070,tier_type,SRC_0057,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0071,tier_name,SRC_0057,Ticket Categories,Entry + Drink + Breakfast + Heritage Tour,Pending,,2026-12-07,Admission with food and guided heritage tour
+ticket_tiers,TIER_0071,price_bdt,SRC_0057,Ticket Categories,3000,Pending,,2026-12-07,Admission with food and guided heritage tour
+ticket_tiers,TIER_0071,price_basis,SRC_0057,Ticket Categories,Unknown,Inconclusive,,2026-12-07,Admission with food and guided heritage tour
+ticket_tiers,TIER_0071,sold_out,SRC_0057,Ticket Categories,Unknown,Inconclusive,,2026-12-07,Admission with food and guided heritage tour
+ticket_tiers,TIER_0071,tier_type,SRC_0057,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0072,tier_name,SRC_0059,What to expect,Classic Pass,Pending,,2026-12-07,Single day admission
+ticket_tiers,TIER_0072,price_bdt,SRC_0059,What to expect,200,Pending,,2026-12-07,Single day admission
+ticket_tiers,TIER_0072,price_basis,SRC_0059,What to expect,Unknown,Inconclusive,,2026-12-07,Single day admission
+ticket_tiers,TIER_0072,group_size,SRC_0059,What to expect,1,Pending,,2026-12-07,Single day admission
+ticket_tiers,TIER_0072,sold_out,SRC_0059,What to expect,Unknown,Inconclusive,,2026-12-07,Single day admission
+ticket_tiers,TIER_0072,tier_type,SRC_0059,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0073,tier_name,SRC_0059,What to expect,Elite Pass,Pending,,2026-12-07,Single day admission with additional benefits
+ticket_tiers,TIER_0073,price_bdt,SRC_0059,What to expect,500,Pending,,2026-12-07,Single day admission with additional benefits
+ticket_tiers,TIER_0073,price_basis,SRC_0059,What to expect,Unknown,Inconclusive,,2026-12-07,Single day admission with additional benefits
+ticket_tiers,TIER_0073,group_size,SRC_0059,What to expect,1,Pending,,2026-12-07,Single day admission with additional benefits
+ticket_tiers,TIER_0073,sold_out,SRC_0059,What to expect,Unknown,Inconclusive,,2026-12-07,Single day admission with additional benefits
+ticket_tiers,TIER_0073,tier_type,SRC_0059,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0074,tier_name,SRC_0059,What to expect,Royal Pass,Pending,,2026-12-07,Two day admission with additional benefits
+ticket_tiers,TIER_0074,price_bdt,SRC_0059,What to expect,700,Pending,,2026-12-07,Two day admission with additional benefits
+ticket_tiers,TIER_0074,price_basis,SRC_0059,What to expect,Unknown,Inconclusive,,2026-12-07,Two day admission with additional benefits
+ticket_tiers,TIER_0074,group_size,SRC_0059,What to expect,1,Pending,,2026-12-07,Two day admission with additional benefits
+ticket_tiers,TIER_0074,sold_out,SRC_0059,What to expect,Unknown,Inconclusive,,2026-12-07,Two day admission with additional benefits
+ticket_tiers,TIER_0074,tier_type,SRC_0059,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0075,tier_name,SRC_0039,Tickets,Solo Star,Pending,,2026-12-07,Historical individual ticket offering
+ticket_tiers,TIER_0075,price_bdt,SRC_0039,Tickets,3490,Pending,,2026-12-07,Historical individual ticket offering
+ticket_tiers,TIER_0075,price_basis,SRC_0039,Tickets,Unknown,Inconclusive,,2026-12-07,Historical individual ticket offering
+ticket_tiers,TIER_0075,group_size,SRC_0039,Tickets,1,Pending,,2026-12-07,Historical individual ticket offering
+ticket_tiers,TIER_0075,sold_out,SRC_0039,Tickets,Unknown,Inconclusive,,2026-12-07,Historical individual ticket offering
+ticket_tiers,TIER_0075,tier_type,SRC_0039,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0076,tier_name,SRC_0039,Tickets,Couple Access,Pending,,2026-12-07,Historical couple ticket offering
+ticket_tiers,TIER_0076,price_bdt,SRC_0039,Tickets,6490,Pending,,2026-12-07,Historical couple ticket offering
+ticket_tiers,TIER_0076,price_basis,SRC_0039,Tickets,Unknown,Inconclusive,,2026-12-07,Historical couple ticket offering
+ticket_tiers,TIER_0076,group_size,SRC_0039,Tickets,2,Pending,,2026-12-07,Historical couple ticket offering
+ticket_tiers,TIER_0076,sold_out,SRC_0039,Tickets,Unknown,Inconclusive,,2026-12-07,Historical couple ticket offering
+ticket_tiers,TIER_0076,tier_type,SRC_0039,Ticket classification,Group,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0077,tier_name,SRC_0039,Tickets,VIP,Pending,,2026-12-07,Number of admissions not established
+ticket_tiers,TIER_0077,price_bdt,SRC_0039,Tickets,11990,Pending,,2026-12-07,Number of admissions not established
+ticket_tiers,TIER_0077,price_basis,SRC_0039,Tickets,Unknown,Inconclusive,,2026-12-07,Number of admissions not established
+ticket_tiers,TIER_0077,sold_out,SRC_0039,Tickets,Unknown,Inconclusive,,2026-12-07,Number of admissions not established
+ticket_tiers,TIER_0077,tier_type,SRC_0039,Ticket classification,VIP,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0078,tier_name,SRC_0039,Tickets,VVIP,Pending,,2026-12-07,Number of admissions not established
+ticket_tiers,TIER_0078,price_bdt,SRC_0039,Tickets,14990,Pending,,2026-12-07,Number of admissions not established
+ticket_tiers,TIER_0078,price_basis,SRC_0039,Tickets,Unknown,Inconclusive,,2026-12-07,Number of admissions not established
+ticket_tiers,TIER_0078,sold_out,SRC_0039,Tickets,Unknown,Inconclusive,,2026-12-07,Number of admissions not established
+ticket_tiers,TIER_0078,tier_type,SRC_0039,Ticket classification,VVIP,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0079,tier_name,SRC_0061,Tickets,"Day 1 - 29 Nov, 2024",Pending,,2026-12-07,Festival admission only
+ticket_tiers,TIER_0079,price_bdt,SRC_0061,Tickets,300,Pending,,2026-12-07,Festival admission only
+ticket_tiers,TIER_0079,price_basis,SRC_0061,Tickets,Unknown,Inconclusive,,2026-12-07,Festival admission only
+ticket_tiers,TIER_0079,group_size,SRC_0061,Tickets,1,Pending,,2026-12-07,Festival admission only
+ticket_tiers,TIER_0079,sold_out,SRC_0061,Tickets,Unknown,Inconclusive,,2026-12-07,Festival admission only
+ticket_tiers,TIER_0079,tier_type,SRC_0061,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0080,tier_name,SRC_0061,Tickets,"Day 1 + Monpura (29 Nov, 2024)",Pending,,2026-12-07,Festival admission with film screening
+ticket_tiers,TIER_0080,price_bdt,SRC_0061,Tickets,600,Pending,,2026-12-07,Festival admission with film screening
+ticket_tiers,TIER_0080,price_basis,SRC_0061,Tickets,Unknown,Inconclusive,,2026-12-07,Festival admission with film screening
+ticket_tiers,TIER_0080,group_size,SRC_0061,Tickets,1,Pending,,2026-12-07,Festival admission with film screening
+ticket_tiers,TIER_0080,sold_out,SRC_0061,Tickets,Unknown,Inconclusive,,2026-12-07,Festival admission with film screening
+ticket_tiers,TIER_0080,tier_type,SRC_0061,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0081,tier_name,SRC_0061,Tickets,"Day 1 + Joler Gaan (29 Nov, 2024)",Pending,,2026-12-07,Festival admission with music performance
+ticket_tiers,TIER_0081,price_bdt,SRC_0061,Tickets,850,Pending,,2026-12-07,Festival admission with music performance
+ticket_tiers,TIER_0081,price_basis,SRC_0061,Tickets,Unknown,Inconclusive,,2026-12-07,Festival admission with music performance
+ticket_tiers,TIER_0081,group_size,SRC_0061,Tickets,1,Pending,,2026-12-07,Festival admission with music performance
+ticket_tiers,TIER_0081,sold_out,SRC_0061,Tickets,Unknown,Inconclusive,,2026-12-07,Festival admission with music performance
+ticket_tiers,TIER_0081,tier_type,SRC_0061,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0082,tier_name,SRC_0061,Tickets,"Day 1 All Access Combo (29 Nov, 2024)",Pending,,2026-12-07,Festival admission with film and music performance
+ticket_tiers,TIER_0082,price_bdt,SRC_0061,Tickets,1100,Pending,,2026-12-07,Festival admission with film and music performance
+ticket_tiers,TIER_0082,price_basis,SRC_0061,Tickets,Unknown,Inconclusive,,2026-12-07,Festival admission with film and music performance
+ticket_tiers,TIER_0082,group_size,SRC_0061,Tickets,1,Pending,,2026-12-07,Festival admission with film and music performance
+ticket_tiers,TIER_0082,sold_out,SRC_0061,Tickets,Unknown,Inconclusive,,2026-12-07,Festival admission with film and music performance
+ticket_tiers,TIER_0082,tier_type,SRC_0061,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0083,tier_name,SRC_0061,Tickets,"Rickshaw Painting (Workshop - 29 Nov, 2024)",Pending,,2026-12-07,Workshop offering rather than standard festival admission
+ticket_tiers,TIER_0083,price_bdt,SRC_0061,Tickets,750,Pending,,2026-12-07,Workshop offering rather than standard festival admission
+ticket_tiers,TIER_0083,price_basis,SRC_0061,Tickets,Unknown,Inconclusive,,2026-12-07,Workshop offering rather than standard festival admission
+ticket_tiers,TIER_0083,group_size,SRC_0061,Tickets,1,Pending,,2026-12-07,Workshop offering rather than standard festival admission
+ticket_tiers,TIER_0083,sold_out,SRC_0061,Tickets,Unknown,Inconclusive,,2026-12-07,Workshop offering rather than standard festival admission
+ticket_tiers,TIER_0083,tier_type,SRC_0061,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0084,tier_name,SRC_0040,Event Description,Visitor Registration,Pending,,2026-12-07,Visitor registration fee
+ticket_tiers,TIER_0084,price_bdt,SRC_0040,Event Description,150,Pending,,2026-12-07,Visitor registration fee
+ticket_tiers,TIER_0084,price_basis,SRC_0040,Event Description,Unknown,Inconclusive,,2026-12-07,Visitor registration fee
+ticket_tiers,TIER_0084,sold_out,SRC_0040,Event Description,Unknown,Inconclusive,,2026-12-07,Visitor registration fee
+ticket_tiers,TIER_0084,tier_type,SRC_0040,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0085,tier_name,SRC_0038,Entry Fee,Single,Pending,,2026-12-07,Single admission with food
+ticket_tiers,TIER_0085,price_bdt,SRC_0038,Entry Fee,400,Pending,,2026-12-07,Single admission with food
+ticket_tiers,TIER_0085,price_basis,SRC_0038,Entry Fee,Unknown,Inconclusive,,2026-12-07,Single admission with food
+ticket_tiers,TIER_0085,group_size,SRC_0038,Entry Fee,1,Pending,,2026-12-07,Single admission with food
+ticket_tiers,TIER_0085,sold_out,SRC_0038,Entry Fee,Unknown,Inconclusive,,2026-12-07,Single admission with food
+ticket_tiers,TIER_0085,tier_type,SRC_0038,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0086,tier_name,SRC_0038,Entry Fee,Couple,Pending,,2026-12-07,Couple admission with food
+ticket_tiers,TIER_0086,price_bdt,SRC_0038,Entry Fee,700,Pending,,2026-12-07,Couple admission with food
+ticket_tiers,TIER_0086,price_basis,SRC_0038,Entry Fee,Unknown,Inconclusive,,2026-12-07,Couple admission with food
+ticket_tiers,TIER_0086,group_size,SRC_0038,Entry Fee,2,Pending,,2026-12-07,Couple admission with food
+ticket_tiers,TIER_0086,sold_out,SRC_0038,Entry Fee,Unknown,Inconclusive,,2026-12-07,Couple admission with food
+ticket_tiers,TIER_0086,tier_type,SRC_0038,Ticket classification,Group,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0087,tier_name,SRC_0054,Event Description,Pre Sale,Pending,,2026-12-07,Published presale ticket price
+ticket_tiers,TIER_0087,price_bdt,SRC_0054,Event Description,500,Pending,,2026-12-07,Published presale ticket price
+ticket_tiers,TIER_0087,price_basis,SRC_0054,Event Description,Unknown,Inconclusive,,2026-12-07,Published presale ticket price
+ticket_tiers,TIER_0087,sold_out,SRC_0054,Event Description,Unknown,Inconclusive,,2026-12-07,Published presale ticket price
+ticket_tiers,TIER_0087,tier_type,SRC_0054,Ticket classification,Early Bird,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0088,tier_name,SRC_0060,Registration and Ticketing,Free Registration,Pending,,2026-12-07,Registration explicitly described as free
+ticket_tiers,TIER_0088,price_bdt,SRC_0060,Registration and Ticketing,0,Pending,,2026-12-07,Registration explicitly described as free
+ticket_tiers,TIER_0088,price_basis,SRC_0060,Registration and Ticketing,Unknown,Inconclusive,,2026-12-07,Registration explicitly described as free
+ticket_tiers,TIER_0088,sold_out,SRC_0060,Registration and Ticketing,Unknown,Inconclusive,,2026-12-07,Registration explicitly described as free
+ticket_tiers,TIER_0088,tier_type,SRC_0060,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0089,tier_name,SRC_0012,Tickets,One Endless Beat,Pending,,2026-12-07,Free single day admission
+ticket_tiers,TIER_0089,price_bdt,SRC_0012,Tickets,0,Pending,,2026-12-07,Free single day admission
+ticket_tiers,TIER_0089,price_basis,SRC_0012,Tickets,Unknown,Inconclusive,,2026-12-07,Free single day admission
+ticket_tiers,TIER_0089,group_size,SRC_0012,Tickets,1,Pending,,2026-12-07,Free single day admission
+ticket_tiers,TIER_0089,sold_out,SRC_0012,Tickets,Unknown,Inconclusive,,2026-12-07,Free single day admission
+ticket_tiers,TIER_0089,tier_type,SRC_0012,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0090,tier_name,SRC_0015,About This Event,Unspecified (BDT 250),Pending,,2026-12-07,Published admission price without named category
+ticket_tiers,TIER_0090,price_bdt,SRC_0015,About This Event,250,Pending,,2026-12-07,Published admission price without named category
+ticket_tiers,TIER_0090,price_basis,SRC_0015,About This Event,Unknown,Inconclusive,,2026-12-07,Published admission price without named category
+ticket_tiers,TIER_0090,sold_out,SRC_0015,About This Event,Unknown,Inconclusive,,2026-12-07,Published admission price without named category
+ticket_tiers,TIER_0090,tier_type,SRC_0015,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0091,tier_name,SRC_0068,Registration,Zehnaseeb,Pending,,2026-12-07,Separate BDT 66 service fee
+ticket_tiers,TIER_0091,price_bdt,SRC_0068,Registration,1650,Pending,,2026-12-07,Separate BDT 66 service fee
+ticket_tiers,TIER_0091,price_basis,SRC_0068,Registration,Base,Pending,,2026-12-07,Separate BDT 66 service fee
+ticket_tiers,TIER_0091,service_fee_bdt,SRC_0068,Registration,66,Pending,,2026-12-07,Separate BDT 66 service fee
+ticket_tiers,TIER_0091,group_size,SRC_0068,Registration,1,Pending,,2026-12-07,Separate BDT 66 service fee
+ticket_tiers,TIER_0091,sold_out,SRC_0068,Registration,N,Pending,,2026-12-07,Separate BDT 66 service fee
+ticket_tiers,TIER_0091,tier_type,SRC_0068,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0092,tier_name,SRC_0067,Registration,Pehli Mehfil,Pending,,2026-12-07,Explicitly marked sold out; displayed reference price BDT 2000
+ticket_tiers,TIER_0092,price_bdt,SRC_0067,Registration,1450,Pending,,2026-12-07,Explicitly marked sold out; displayed reference price BDT 2000
+ticket_tiers,TIER_0092,price_basis,SRC_0067,Registration,Unknown,Inconclusive,,2026-12-07,Explicitly marked sold out; displayed reference price BDT 2000
+ticket_tiers,TIER_0092,sold_out,SRC_0067,Registration,Y,Pending,,2026-12-07,Explicitly marked sold out; displayed reference price BDT 2000
+ticket_tiers,TIER_0092,tier_type,SRC_0067,Ticket classification,Early Bird,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0093,tier_name,SRC_0067,Registration,Khaas Mehfil,Pending,,2026-12-07,Separate BDT 50 service fee; displayed reference price BDT 2350
+ticket_tiers,TIER_0093,price_bdt,SRC_0067,Registration,2000,Pending,,2026-12-07,Separate BDT 50 service fee; displayed reference price BDT 2350
+ticket_tiers,TIER_0093,price_basis,SRC_0067,Registration,Base,Pending,,2026-12-07,Separate BDT 50 service fee; displayed reference price BDT 2350
+ticket_tiers,TIER_0093,service_fee_bdt,SRC_0067,Registration,50,Pending,,2026-12-07,Separate BDT 50 service fee; displayed reference price BDT 2350
+ticket_tiers,TIER_0093,sold_out,SRC_0067,Registration,N,Pending,,2026-12-07,Separate BDT 50 service fee; displayed reference price BDT 2350
+ticket_tiers,TIER_0093,tier_type,SRC_0067,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0094,tier_name,SRC_0067,Registration,Akhri Mehfil,Pending,,2026-12-07,Late bird offering with separate BDT 50 service fee
+ticket_tiers,TIER_0094,price_bdt,SRC_0067,Registration,2350,Pending,,2026-12-07,Late bird offering with separate BDT 50 service fee
+ticket_tiers,TIER_0094,price_basis,SRC_0067,Registration,Base,Pending,,2026-12-07,Late bird offering with separate BDT 50 service fee
+ticket_tiers,TIER_0094,service_fee_bdt,SRC_0067,Registration,50,Pending,,2026-12-07,Late bird offering with separate BDT 50 service fee
+ticket_tiers,TIER_0094,sold_out,SRC_0067,Registration,N,Pending,,2026-12-07,Late bird offering with separate BDT 50 service fee
+ticket_tiers,TIER_0094,tier_type,SRC_0067,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0095,tier_name,SRC_0019,Tickets,General Admission,Pending,,2026-12-07,Published individual admission price
+ticket_tiers,TIER_0095,price_bdt,SRC_0019,Tickets,1000,Pending,,2026-12-07,Published individual admission price
+ticket_tiers,TIER_0095,price_basis,SRC_0019,Tickets,Unknown,Inconclusive,,2026-12-07,Published individual admission price
+ticket_tiers,TIER_0095,group_size,SRC_0019,Tickets,1,Pending,,2026-12-07,Published individual admission price
+ticket_tiers,TIER_0095,sold_out,SRC_0019,Tickets,Unknown,Inconclusive,,2026-12-07,Published individual admission price
+ticket_tiers,TIER_0095,tier_type,SRC_0019,Ticket classification,General,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0096,tier_name,SRC_0019,Tickets,Students,Pending,,2026-12-07,Published individual student admission price
+ticket_tiers,TIER_0096,price_bdt,SRC_0019,Tickets,850,Pending,,2026-12-07,Published individual student admission price
+ticket_tiers,TIER_0096,price_basis,SRC_0019,Tickets,Unknown,Inconclusive,,2026-12-07,Published individual student admission price
+ticket_tiers,TIER_0096,group_size,SRC_0019,Tickets,1,Pending,,2026-12-07,Published individual student admission price
+ticket_tiers,TIER_0096,sold_out,SRC_0019,Tickets,Unknown,Inconclusive,,2026-12-07,Published individual student admission price
+ticket_tiers,TIER_0096,tier_type,SRC_0019,Ticket classification,Student,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0097,tier_name,SRC_0089,Dhaka event directory,Unspecified (BDT 200),Pending,,2026-12-07,Single advertised amount; tier name unavailable; pricing evidence URL https://quicket.me/bn/events/dhaka/
+ticket_tiers,TIER_0097,price_bdt,SRC_0089,Dhaka event directory,200,Pending,,2026-12-07,Single advertised amount; tier name unavailable; pricing evidence URL https://quicket.me/bn/events/dhaka/
+ticket_tiers,TIER_0097,price_basis,SRC_0089,Dhaka event directory,Unknown,Inconclusive,,2026-12-07,Single advertised amount; tier name unavailable; pricing evidence URL https://quicket.me/bn/events/dhaka/
+ticket_tiers,TIER_0097,sold_out,SRC_0089,Dhaka event directory,Unknown,Inconclusive,,2026-12-07,Single advertised amount; tier name unavailable; pricing evidence URL https://quicket.me/bn/events/dhaka/
+ticket_tiers,TIER_0097,tier_type,SRC_0089,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0098,tier_name,SRC_0089,Dhaka event directory,Unspecified (BDT 250),Pending,,2026-12-07,Single advertised amount; tier name unavailable; pricing evidence URL https://quicket.me/bn/events/dhaka/
+ticket_tiers,TIER_0098,price_bdt,SRC_0089,Dhaka event directory,250,Pending,,2026-12-07,Single advertised amount; tier name unavailable; pricing evidence URL https://quicket.me/bn/events/dhaka/
+ticket_tiers,TIER_0098,price_basis,SRC_0089,Dhaka event directory,Unknown,Inconclusive,,2026-12-07,Single advertised amount; tier name unavailable; pricing evidence URL https://quicket.me/bn/events/dhaka/
+ticket_tiers,TIER_0098,sold_out,SRC_0089,Dhaka event directory,Unknown,Inconclusive,,2026-12-07,Single advertised amount; tier name unavailable; pricing evidence URL https://quicket.me/bn/events/dhaka/
+ticket_tiers,TIER_0098,tier_type,SRC_0089,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0099,tier_name,SRC_0023,Event Description,Per Canvas,Pending,,2026-12-07,Price per canvas rather than confirmed individual admission
+ticket_tiers,TIER_0099,price_bdt,SRC_0023,Event Description,1600,Pending,,2026-12-07,Price per canvas rather than confirmed individual admission
+ticket_tiers,TIER_0099,price_basis,SRC_0023,Event Description,Unknown,Inconclusive,,2026-12-07,Price per canvas rather than confirmed individual admission
+ticket_tiers,TIER_0099,sold_out,SRC_0023,Event Description,Unknown,Inconclusive,,2026-12-07,Price per canvas rather than confirmed individual admission
+ticket_tiers,TIER_0099,tier_type,SRC_0023,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0100,tier_name,SRC_0029,Tickets - 11 December Performance,Centre (Rows 1-3),Pending,,2026-12-07,Separate BDT 50 platform fee
+ticket_tiers,TIER_0100,price_bdt,SRC_0029,Tickets - 11 December Performance,1000,Pending,,2026-12-07,Separate BDT 50 platform fee
+ticket_tiers,TIER_0100,price_basis,SRC_0029,Tickets - 11 December Performance,Base,Pending,,2026-12-07,Separate BDT 50 platform fee
+ticket_tiers,TIER_0100,service_fee_bdt,SRC_0029,Tickets - 11 December Performance,50,Pending,,2026-12-07,Separate BDT 50 platform fee
+ticket_tiers,TIER_0100,group_size,SRC_0029,Tickets - 11 December Performance,1,Pending,,2026-12-07,Separate BDT 50 platform fee
+ticket_tiers,TIER_0100,sold_out,SRC_0029,Tickets - 11 December Performance,Unknown,Inconclusive,,2026-12-07,Separate BDT 50 platform fee
+ticket_tiers,TIER_0100,tier_type,SRC_0029,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0101,tier_name,SRC_0029,Tickets - 11 December Performance,Centre (Rows 4-7),Pending,,2026-12-07,Separate BDT 25 platform fee
+ticket_tiers,TIER_0101,price_bdt,SRC_0029,Tickets - 11 December Performance,500,Pending,,2026-12-07,Separate BDT 25 platform fee
+ticket_tiers,TIER_0101,price_basis,SRC_0029,Tickets - 11 December Performance,Base,Pending,,2026-12-07,Separate BDT 25 platform fee
+ticket_tiers,TIER_0101,service_fee_bdt,SRC_0029,Tickets - 11 December Performance,25,Pending,,2026-12-07,Separate BDT 25 platform fee
+ticket_tiers,TIER_0101,group_size,SRC_0029,Tickets - 11 December Performance,1,Pending,,2026-12-07,Separate BDT 25 platform fee
+ticket_tiers,TIER_0101,sold_out,SRC_0029,Tickets - 11 December Performance,Unknown,Inconclusive,,2026-12-07,Separate BDT 25 platform fee
+ticket_tiers,TIER_0101,tier_type,SRC_0029,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0102,tier_name,SRC_0029,Tickets - 11 December Performance,Left & Right (Rows 1-3),Pending,,2026-12-07,Separate BDT 25 platform fee
+ticket_tiers,TIER_0102,price_bdt,SRC_0029,Tickets - 11 December Performance,500,Pending,,2026-12-07,Separate BDT 25 platform fee
+ticket_tiers,TIER_0102,price_basis,SRC_0029,Tickets - 11 December Performance,Base,Pending,,2026-12-07,Separate BDT 25 platform fee
+ticket_tiers,TIER_0102,service_fee_bdt,SRC_0029,Tickets - 11 December Performance,25,Pending,,2026-12-07,Separate BDT 25 platform fee
+ticket_tiers,TIER_0102,group_size,SRC_0029,Tickets - 11 December Performance,1,Pending,,2026-12-07,Separate BDT 25 platform fee
+ticket_tiers,TIER_0102,sold_out,SRC_0029,Tickets - 11 December Performance,Unknown,Inconclusive,,2026-12-07,Separate BDT 25 platform fee
+ticket_tiers,TIER_0102,tier_type,SRC_0029,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0103,tier_name,SRC_0029,Tickets - 11 December Performance,Centre (Rows 8-15),Pending,,2026-12-07,Separate BDT 15 platform fee
+ticket_tiers,TIER_0103,price_bdt,SRC_0029,Tickets - 11 December Performance,300,Pending,,2026-12-07,Separate BDT 15 platform fee
+ticket_tiers,TIER_0103,price_basis,SRC_0029,Tickets - 11 December Performance,Base,Pending,,2026-12-07,Separate BDT 15 platform fee
+ticket_tiers,TIER_0103,service_fee_bdt,SRC_0029,Tickets - 11 December Performance,15,Pending,,2026-12-07,Separate BDT 15 platform fee
+ticket_tiers,TIER_0103,group_size,SRC_0029,Tickets - 11 December Performance,1,Pending,,2026-12-07,Separate BDT 15 platform fee
+ticket_tiers,TIER_0103,sold_out,SRC_0029,Tickets - 11 December Performance,Unknown,Inconclusive,,2026-12-07,Separate BDT 15 platform fee
+ticket_tiers,TIER_0103,tier_type,SRC_0029,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0104,tier_name,SRC_0029,Tickets - 11 December Performance,Left & Right (Rows 4-15),Pending,,2026-12-07,Separate BDT 15 platform fee
+ticket_tiers,TIER_0104,price_bdt,SRC_0029,Tickets - 11 December Performance,300,Pending,,2026-12-07,Separate BDT 15 platform fee
+ticket_tiers,TIER_0104,price_basis,SRC_0029,Tickets - 11 December Performance,Base,Pending,,2026-12-07,Separate BDT 15 platform fee
+ticket_tiers,TIER_0104,service_fee_bdt,SRC_0029,Tickets - 11 December Performance,15,Pending,,2026-12-07,Separate BDT 15 platform fee
+ticket_tiers,TIER_0104,group_size,SRC_0029,Tickets - 11 December Performance,1,Pending,,2026-12-07,Separate BDT 15 platform fee
+ticket_tiers,TIER_0104,sold_out,SRC_0029,Tickets - 11 December Performance,Unknown,Inconclusive,,2026-12-07,Separate BDT 15 platform fee
+ticket_tiers,TIER_0104,tier_type,SRC_0029,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0105,tier_name,SRC_0029,Tickets - 11 December Performance,Balcony Centre,Pending,,2026-12-07,Separate BDT 15 platform fee
+ticket_tiers,TIER_0105,price_bdt,SRC_0029,Tickets - 11 December Performance,200,Pending,,2026-12-07,Separate BDT 15 platform fee
+ticket_tiers,TIER_0105,price_basis,SRC_0029,Tickets - 11 December Performance,Base,Pending,,2026-12-07,Separate BDT 15 platform fee
+ticket_tiers,TIER_0105,service_fee_bdt,SRC_0029,Tickets - 11 December Performance,15,Pending,,2026-12-07,Separate BDT 15 platform fee
+ticket_tiers,TIER_0105,group_size,SRC_0029,Tickets - 11 December Performance,1,Pending,,2026-12-07,Separate BDT 15 platform fee
+ticket_tiers,TIER_0105,sold_out,SRC_0029,Tickets - 11 December Performance,Unknown,Inconclusive,,2026-12-07,Separate BDT 15 platform fee
+ticket_tiers,TIER_0105,tier_type,SRC_0029,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+ticket_tiers,TIER_0106,tier_name,SRC_0029,Tickets - 11 December Performance,Balcony Left & Right,Pending,,2026-12-07,Separate BDT 10 platform fee
+ticket_tiers,TIER_0106,price_bdt,SRC_0029,Tickets - 11 December Performance,100,Pending,,2026-12-07,Separate BDT 10 platform fee
+ticket_tiers,TIER_0106,price_basis,SRC_0029,Tickets - 11 December Performance,Base,Pending,,2026-12-07,Separate BDT 10 platform fee
+ticket_tiers,TIER_0106,service_fee_bdt,SRC_0029,Tickets - 11 December Performance,10,Pending,,2026-12-07,Separate BDT 10 platform fee
+ticket_tiers,TIER_0106,group_size,SRC_0029,Tickets - 11 December Performance,1,Pending,,2026-12-07,Separate BDT 10 platform fee
+ticket_tiers,TIER_0106,sold_out,SRC_0029,Tickets - 11 December Performance,Unknown,Inconclusive,,2026-12-07,Separate BDT 10 platform fee
+ticket_tiers,TIER_0106,tier_type,SRC_0029,Ticket classification,Other,Pending,,2026-12-07,Analyst-defined tier classification.
+incidents,INC001,incident_date,SRC_0090,Primary news report,2022-02-18,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC001,reported_on,SRC_0090,Primary news report,2022-02-18,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC001,event_name,SRC_0090,Primary news report,BPL Final 2022,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC001,description,SRC_0090,Primary news report,Final match tickets were reportedly resold at substantially inflated prices.,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC001,verification_status,SRC_0090,Primary news report,Reported,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC001,issue_type,SRC_0090,Incident classification,Black Market,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC001,severity,SRC_0090,Incident classification,Medium,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC002,incident_date,SRC_0091,Primary news report,2023-06-01,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC002,reported_on,SRC_0091,Primary news report,2023-06-05,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC002,event_name,SRC_0091,Primary news report,Let's Vibe Dhaka with Anuv Jain,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC002,description,SRC_0091,Primary news report,Attendees reported overcrowding and inadequate admission checks. Counterfeit ticket complaints were also documented and organisers disputed some security allegations.,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC002,verification_status,SRC_0091,Primary news report,Reported,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC002,issue_type,SRC_0091,Incident classification,Gatecrashing / Security,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC002,severity,SRC_0091,Incident classification,High,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC003,incident_date,SRC_0092,Primary news report,2024-03-01,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC003,reported_on,SRC_0092,Primary news report,2024-03-01,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC003,event_name,SRC_0092,Primary news report,BPL Final 2024,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC003,description,SRC_0092,Primary news report,Supporters faced ticket shortages while unauthorized sellers offered tickets at several times their official prices.,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC003,verification_status,SRC_0092,Primary news report,Reported,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC003,issue_type,SRC_0092,Incident classification,Black Market,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC003,severity,SRC_0092,Incident classification,Medium,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC004,reported_on,SRC_0093,Primary news report,2024-10-24,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC004,event_name,SRC_0093,Primary news report,Magical Night 2.0,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC004,description,SRC_0093,Primary news report,The ticketing partner acknowledged unauthorized access to customer and ticket information. Previous purchase confirmations were invalidated and replacement confirmations were announced.,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC004,platform_id,SRC_0093,Primary news report,PLT_0003,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC004,verification_status,SRC_0093,Primary news report,Confirmed,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC004,issue_type,SRC_0093,Incident classification,Data Breach,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC004,severity,SRC_0093,Incident classification,Critical,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC005,incident_date,SRC_0094,Primary news report,2024-12-30,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC005,reported_on,SRC_0094,Primary news report,2024-12-30,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC005,event_name,SRC_0094,Primary news report,BPL 2025 Opening Day,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC005,description,SRC_0094,Primary news report,Supporters unable to obtain tickets vandalized a stadium gate amid confusion over ticket distribution channels.,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC005,verification_status,SRC_0094,Primary news report,Reported,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC005,issue_type,SRC_0094,Incident classification,Gatecrashing / Security,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC005,severity,SRC_0094,Incident classification,High,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC006,incident_date,SRC_0095,Primary news report,2025-01-02,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC006,reported_on,SRC_0095,Primary news report,2025-01-03,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC006,event_name,SRC_0095,Primary news report,BPL 2025,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC006,description,SRC_0095,Primary news report,A ticket booth was vandalized and set on fire following frustration over ticket availability.,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC006,verification_status,SRC_0095,Primary news report,Reported,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC006,issue_type,SRC_0095,Incident classification,Gatecrashing / Security,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC006,severity,SRC_0095,Incident classification,High,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC007,incident_date,SRC_0096,Primary news report,2025-05-24,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC007,reported_on,SRC_0096,Primary news report,2025-05-24,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC007,event_name,SRC_0096,Primary news report,Bangladesh vs Singapore Asian Cup Qualifier,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC007,description,SRC_0096,Primary news report,Users experienced booking failures during the opening of ticket sales. BFF attributed the disruption to a suspected cyberattack but independent technical confirmation was not established.,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC007,platform_id,SRC_0096,Primary news report,PLT_0002,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC007,verification_status,SRC_0096,Primary news report,Reported,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC007,issue_type,SRC_0096,Incident classification,Cyberattack / Outage,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC007,severity,SRC_0096,Incident classification,High,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC008,reported_on,SRC_0033,Primary news report,2025-12-10,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC008,event_name,SRC_0033,Primary news report,Legends Live in Dhaka,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC008,description,SRC_0033,Primary news report,A ticket purchaser reported an outstanding refund and unsuccessful follow-up attempts after the concert cancellation.,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC008,verification_status,SRC_0033,Primary news report,Alleged,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC008,issue_type,SRC_0033,Incident classification,Refund Dispute,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC008,severity,SRC_0033,Incident classification,High,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC009,reported_on,SRC_0033,Primary news report,2025-12-10,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC009,event_name,SRC_0033,Primary news report,Sound of Soul,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC009,description,SRC_0033,Primary news report,A ticket holder reported receiving no refund update following the cancellation of the scheduled concert.,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC009,verification_status,SRC_0033,Primary news report,Alleged,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC009,issue_type,SRC_0033,Incident classification,Refund Dispute,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC009,severity,SRC_0033,Incident classification,Medium,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC010,reported_on,SRC_0033,Primary news report,2025-12-10,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC010,event_name,SRC_0033,Primary news report,Wavefest - Feel this Winter,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC010,description,SRC_0033,Primary news report,A purchaser reported unavailable refund information and unsuccessful attempts to contact the organisers after the concert was halted.,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC010,verification_status,SRC_0033,Primary news report,Alleged,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC010,issue_type,SRC_0033,Incident classification,Refund Dispute,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC010,severity,SRC_0033,Incident classification,Medium,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC011,incident_date,SRC_0033,Primary news report,2025-11-25,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC011,reported_on,SRC_0033,Primary news report,2025-12-10,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC011,event_name,SRC_0033,Primary news report,Anuv Jain Dhaka Concert 2025,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC011,description,SRC_0033,Primary news report,The organiser announced cancellation of the concert originally scheduled for December 12.,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC011,verification_status,SRC_0033,Primary news report,Reported,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC011,issue_type,SRC_0033,Incident classification,Cancellation / Postponement,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC011,severity,SRC_0033,Incident classification,Medium,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC012,reported_on,SRC_0097,Primary news report,2025-12-15,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC012,event_name,SRC_0097,Primary news report,Atif Aslam Main Stage Concert 2025,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC012,description,SRC_0097,Primary news report,A court complaint alleged failure to refund ticket payments after cancellation of the concert. The court directed police to investigate the allegations.,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC012,verification_status,SRC_0097,Primary news report,Alleged,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC012,issue_type,SRC_0097,Incident classification,Refund Dispute,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC012,severity,SRC_0097,Incident classification,High,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC013,incident_date,SRC_0098,Primary news report,2026-06-25,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC013,reported_on,SRC_0098,Primary news report,2026-06-25,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC013,event_name,SRC_0098,Primary news report,One True Sound with Anupam Roy,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC013,description,SRC_0098,Primary news report,Organisers postponed the scheduled June concert and described a conditional refund arrangement if a new date could not be confirmed.,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC013,verification_status,SRC_0098,Primary news report,Confirmed,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC013,issue_type,SRC_0098,Incident classification,Cancellation / Postponement,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC013,severity,SRC_0098,Incident classification,Medium,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC014,reported_on,SRC_0099,Primary news report,2026-07-18,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC014,event_name,SRC_0099,Primary news report,Atif Aslam Dhaka Concert July 2026,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC014,description,SRC_0099,Primary news report,Police reported an arrest following allegations of deceptive third-party ticket advertisements. The named official ticketing partner was not identified as the perpetrator.,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC014,verification_status,SRC_0099,Primary news report,Alleged,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC014,issue_type,SRC_0099,Incident classification,Ticket Scam,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC014,severity,SRC_0099,Incident classification,High,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC015,reported_on,SRC_0100,Primary news report,2026-11-11,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC015,event_name,SRC_0100,Primary news report,Lucky Ali Bangladesh Tour 2026,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC015,description,SRC_0100,Primary news report,The organiser cancelled the Dhaka and Chattogram concerts and announced a refund procedure for affected ticket holders.,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC015,verification_status,SRC_0100,Primary news report,Confirmed,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC015,issue_type,SRC_0100,Incident classification,Cancellation / Postponement,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC015,severity,SRC_0100,Incident classification,Medium,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC016,reported_on,SRC_0101,Primary news report,2024-10-18,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC016,event_name,SRC_0101,Primary news report,Dhaka Retro,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC016,description,SRC_0101,Primary news report,The organiser postponed the concert citing security concerns and announced a refund option within 15 days.,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC016,verification_status,SRC_0101,Primary news report,Confirmed,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC016,issue_type,SRC_0101,Incident classification,Cancellation / Postponement,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC016,severity,SRC_0101,Incident classification,Medium,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC017,reported_on,SRC_0102,Primary news report,2024-07-24,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC017,event_name,SRC_0102,Primary news report,Rahat Fateh Ali Khan Dhaka Concert 2024,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC017,description,SRC_0102,Primary news report,The scheduled concert was postponed and organisers announced a refund option for purchased tickets.,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC017,verification_status,SRC_0102,Primary news report,Reported,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC017,issue_type,SRC_0102,Incident classification,Cancellation / Postponement,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC017,severity,SRC_0102,Incident classification,Medium,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC018,incident_date,SRC_0103,Primary news report,2024-07-26,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC018,reported_on,SRC_0103,Primary news report,2024-07-26,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC018,event_name,SRC_0103,Primary news report,Nachiketa Live in Dhaka with Joy Shahriar Volume 2,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC018,description,SRC_0103,Primary news report,The scheduled performance did not take place and organisers announced that existing tickets would remain valid for a future performance.,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC018,verification_status,SRC_0103,Primary news report,Confirmed,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC018,issue_type,SRC_0103,Incident classification,Cancellation / Postponement,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC018,severity,SRC_0103,Incident classification,Medium,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC019,incident_date,SRC_0104,Primary news report,2024-09-28,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC019,reported_on,SRC_0104,Primary news report,2024-09-30,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC019,event_name,SRC_0104,Primary news report,Legends of the Decade,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC019,description,SRC_0104,Primary news report,Crowd control difficulties and unauthorized admission disrupted the concert following a venue relocation. The headline performance ended prematurely.,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC019,verification_status,SRC_0104,Primary news report,Reported,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC019,issue_type,SRC_0104,Incident classification,Gatecrashing / Security,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC019,severity,SRC_0104,Incident classification,High,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC020,incident_date,SRC_0105,Primary news report,2024-11-29,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC020,reported_on,SRC_0105,Primary news report,2024-11-30,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC020,event_name,SRC_0105,Primary news report,Magical Night 2.0,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC020,description,SRC_0105,Primary news report,Concertgoers reported admission failures despite holding valid tickets. Unauthorized entry and overcrowding were also documented.,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC020,platform_id,SRC_0105,Primary news report,PLT_0003,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC020,verification_status,SRC_0105,Primary news report,Reported,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC020,issue_type,SRC_0105,Incident classification,Gatecrashing / Security,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC020,severity,SRC_0105,Incident classification,High,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC021,incident_date,SRC_0106,Primary news report,2025-02-07,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC021,reported_on,SRC_0106,Primary news report,2025-02-07,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC021,event_name,SRC_0106,Primary news report,BPL Final 2025,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC021,description,SRC_0106,Primary news report,Spectators who purchased counterfeit tickets from unauthorized sellers were denied stadium admission after ticket validation failed.,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC021,verification_status,SRC_0106,Primary news report,Reported,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC021,issue_type,SRC_0106,Incident classification,Fake Tickets,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC021,severity,SRC_0106,Incident classification,High,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC022,reported_on,SRC_0107,Primary news report,2026-05-01,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC022,event_name,SRC_0107,Primary news report,Indie Fest 2026,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC022,description,SRC_0107,Primary news report,The April concert was postponed after ticket sales had begun because administrative clearance was unavailable. A revised schedule was subsequently announced.,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC022,verification_status,SRC_0107,Primary news report,Reported,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC022,issue_type,SRC_0107,Incident classification,Cancellation / Postponement,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC022,severity,SRC_0107,Incident classification,Medium,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC023,reported_on,SRC_0108,Primary news report,2026-11-07,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC023,event_name,SRC_0108,Primary news report,SAFF Championship 2026,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC023,description,SRC_0108,Primary news report,Supporters protested high admission prices. Organisers subsequently announced reduced gallery prices for selected tournament fixtures.,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC023,verification_status,SRC_0108,Primary news report,Reported,Pending,,2026-12-07,Platform association does not establish liability.
+incidents,INC023,issue_type,SRC_0108,Incident classification,Other,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC023,severity,SRC_0108,Incident classification,Low,Pending,,2026-12-07,Analyst-defined classification.
+incidents,INC007,description,SRC_0109,Supplementary supporting evidence,Reports website access and booking failures and the cyberattack explanation attributed to BFF,Pending,,2026-12-07,"Supports selected context, not necessarily the entire primary incident description."
+incidents,INC007,description,SRC_0110,Supplementary supporting evidence,Official announcement identifying Tickify as the ticketing partner,Pending,,2026-12-07,"Supports selected context, not necessarily the entire primary incident description."
+incidents,INC013,description,SRC_0111,Supplementary supporting evidence,July 30 report confirms the rescheduled concert was postponed again,Pending,,2026-12-07,"Supports selected context, not necessarily the entire primary incident description."
+incidents,INC004,description,SRC_0112,Supplementary supporting evidence,Indexed report describes invalidation of previously issued tickets after the security incident,Pending,,2026-12-07,"Supports selected context, not necessarily the entire primary incident description."
+incidents,INC018,description,SRC_0113,Supplementary supporting evidence,Corroborates postponement and continued ticket validity,Pending,,2026-12-07,"Supports selected context, not necessarily the entire primary incident description."
+incidents,INC019,description,SRC_0114,Supplementary supporting evidence,Documents crowd management problems following venue relocation,Pending,,2026-12-07,"Supports selected context, not necessarily the entire primary incident description."
+incidents,INC020,description,SRC_0112,Supplementary supporting evidence,Establishes Ticket Tomorrow as the ticketing partner but does not establish responsibility for admission failures,Pending,,2026-12-07,"Supports selected context, not necessarily the entire primary incident description."
+incidents,INC023,description,SRC_0115,Supplementary supporting evidence,Documents supporter dissatisfaction with published ticket prices,Pending,,2026-12-07,"Supports selected context, not necessarily the entire primary incident description."
+platform_features,PLT_0001::bKash Payment,available,SRC_0116,bKash Payment,Y,Pending,,2026-12-07,Official FAQ confirms bKash checkout
+platform_features,PLT_0001::bKash Payment,applicability,SRC_0116,bKash Payment,Platform-wide,Pending,,2026-12-07,Official FAQ confirms bKash checkout
+platform_features,PLT_0001::Nagad Payment,available,SRC_0117,Nagad Payment,Y,Pending,,2026-12-07,Indexed official organizer page lists Nagad; buyer FAQ does not list it
+platform_features,PLT_0001::Nagad Payment,applicability,SRC_0117,Nagad Payment,Conditional,Pending,,2026-12-07,Indexed official organizer page lists Nagad; buyer FAQ does not list it
+platform_features,PLT_0001::Card Payment (SSLCommerz),available,SRC_0116,Card Payment (SSLCommerz),Y,Pending,,2026-12-07,Official FAQ identifies SSLCommerz card payments
+platform_features,PLT_0001::Card Payment (SSLCommerz),applicability,SRC_0116,Card Payment (SSLCommerz),Platform-wide,Pending,,2026-12-07,Official FAQ identifies SSLCommerz card payments
+platform_features,PLT_0001::Interactive Seat Map,available,SRC_0116,Interactive Seat Map,Y,Pending,,2026-12-07,Seat selection available for configured seated events
+platform_features,PLT_0001::Interactive Seat Map,applicability,SRC_0116,Interactive Seat Map,Conditional,Pending,,2026-12-07,Seat selection available for configured seated events
+platform_features,PLT_0001::QR Code E-Ticket,available,SRC_0116,QR Code E-Ticket,Y,Pending,,2026-12-07,Digital tickets contain QR codes
+platform_features,PLT_0001::QR Code E-Ticket,applicability,SRC_0116,QR Code E-Ticket,Platform-wide,Pending,,2026-12-07,Digital tickets contain QR codes
+platform_features,PLT_0001::Guest Checkout (No Login),available,SRC_0118,Guest Checkout (No Login),Y,Pending,,2026-12-07,Official buying guide documents guest checkout
+platform_features,PLT_0001::Guest Checkout (No Login),applicability,SRC_0118,Guest Checkout (No Login),Platform-wide,Pending,,2026-12-07,Official buying guide documents guest checkout
+platform_features,PLT_0001::Dedicated Buyer Mobile App,available,SRC_0119,Dedicated Buyer Mobile App,Y,Pending,,2026-12-07,Google Play listing identifies Bangladesh and Thailand event ticketing
+platform_features,PLT_0001::Dedicated Buyer Mobile App,applicability,SRC_0119,Dedicated Buyer Mobile App,Platform-wide,Pending,,2026-12-07,Google Play listing identifies Bangladesh and Thailand event ticketing
+platform_features,PLT_0001::Gate Scanner App,available,SRC_0120,Gate Scanner App,Y,Pending,,2026-12-07,Official documentation describes Quicket Studio scanner roles; installation not tested
+platform_features,PLT_0001::Gate Scanner App,applicability,SRC_0120,Gate Scanner App,Platform-wide,Pending,,2026-12-07,Official documentation describes Quicket Studio scanner roles; installation not tested
+platform_features,PLT_0001::In-App Refund Workflow,available,SRC_0121,In-App Refund Workflow,Y,Pending,,2026-12-07,Eligible orders support refund requests and status tracking in the app
+platform_features,PLT_0001::In-App Refund Workflow,applicability,SRC_0121,In-App Refund Workflow,Conditional,Pending,,2026-12-07,Eligible orders support refund requests and status tracking in the app
+platform_features,PLT_0001::Ticket Transferability,available,SRC_0122,Ticket Transferability,Y,Pending,,2026-12-07,Transfers depend on organizer settings
+platform_features,PLT_0001::Ticket Transferability,applicability,SRC_0122,Ticket Transferability,Conditional,Pending,,2026-12-07,Transfers depend on organizer settings
+platform_features,PLT_0001::Mandatory Photo ID Policy,available,SRC_0116,Mandatory Photo ID Policy,Unknown,Inconclusive,,2026-12-07,Mandatory photo ID for directly ticketed Bangladesh events not established
+platform_features,PLT_0001::Mandatory Photo ID Policy,applicability,SRC_0116,Mandatory Photo ID Policy,Unknown,Inconclusive,,2026-12-07,Mandatory photo ID for directly ticketed Bangladesh events not established
+platform_features,PLT_0001::2FA / Account Security,available,SRC_0116,2FA / Account Security,Unknown,Inconclusive,,2026-12-07,Ticket lookup OTP does not establish account-level two-factor authentication
+platform_features,PLT_0001::2FA / Account Security,applicability,SRC_0116,2FA / Account Security,Unknown,Inconclusive,,2026-12-07,Ticket lookup OTP does not establish account-level two-factor authentication
+platform_features,PLT_0002::bKash Payment,available,SRC_0123,bKash Payment,Y,Pending,,2026-12-07,Official FAQ confirms bKash payments
+platform_features,PLT_0002::bKash Payment,applicability,SRC_0123,bKash Payment,Platform-wide,Pending,,2026-12-07,Official FAQ confirms bKash payments
+platform_features,PLT_0002::Nagad Payment,available,SRC_0124,Nagad Payment,Y,Pending,,2026-12-07,Official terms identify Nagad among payment providers
+platform_features,PLT_0002::Nagad Payment,applicability,SRC_0124,Nagad Payment,Conditional,Pending,,2026-12-07,Official terms identify Nagad among payment providers
+platform_features,PLT_0002::Card Payment (SSLCommerz),available,SRC_0124,Card Payment (SSLCommerz),Y,Pending,,2026-12-07,Official terms identify SSLCommerz and card networks
+platform_features,PLT_0002::Card Payment (SSLCommerz),applicability,SRC_0124,Card Payment (SSLCommerz),Conditional,Pending,,2026-12-07,Official terms identify SSLCommerz and card networks
+platform_features,PLT_0002::Interactive Seat Map,available,SRC_0123,Interactive Seat Map,Y,Pending,,2026-12-07,Seat selection supported for seated events
+platform_features,PLT_0002::Interactive Seat Map,applicability,SRC_0123,Interactive Seat Map,Conditional,Pending,,2026-12-07,Seat selection supported for seated events
+platform_features,PLT_0002::QR Code E-Ticket,available,SRC_0123,QR Code E-Ticket,Y,Pending,,2026-12-07,Digital QR tickets and single-use validation documented
+platform_features,PLT_0002::QR Code E-Ticket,applicability,SRC_0123,QR Code E-Ticket,Platform-wide,Pending,,2026-12-07,Digital QR tickets and single-use validation documented
+platform_features,PLT_0002::Guest Checkout (No Login),available,SRC_0123,Guest Checkout (No Login),Y,Pending,,2026-12-07,FAQ explicitly documents purchases made as a guest
+platform_features,PLT_0002::Guest Checkout (No Login),applicability,SRC_0123,Guest Checkout (No Login),Platform-wide,Pending,,2026-12-07,FAQ explicitly documents purchases made as a guest
+platform_features,PLT_0002::Dedicated Buyer Mobile App,available,SRC_0125,Dedicated Buyer Mobile App,Unknown,Inconclusive,,2026-12-07,Older official page mentions an app but current store identity remains unverified
+platform_features,PLT_0002::Dedicated Buyer Mobile App,applicability,SRC_0125,Dedicated Buyer Mobile App,Unknown,Inconclusive,,2026-12-07,Older official page mentions an app but current store identity remains unverified
+platform_features,PLT_0002::Gate Scanner App,available,SRC_0002,Gate Scanner App,Unknown,Inconclusive,,2026-12-07,QR scanning documented but dedicated scanner application not established
+platform_features,PLT_0002::Gate Scanner App,applicability,SRC_0002,Gate Scanner App,Unknown,Inconclusive,,2026-12-07,QR scanning documented but dedicated scanner application not established
+platform_features,PLT_0002::In-App Refund Workflow,available,SRC_0126,In-App Refund Workflow,Unknown,Inconclusive,,2026-12-07,Refund procedure documented but in-app submission and tracking not established
+platform_features,PLT_0002::In-App Refund Workflow,applicability,SRC_0126,In-App Refund Workflow,Unknown,Inconclusive,,2026-12-07,Refund procedure documented but in-app submission and tracking not established
+platform_features,PLT_0002::Ticket Transferability,available,SRC_0123,Ticket Transferability,Y,Pending,,2026-12-07,Transfer option depends on organizer permission
+platform_features,PLT_0002::Ticket Transferability,applicability,SRC_0123,Ticket Transferability,Conditional,Pending,,2026-12-07,Transfer option depends on organizer permission
+platform_features,PLT_0002::Mandatory Photo ID Policy,available,SRC_0025,Mandatory Photo ID Policy,Y,Pending,,2026-12-07,Event policy requires attendees to carry valid photo identification
+platform_features,PLT_0002::Mandatory Photo ID Policy,applicability,SRC_0025,Mandatory Photo ID Policy,Conditional,Pending,,2026-12-07,Event policy requires attendees to carry valid photo identification
+platform_features,PLT_0002::2FA / Account Security,available,SRC_0127,2FA / Account Security,Unknown,Inconclusive,,2026-12-07,Account-level two-factor authentication not established
+platform_features,PLT_0002::2FA / Account Security,applicability,SRC_0127,2FA / Account Security,Unknown,Inconclusive,,2026-12-07,Account-level two-factor authentication not established
+platform_features,PLT_0003::bKash Payment,available,SRC_0128,bKash Payment,Y,Pending,,2026-12-07,Official event page lists bKash payment
+platform_features,PLT_0003::bKash Payment,applicability,SRC_0128,bKash Payment,Conditional,Pending,,2026-12-07,Official event page lists bKash payment
+platform_features,PLT_0003::Nagad Payment,available,SRC_0128,Nagad Payment,Y,Pending,,2026-12-07,Official event page lists Nagad payment
+platform_features,PLT_0003::Nagad Payment,applicability,SRC_0128,Nagad Payment,Conditional,Pending,,2026-12-07,Official event page lists Nagad payment
+platform_features,PLT_0003::Card Payment (SSLCommerz),available,SRC_0128,Card Payment (SSLCommerz),Unknown,Inconclusive,,2026-12-07,Card payment documented but SSLCommerz provider not established
+platform_features,PLT_0003::Card Payment (SSLCommerz),applicability,SRC_0128,Card Payment (SSLCommerz),Unknown,Inconclusive,,2026-12-07,Card payment documented but SSLCommerz provider not established
+platform_features,PLT_0003::Interactive Seat Map,available,SRC_0003,Interactive Seat Map,Unknown,Inconclusive,,2026-12-07,Interactive seat selection not established from reviewed content
+platform_features,PLT_0003::Interactive Seat Map,applicability,SRC_0003,Interactive Seat Map,Unknown,Inconclusive,,2026-12-07,Interactive seat selection not established from reviewed content
+platform_features,PLT_0003::QR Code E-Ticket,available,SRC_0128,QR Code E-Ticket,Y,Pending,,2026-12-07,Official event booking instructions specify a digital QR pass
+platform_features,PLT_0003::QR Code E-Ticket,applicability,SRC_0128,QR Code E-Ticket,Conditional,Pending,,2026-12-07,Official event booking instructions specify a digital QR pass
+platform_features,PLT_0003::Guest Checkout (No Login),available,SRC_0003,Guest Checkout (No Login),Unknown,Inconclusive,,2026-12-07,No-login purchase flow not established
+platform_features,PLT_0003::Guest Checkout (No Login),applicability,SRC_0003,Guest Checkout (No Login),Unknown,Inconclusive,,2026-12-07,No-login purchase flow not established
+platform_features,PLT_0003::Dedicated Buyer Mobile App,available,SRC_0003,Dedicated Buyer Mobile App,Unknown,Inconclusive,,2026-12-07,Official buyer app listing not established
+platform_features,PLT_0003::Dedicated Buyer Mobile App,applicability,SRC_0003,Dedicated Buyer Mobile App,Unknown,Inconclusive,,2026-12-07,Official buyer app listing not established
+platform_features,PLT_0003::Gate Scanner App,available,SRC_0003,Gate Scanner App,Unknown,Inconclusive,,2026-12-07,Gate scanning advertised but dedicated scanner app not established
+platform_features,PLT_0003::Gate Scanner App,applicability,SRC_0003,Gate Scanner App,Unknown,Inconclusive,,2026-12-07,Gate scanning advertised but dedicated scanner app not established
+platform_features,PLT_0003::In-App Refund Workflow,available,SRC_0129,In-App Refund Workflow,Unknown,Inconclusive,,2026-12-07,Refund processing reported but in-app workflow not established
+platform_features,PLT_0003::In-App Refund Workflow,applicability,SRC_0129,In-App Refund Workflow,Unknown,Inconclusive,,2026-12-07,Refund processing reported but in-app workflow not established
+platform_features,PLT_0003::Ticket Transferability,available,SRC_0128,Ticket Transferability,Y,Pending,,2026-12-07,Event policy permits transfers only with prior organizer approval; digital transfer functionality unverified
+platform_features,PLT_0003::Ticket Transferability,applicability,SRC_0128,Ticket Transferability,Conditional,Pending,,2026-12-07,Event policy permits transfers only with prior organizer approval; digital transfer functionality unverified
+platform_features,PLT_0003::Mandatory Photo ID Policy,available,SRC_0128,Mandatory Photo ID Policy,Y,Pending,,2026-12-07,Event policy requires government-issued photo identification
+platform_features,PLT_0003::Mandatory Photo ID Policy,applicability,SRC_0128,Mandatory Photo ID Policy,Conditional,Pending,,2026-12-07,Event policy requires government-issued photo identification
+platform_features,PLT_0003::2FA / Account Security,available,SRC_0003,2FA / Account Security,Unknown,Inconclusive,,2026-12-07,Account-level two-factor authentication not established
+platform_features,PLT_0003::2FA / Account Security,applicability,SRC_0003,2FA / Account Security,Unknown,Inconclusive,,2026-12-07,Account-level two-factor authentication not established
+platform_features,PLT_0004::bKash Payment,available,SRC_0130,bKash Payment,Y,Pending,,2026-12-07,Official homepage lists bKash checkout
+platform_features,PLT_0004::bKash Payment,applicability,SRC_0130,bKash Payment,Platform-wide,Pending,,2026-12-07,Official homepage lists bKash checkout
+platform_features,PLT_0004::Nagad Payment,available,SRC_0130,Nagad Payment,Y,Pending,,2026-12-07,Official homepage lists Nagad checkout
+platform_features,PLT_0004::Nagad Payment,applicability,SRC_0130,Nagad Payment,Platform-wide,Pending,,2026-12-07,Official homepage lists Nagad checkout
+platform_features,PLT_0004::Card Payment (SSLCommerz),available,SRC_0130,Card Payment (SSLCommerz),Unknown,Inconclusive,,2026-12-07,Card payment advertised but gateway provider not established
+platform_features,PLT_0004::Card Payment (SSLCommerz),applicability,SRC_0130,Card Payment (SSLCommerz),Unknown,Inconclusive,,2026-12-07,Card payment advertised but gateway provider not established
+platform_features,PLT_0004::Interactive Seat Map,available,SRC_0130,Interactive Seat Map,Y,Pending,,2026-12-07,Official homepage describes interactive seat selection
+platform_features,PLT_0004::Interactive Seat Map,applicability,SRC_0130,Interactive Seat Map,Conditional,Pending,,2026-12-07,Official homepage describes interactive seat selection
+platform_features,PLT_0004::QR Code E-Ticket,available,SRC_0130,QR Code E-Ticket,Y,Pending,,2026-12-07,Digital QR tickets and gate verification advertised
+platform_features,PLT_0004::QR Code E-Ticket,applicability,SRC_0130,QR Code E-Ticket,Platform-wide,Pending,,2026-12-07,Digital QR tickets and gate verification advertised
+platform_features,PLT_0004::Guest Checkout (No Login),available,SRC_0131,Guest Checkout (No Login),Unknown,Inconclusive,,2026-12-07,Login page available but guest purchase flow not established
+platform_features,PLT_0004::Guest Checkout (No Login),applicability,SRC_0131,Guest Checkout (No Login),Unknown,Inconclusive,,2026-12-07,Login page available but guest purchase flow not established
+platform_features,PLT_0004::Dedicated Buyer Mobile App,available,SRC_0130,Dedicated Buyer Mobile App,Unknown,Inconclusive,,2026-12-07,Wallet passes do not establish a dedicated buyer application
+platform_features,PLT_0004::Dedicated Buyer Mobile App,applicability,SRC_0130,Dedicated Buyer Mobile App,Unknown,Inconclusive,,2026-12-07,Wallet passes do not establish a dedicated buyer application
+platform_features,PLT_0004::Gate Scanner App,available,SRC_0130,Gate Scanner App,Unknown,Inconclusive,,2026-12-07,QR gate verification documented but dedicated scanner app not established
+platform_features,PLT_0004::Gate Scanner App,applicability,SRC_0130,Gate Scanner App,Unknown,Inconclusive,,2026-12-07,QR gate verification documented but dedicated scanner app not established
+platform_features,PLT_0004::In-App Refund Workflow,available,SRC_0130,In-App Refund Workflow,Unknown,Inconclusive,,2026-12-07,Refund window advertised but application-based refund workflow not established
+platform_features,PLT_0004::In-App Refund Workflow,applicability,SRC_0130,In-App Refund Workflow,Unknown,Inconclusive,,2026-12-07,Refund window advertised but application-based refund workflow not established
+platform_features,PLT_0004::Ticket Transferability,available,SRC_0053,Ticket Transferability,Unknown,Inconclusive,,2026-12-07,Reviewed event prohibits transfers but platform-wide policy remains unverified
+platform_features,PLT_0004::Ticket Transferability,applicability,SRC_0053,Ticket Transferability,Unknown,Inconclusive,,2026-12-07,Reviewed event prohibits transfers but platform-wide policy remains unverified
+platform_features,PLT_0004::Mandatory Photo ID Policy,available,SRC_0053,Mandatory Photo ID Policy,Y,Pending,,2026-12-07,Event policy requires valid photo identification at entry
+platform_features,PLT_0004::Mandatory Photo ID Policy,applicability,SRC_0053,Mandatory Photo ID Policy,Conditional,Pending,,2026-12-07,Event policy requires valid photo identification at entry
+platform_features,PLT_0004::2FA / Account Security,available,SRC_0131,2FA / Account Security,Unknown,Inconclusive,,2026-12-07,OTP signup alone does not establish two-factor authentication
+platform_features,PLT_0004::2FA / Account Security,applicability,SRC_0131,2FA / Account Security,Unknown,Inconclusive,,2026-12-07,OTP signup alone does not establish two-factor authentication
+platform_features,PLT_0005::bKash Payment,available,SRC_0132,bKash Payment,Unknown,Inconclusive,,2026-12-07,Test-event checkout lists bKash but genuine event checkout not verified
+platform_features,PLT_0005::bKash Payment,applicability,SRC_0132,bKash Payment,Unknown,Inconclusive,,2026-12-07,Test-event checkout lists bKash but genuine event checkout not verified
+platform_features,PLT_0005::Nagad Payment,available,SRC_0132,Nagad Payment,Unknown,Inconclusive,,2026-12-07,Test-event checkout lists Nagad but genuine event checkout not verified
+platform_features,PLT_0005::Nagad Payment,applicability,SRC_0132,Nagad Payment,Unknown,Inconclusive,,2026-12-07,Test-event checkout lists Nagad but genuine event checkout not verified
+platform_features,PLT_0005::Card Payment (SSLCommerz),available,SRC_0132,Card Payment (SSLCommerz),Unknown,Inconclusive,,2026-12-07,Test checkout mentions card payments but gateway provider and genuine event availability not established
+platform_features,PLT_0005::Card Payment (SSLCommerz),applicability,SRC_0132,Card Payment (SSLCommerz),Unknown,Inconclusive,,2026-12-07,Test checkout mentions card payments but gateway provider and genuine event availability not established
+platform_features,PLT_0005::Interactive Seat Map,available,SRC_0005,Interactive Seat Map,Unknown,Inconclusive,,2026-12-07,Event-specific interactive seat selection not established
+platform_features,PLT_0005::Interactive Seat Map,applicability,SRC_0005,Interactive Seat Map,Unknown,Inconclusive,,2026-12-07,Event-specific interactive seat selection not established
+platform_features,PLT_0005::QR Code E-Ticket,available,SRC_0005,QR Code E-Ticket,Unknown,Inconclusive,,2026-12-07,Event-specific QR ticket issuance not established
+platform_features,PLT_0005::QR Code E-Ticket,applicability,SRC_0005,QR Code E-Ticket,Unknown,Inconclusive,,2026-12-07,Event-specific QR ticket issuance not established
+platform_features,PLT_0005::Guest Checkout (No Login),available,SRC_0132,Guest Checkout (No Login),Unknown,Inconclusive,,2026-12-07,Test registration form does not establish genuine no-login checkout
+platform_features,PLT_0005::Guest Checkout (No Login),applicability,SRC_0132,Guest Checkout (No Login),Unknown,Inconclusive,,2026-12-07,Test registration form does not establish genuine no-login checkout
+platform_features,PLT_0005::Dedicated Buyer Mobile App,available,SRC_0005,Dedicated Buyer Mobile App,Unknown,Inconclusive,,2026-12-07,General Shohoz app advertised but event ticketing functionality not established
+platform_features,PLT_0005::Dedicated Buyer Mobile App,applicability,SRC_0005,Dedicated Buyer Mobile App,Unknown,Inconclusive,,2026-12-07,General Shohoz app advertised but event ticketing functionality not established
+platform_features,PLT_0005::Gate Scanner App,available,SRC_0005,Gate Scanner App,Unknown,Inconclusive,,2026-12-07,Event gate scanner application not established
+platform_features,PLT_0005::Gate Scanner App,applicability,SRC_0005,Gate Scanner App,Unknown,Inconclusive,,2026-12-07,Event gate scanner application not established
+platform_features,PLT_0005::In-App Refund Workflow,available,SRC_0133,In-App Refund Workflow,Unknown,Inconclusive,,2026-12-07,General refund policy does not establish an in-app event refund workflow
+platform_features,PLT_0005::In-App Refund Workflow,applicability,SRC_0133,In-App Refund Workflow,Unknown,Inconclusive,,2026-12-07,General refund policy does not establish an in-app event refund workflow
+platform_features,PLT_0005::Ticket Transferability,available,SRC_0132,Ticket Transferability,Unknown,Inconclusive,,2026-12-07,Test event prohibits transfers but genuine event policies remain unverified
+platform_features,PLT_0005::Ticket Transferability,applicability,SRC_0132,Ticket Transferability,Unknown,Inconclusive,,2026-12-07,Test event prohibits transfers but genuine event policies remain unverified
+platform_features,PLT_0005::Mandatory Photo ID Policy,available,SRC_0005,Mandatory Photo ID Policy,Unknown,Inconclusive,,2026-12-07,Event-specific mandatory photo identification policy not established
+platform_features,PLT_0005::Mandatory Photo ID Policy,applicability,SRC_0005,Mandatory Photo ID Policy,Unknown,Inconclusive,,2026-12-07,Event-specific mandatory photo identification policy not established
+platform_features,PLT_0005::2FA / Account Security,available,SRC_0005,2FA / Account Security,Unknown,Inconclusive,,2026-12-07,Account-level two-factor authentication not established
+platform_features,PLT_0005::2FA / Account Security,applicability,SRC_0005,2FA / Account Security,Unknown,Inconclusive,,2026-12-07,Account-level two-factor authentication not established

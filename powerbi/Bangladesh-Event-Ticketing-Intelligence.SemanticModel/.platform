@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Bangladesh-Event-Ticketing-Intelligence"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "1c67a2d6-548d-4a2b-91ae-727f62a58263"
+  }
+}

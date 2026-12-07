@@ -1,0 +1,43 @@
+{
+  "generated_at": "2026-12-07T15:15:49.195124+00:00",
+  "status": "PASS",
+  "scope": "Local incident batch ingestion",
+  "live_source_verification_performed": false,
+  "batch_files": [
+    "incident_batch_001.csv",
+    "incident_batch_002.csv"
+  ],
+  "total_incidents": 23,
+  "unique_primary_sources": 20,
+  "missing_exact_incident_dates": 11,
+  "unknown_platform_records": 17,
+  "issue_type_counts": {
+    "Black Market": 2,
+    "Gatecrashing / Security": 5,
+    "Data Breach": 1,
+    "Cyberattack / Outage": 1,
+    "Refund Dispute": 4,
+    "Cancellation / Postponement": 7,
+    "Ticket Scam": 1,
+    "Fake Tickets": 1,
+    "Other": 1
+  },
+  "severity_counts": {
+    "Medium": 11,
+    "High": 10,
+    "Critical": 1,
+    "Low": 1
+  },
+  "verification_status_counts": {
+    "Reported": 13,
+    "Confirmed": 5,
+    "Alleged": 5
+  },
+  "reporting_year_counts": {
+    "2022": 1,
+    "2023": 1,
+    "2024": 8,
+    "2025": 8,
+    "2026": 5
+  }
+}

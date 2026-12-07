@@ -1,0 +1,5 @@
+event_id,event_name,date_review_required,venue_review_required,platform_review_required,duplicate_review_required
+EVT_0004,Horror Folklore Fest Dhaka 2025,N,N,Y,N
+EVT_0025,The Escape Room,Y,N,N,N
+EVT_0050,K-Pop Fancy Fest Dhaka 2024,N,N,Y,N
+EVT_0076,YUKI MATSURI 2026,N,Y,N,N

@@ -1,0 +1,233 @@
+table Platforms
+	lineageTag: 7493af7e-b9e4-50a2-893f-43724aae29aa
+
+	measure 'Observed Listings' = COALESCE(COUNTROWS('Events'), 0)
+		formatString: #,##0
+		lineageTag: 9cf89b58-9822-5722-b536-ca9956c3de87
+
+	measure 'Observed Platforms' = COALESCE(DISTINCTCOUNT('Events'[platform_id]), 0)
+		formatString: #,##0
+		lineageTag: 41ccdc49-fdab-5c90-8984-93a8bc027898
+
+	measure 'Ticket Offerings' = COALESCE(COUNTROWS('TicketPrices'), 0)
+		formatString: #,##0
+		lineageTag: bb7919f2-88ab-5a14-8211-e277b45dcabc
+
+	measure 'Priced Events' = COALESCE(DISTINCTCOUNT('TicketPrices'[event_id]), 0)
+		formatString: #,##0
+		lineageTag: b3302b31-befd-5e61-8a00-ff13197461e7
+
+	measure 'Unpriced Events' = [Observed Listings] - [Priced Events]
+		formatString: #,##0
+		lineageTag: 432bd812-3cac-5b88-9d56-dc114cc9bb4a
+
+	measure 'Pricing Coverage' = DIVIDE([Priced Events], [Observed Listings])
+		formatString: 0.00%
+		lineageTag: 24d1aff4-1372-51b8-9388-b62de74a40cd
+
+	measure 'Median Listed Price' = MEDIAN('TicketPrices'[price_bdt])
+		formatString: #,##0.00
+		lineageTag: 7e144280-15c1-57b3-a049-4741d4c99309
+
+	measure 'Mean Listed Price' = AVERAGE('TicketPrices'[price_bdt])
+		formatString: #,##0.00
+		lineageTag: e31ed8de-67c3-5c65-aa06-b0755a235983
+
+	measure 'Minimum Listed Price' = MIN('TicketPrices'[price_bdt])
+		formatString: #,##0.00
+		lineageTag: d3728de6-1400-59f5-9b99-d66df7791640
+
+	measure 'Maximum Listed Price' = MAX('TicketPrices'[price_bdt])
+		formatString: #,##0.00
+		lineageTag: 03570a9a-8fa7-5e69-9aa0-882c466eeb82
+
+	measure 'Price Q1' = IF( [Ticket Offerings] > 0, PERCENTILE.INC('TicketPrices'[price_bdt], 0.25) )
+		formatString: #,##0.00
+		lineageTag: b26c9a55-ee39-52bb-b22a-227732c2622a
+
+	measure 'Price Q3' = IF( [Ticket Offerings] > 0, PERCENTILE.INC('TicketPrices'[price_bdt], 0.75) )
+		formatString: #,##0.00
+		lineageTag: ba8782e0-e753-56ee-a88f-4a1fe865fcba
+
+	measure 'Price IQR' = IF( [Ticket Offerings] > 0, [Price Q3] - [Price Q1] )
+		formatString: #,##0.00
+		lineageTag: 42558f76-c9c6-544c-a630-8a5675a10506
+
+	measure 'Individual Candidates' = CALCULATE( [Ticket Offerings], KEEPFILTERS( 'TicketPrices'[individual_comparison_candidate] = "Y" ), KEEPFILTERS('TicketPrices'[price_bdt] > 0), KEEPFILTERS('Events'[platform_review_required] = "N") )
+		formatString: #,##0
+		lineageTag: 389c0353-f3dd-50ab-ad99-7f192d2fe320
+
+	measure 'Individual Candidate Median' = CALCULATE( [Median Listed Price], KEEPFILTERS( 'TicketPrices'[individual_comparison_candidate] = "Y" ), KEEPFILTERS('TicketPrices'[price_bdt] > 0), KEEPFILTERS('Events'[platform_review_required] = "N") )
+		formatString: #,##0.00
+		lineageTag: 17103fac-6d52-5726-a945-becc9a7a67f4
+
+	measure 'Documented Fee Records' = COALESCE( COUNT('TicketPrices'[service_fee_bdt]), 0 )
+		formatString: #,##0
+		lineageTag: 26399c6f-63be-5aeb-9411-d8d263fa0157
+
+	measure 'Mean Documented Fee' = AVERAGE('TicketPrices'[service_fee_bdt])
+		formatString: #,##0.00
+		lineageTag: 61b83049-7709-54d1-b662-b13d5989471b
+
+	measure 'Mean Documented Fee Rate' = AVERAGE('TicketPrices'[service_fee_pct])
+		formatString: 0.00%
+		lineageTag: 3d4e8727-90ae-5463-b8e9-59c3fd6be78e
+
+	measure 'Free Offerings' = CALCULATE( [Ticket Offerings], KEEPFILTERS('TicketPrices'[price_bdt] = 0) )
+		formatString: #,##0
+		lineageTag: 175c33f4-125f-55c0-9dd3-129d00fbb98c
+
+	measure 'Reported Incidents' = COALESCE(COUNTROWS('Incidents'), 0)
+		formatString: #,##0
+		lineageTag: 05fcffe5-a314-5c51-84a9-a061c6a94f1b
+
+	measure 'High or Critical Incidents' = CALCULATE( [Reported Incidents], KEEPFILTERS( 'Incidents'[severity] IN {"High", "Critical"} ) )
+		formatString: #,##0
+		lineageTag: c62659b6-7228-5c08-a304-890b4027b11d
+
+	measure 'Unmapped Incident Records' = CALCULATE( [Reported Incidents], KEEPFILTERS(ISBLANK('Incidents'[platform_id])) )
+		formatString: #,##0
+		lineageTag: bbe178d6-e778-538c-91e5-b4819b385c2c
+
+	measure 'Known Incident Dates' = COALESCE(COUNT('Incidents'[incident_date]), 0)
+		formatString: #,##0
+		lineageTag: 1a46ae1d-cb82-5945-981e-d2f47b70efdf
+
+	measure 'Incident Date Completeness' = DIVIDE([Known Incident Dates], [Reported Incidents])
+		formatString: 0.00%
+		lineageTag: ad5f489c-c8ad-5c3d-a043-2a722a45aaa7
+
+	measure 'Feature Assessments' = COALESCE(COUNTROWS('Features'), 0)
+		formatString: #,##0
+		lineageTag: 25dd3cd1-a0ad-57c7-ae38-fa51fd80103e
+
+	measure 'Documented Features' = CALCULATE( [Feature Assessments], KEEPFILTERS('Features'[available] = "Y") )
+		formatString: #,##0
+		lineageTag: 277e4d7e-ebe8-5cb0-8edf-c1e49220d386
+
+	measure 'Unavailable Features' = CALCULATE( [Feature Assessments], KEEPFILTERS('Features'[available] = "N") )
+		formatString: #,##0
+		lineageTag: 28d1d1f5-fbd8-5f26-876b-469239912b7b
+
+	measure 'Unknown Features' = CALCULATE( [Feature Assessments], KEEPFILTERS('Features'[available] = "Unknown") )
+		formatString: #,##0
+		lineageTag: 902aa6fa-caf8-5d10-b974-2bcfea70b5e5
+
+	measure 'Documented Feature Coverage' = DIVIDE([Documented Features], [Feature Assessments])
+		formatString: 0.00%
+		lineageTag: 00d3213a-0b9e-51ee-8ce2-66e8bc9701f2
+
+	measure 'Feature Evidence Completeness' = DIVIDE( [Documented Features] + [Unavailable Features], [Feature Assessments] )
+		formatString: 0.00%
+		lineageTag: 2de163d6-4da7-501f-b741-c14698bf9529
+
+	measure 'Source Count' = COALESCE(COUNTROWS('Sources'), 0)
+		formatString: #,##0
+		lineageTag: 9a481733-d2aa-5272-989c-856339cb07f4
+
+	measure 'Traceable Records' = COALESCE( CALCULATE( COUNTROWS('Traceability'), KEEPFILTERS( 'Traceability'[source_traceable] = "Y" ) ), 0 )
+		formatString: #,##0
+		lineageTag: d4e28646-73f6-5966-abbd-d6bb25807bb6
+
+	measure 'Source Traceability Rate' = DIVIDE( [Traceable Records], COUNTROWS('Traceability') )
+		formatString: 0.00%
+		lineageTag: c098ce13-b47a-5db8-aa73-9aa21d02cbb7
+
+	measure 'Event Review Flags' = CALCULATE( [Observed Listings], KEEPFILTERS('Events'[review_required] = "Y") )
+		formatString: #,##0
+		lineageTag: a51a991c-ae29-5fbe-9890-f31a5d7c8f9f
+
+	measure 'Unflagged Attribution Listings' = CALCULATE( [Observed Listings], KEEPFILTERS( 'Events'[platform_review_required] = "N" ) )
+		formatString: #,##0
+		lineageTag: 893d4403-1dc7-504e-a936-4e8572081be3
+
+	measure 'Time Analysis Listings' = CALCULATE( [Observed Listings], KEEPFILTERS( 'Events'[date_review_required] = "N" ) )
+		formatString: #,##0
+		lineageTag: 30c9591e-0bc7-5208-8167-fbb10de382ed
+
+	measure 'Average Review Rating' = BLANK()
+		formatString: #,##0.00
+		lineageTag: b841666e-f4c4-5573-8a90-f0df9566f080
+
+	measure 'Low Rating Share' = BLANK()
+		formatString: 0.00%
+		lineageTag: 925174c5-b94e-5493-9d93-d323adc30c16
+
+	measure 'Complaint Theme Frequency' = BLANK()
+		formatString: #,##0
+		lineageTag: ed5d0e7d-8aa3-5c3e-bb1a-1669da45c721
+
+	measure 'Review Data Status' = "N/A - No eligible reviews collected"
+		lineageTag: da5feae8-f57f-5a85-abac-99a1c2bd6798
+
+	measure 'Feature Status' = SELECTEDVALUE('Features'[available])
+		lineageTag: 8b237b48-9303-5a3e-9b85-44fcfdf13524
+
+	measure 'Feature Status Color' = SWITCH([Feature Status], "Y", "#DCFCE7", "N", "#FEE2E2", "Unknown", "#E2E8F0", "#FFFFFF")
+		isHidden
+		lineageTag: 6dac89f4-1c00-58de-84b9-798dc9804ec7
+
+	measure 'Platform Listing Count' = IF(HASONEVALUE('Platforms'[platform_name]) && ISBLANK(SELECTEDVALUE('Platforms'[platform_name])), BLANK(), [Observed Listings])
+		formatString: #,##0
+		lineageTag: 09c43c00-60c2-5859-9b6e-f6e73ee3ac8e
+
+	column platform_id
+		dataType: string
+		isKey
+		lineageTag: 01c2687c-1bbd-57aa-9ee8-c14c26783693
+		summarizeBy: none
+		sourceColumn: platform_id
+
+	column platform_name
+		dataType: string
+		lineageTag: 1370a6fc-566b-56ed-9e3f-e85a77ce30b5
+		summarizeBy: none
+		sourceColumn: platform_name
+
+	column official_url
+		dataType: string
+		lineageTag: 1ea94cc3-f20c-5818-b529-37cc8ac00e72
+		dataCategory: WebUrl
+		summarizeBy: none
+		sourceColumn: official_url
+
+	column source_id
+		dataType: string
+		lineageTag: c857d998-7c95-5d8b-9dc8-d96059a74642
+		summarizeBy: none
+		sourceColumn: source_id
+
+	column date_verified
+		dataType: dateTime
+		formatString: yyyy-MM-dd
+		lineageTag: 5311dadc-b011-58d7-b919-64979a4f50b9
+		summarizeBy: none
+		sourceColumn: date_verified
+
+		variation Variation
+			isDefault
+			relationship: 848b02aa-154c-46d3-a09a-d79d09f8c68e
+			defaultHierarchy: LocalDateTable_c7b44122-fcf6-4afd-bbae-d6c56d4f1783.'Date Hierarchy'
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column source_url
+		dataType: string
+		lineageTag: 3e12d225-425a-528e-aa6c-bc1474812b5d
+		dataCategory: WebUrl
+		summarizeBy: none
+		sourceColumn: source_url
+
+	partition Platforms = m
+		mode: import
+		source =
+				let
+				    Encoded = Text.Combine({"dY/PboMwDIfvfYo9QIA0/Sf12usO68odpeCIqIBp4oC6px8NCxpVucX2l88/t5UkhabOdMHa8G5kDQyV0rmWVeZMxSw6k8MTKiRB1oHRSkMR+gOy+vpMM875mp2dzm9ArCRq7TFJ7mMd51jH1yJhl+/TCAou9tFaRPywxAapYOnQ1+oxgTTWcaU7mJTinXJGyis6CtaNtwJ9pFijMdhPf/q+j8nP6G/0mn7zbtXyt7By61c+CGfxhvoJTvLt0h0B9GdEzgbtjl1KLPFnlsT61ky8W0r9j4UOGorGM2yy+gU="}),
+				    Bytes = Binary.Decompress(Binary.FromText(Encoded, BinaryEncoding.Base64), Compression.Deflate),
+				    Raw = Csv.Document(Bytes, [Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),
+				    Clean = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Clean, {{"platform_id", type text}, {"platform_name", type text}, {"official_url", type text}, {"source_id", type text}, {"date_verified", type date}, {"source_url", type text}}, "en-US")
+				in
+				    Typed
+

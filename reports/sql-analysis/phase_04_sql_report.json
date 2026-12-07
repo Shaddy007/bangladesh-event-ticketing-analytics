@@ -1,0 +1,36 @@
+{
+  "generated_at": "2026-12-07T17:32:05.521631+00:00",
+  "status": "PASS",
+  "database_name": "bangladesh_event_ticketing",
+  "database_table_counts": {
+    "events": 82,
+    "evidence": 1368,
+    "incidents": 23,
+    "platform_features": 60,
+    "platforms": 5,
+    "review_themes": 0,
+    "reviews": 0,
+    "sources": 139,
+    "themes": 0,
+    "ticket_tiers": 106
+  },
+  "analysis_transaction": "Repeatable Read, Read Only",
+  "persistent_analysis_objects_created": false,
+  "analytical_views": 4,
+  "context_integrity_checks": {
+    "event_context_mismatches": 0,
+    "price_context_mismatches": 0,
+    "incident_context_mismatches": 0,
+    "invalid_event_review_flags": 0,
+    "invalid_comparison_flags": 0
+  },
+  "queries_planned": 40,
+  "queries_executed": 40,
+  "queries_passed": 40,
+  "queries_failed": 0,
+  "queries_with_no_qualifying_rows": 2,
+  "kpis_reconciled": 14,
+  "execution_time_seconds": 0.137,
+  "source_content_reverified": false,
+  "results_are_exploratory": true
+}

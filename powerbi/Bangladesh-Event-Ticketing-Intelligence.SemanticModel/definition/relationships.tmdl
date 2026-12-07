@@ -1,0 +1,64 @@
+relationship 01de7d55-dcc7-5b96-a938-f4be392872d8
+	fromColumn: Events.platform_id
+	toColumn: Platforms.platform_id
+
+relationship 8055acb8-f6a9-5db2-bd54-74e91a781fb9
+	fromColumn: Incidents.platform_id
+	toColumn: Platforms.platform_id
+
+relationship 750e3b7e-6bac-57c5-b774-8b59c4821929
+	fromColumn: Features.platform_id
+	toColumn: Platforms.platform_id
+
+relationship 67ef5168-3361-576f-9867-6093258d6be1
+	fromColumn: TicketPrices.event_id
+	toColumn: Events.event_id
+
+relationship c7bf02de-8907-58f1-9539-ef63de5a6ff6
+	fromColumn: Events.event_date
+	toColumn: Dates.Date
+
+relationship 0081c78b-1bc9-5e11-a8ad-6976a1652bc0
+	fromColumn: Incidents.issue_type
+	toColumn: Opportunities.issue_type
+
+relationship 848b02aa-154c-46d3-a09a-d79d09f8c68e
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Platforms.date_verified
+	toColumn: LocalDateTable_c7b44122-fcf6-4afd-bbae-d6c56d4f1783.Date
+
+relationship 07c6b20c-dd8b-407d-8947-8b15c6fdc3b8
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Events.date_collected
+	toColumn: LocalDateTable_19298178-51a7-4856-aa1d-a05500864ecc.Date
+
+relationship ba1769a8-e894-469d-818e-abf9110c629e
+	joinOnDateBehavior: datePartOnly
+	fromColumn: TicketPrices.date_collected
+	toColumn: LocalDateTable_45f238a4-8000-4391-85e1-ae4630e27e12.Date
+
+relationship 73aad9fa-fe8d-49f9-85b2-f85456767775
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Incidents.incident_date
+	toColumn: LocalDateTable_0bddb54e-3110-42c5-9894-0ade29dcad6f.Date
+
+relationship ae11aef7-fea2-4342-bf8c-692e1505840e
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Incidents.reported_on
+	toColumn: LocalDateTable_8f6de3e9-7607-4a2f-8fa1-1bf8562e55de.Date
+
+relationship 089681b0-31ab-4696-b334-15350ae59eb0
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Features.date_checked
+	toColumn: LocalDateTable_950352a8-aeb5-4c5e-abaf-47d038e1087f.Date
+
+relationship bfb793ad-18a4-487a-8362-f873a04647a5
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Sources.published_date
+	toColumn: LocalDateTable_0f7d52d9-0dd6-45c6-8156-99a320e27abf.Date
+
+relationship 70f1e0cd-409d-489a-983c-8152cc4c7d30
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Sources.access_date
+	toColumn: LocalDateTable_9c4d22ea-71d0-42a8-8d41-630ac1608580.Date
+

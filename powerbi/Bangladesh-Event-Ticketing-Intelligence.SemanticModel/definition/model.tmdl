@@ -1,0 +1,37 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["Platforms","Events","TicketPrices","Incidents","Features","Sources","Traceability","Opportunities","Dates"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Platforms
+ref table Events
+ref table TicketPrices
+ref table Incidents
+ref table Features
+ref table Sources
+ref table Traceability
+ref table Opportunities
+ref table Dates
+ref table DateTableTemplate_1a0cd4c7-3cd6-4f27-be42-92dd78328b86
+ref table LocalDateTable_c7b44122-fcf6-4afd-bbae-d6c56d4f1783
+ref table LocalDateTable_19298178-51a7-4856-aa1d-a05500864ecc
+ref table LocalDateTable_45f238a4-8000-4391-85e1-ae4630e27e12
+ref table LocalDateTable_0bddb54e-3110-42c5-9894-0ade29dcad6f
+ref table LocalDateTable_8f6de3e9-7607-4a2f-8fa1-1bf8562e55de
+ref table LocalDateTable_950352a8-aeb5-4c5e-abaf-47d038e1087f
+ref table LocalDateTable_0f7d52d9-0dd6-45c6-8156-99a320e27abf
+ref table LocalDateTable_9c4d22ea-71d0-42a8-8d41-630ac1608580
+
+ref cultureInfo en-US
+

@@ -1,0 +1,15 @@
+{
+  "name": "Bangladesh Event Ticketing Intelligence",
+  "dataColors": [
+    "#2563EB",
+    "#0D9488",
+    "#7C3AED",
+    "#F59E0B",
+    "#64748B",
+    "#DC2626",
+    "#0891B2"
+  ],
+  "background": "#F8FAFC",
+  "foreground": "#14283F",
+  "tableAccent": "#0F766E"
+}

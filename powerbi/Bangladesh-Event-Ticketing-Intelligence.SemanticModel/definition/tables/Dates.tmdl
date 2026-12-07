@@ -1,0 +1,49 @@
+table Dates
+	lineageTag: 9a006660-a075-5d7c-a63b-9fb475946587
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: yyyy-MM-dd
+		lineageTag: 21a5ebdc-c36c-5f68-b1aa-e96c2c9465a4
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 2e33f98c-6353-5c27-8d14-eb3b04a14811
+		summarizeBy: none
+		sourceColumn: Year
+
+	column MonthStart
+		dataType: dateTime
+		formatString: yyyy-MM-dd
+		lineageTag: bf5ad6d9-0718-51c7-a6af-f4eb8cae1bd4
+		summarizeBy: none
+		sourceColumn: MonthStart
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column YearMonth
+		dataType: string
+		lineageTag: 3ba18f1d-e7f3-565b-a478-143d9208d3c8
+		summarizeBy: none
+		sourceColumn: YearMonth
+
+	partition Dates = m
+		mode: import
+		source =
+				let
+				    Encoded = Text.Combine({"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"}),
+				    Bytes = Binary.Decompress(Binary.FromText(Encoded, BinaryEncoding.Base64), Compression.Deflate),
+				    Raw = Csv.Document(Bytes, [Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),
+				    Clean = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Clean, {{"Date", type date}, {"Year", Int64.Type}, {"MonthStart", type date}, {"YearMonth", type text}}, "en-US")
+				in
+				    Typed
+

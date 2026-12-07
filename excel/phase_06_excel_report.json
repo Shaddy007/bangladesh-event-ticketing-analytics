@@ -1,0 +1,28 @@
+﻿{
+    "generated_at":  "2026-12-07T17:42:56.0617572Z",
+    "status":  "PASS",
+    "workbook":  "Bangladesh-Event-Ticketing-Analysis.xlsx",
+    "worksheets":  [
+                       "Dashboard",
+                       "KPI Scorecard",
+                       "Pivot Analysis",
+                       "Events",
+                       "Ticket Prices",
+                       "Incidents",
+                       "Competitor Features",
+                       "Platforms",
+                       "Sources",
+                       "Traceability",
+                       "Research Notes"
+                   ],
+    "worksheet_count":  11,
+    "native_pivot_tables":  3,
+    "dashboard_charts":  2,
+    "excel_sql_kpis_reconciled":  14,
+    "dashboard_filter_states_verified":  6,
+    "formula_recalculation_completed":  true,
+    "source_content_reverified":  false,
+    "power_query_connection_created":  false,
+    "input_data_modified":  false,
+    "workbook_data_mode":  "Imported validated CSV snapshots"
+}

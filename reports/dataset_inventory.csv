@@ -1,0 +1,8 @@
+Dataset,Records,Columns,Duplicate_Rows,Missing_Values
+platforms.csv,5,5,0,0
+events.csv,82,9,0,2
+ticket_tiers.csv,106,6,0,0
+incidents.csv,23,9,0,11
+platform_features.csv,60,5,0,0
+app_registry.csv,5,13,0,12
+reviews.csv,0,10,0,0

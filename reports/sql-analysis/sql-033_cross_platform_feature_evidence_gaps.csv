@@ -1,0 +1,13 @@
+feature,platforms_assessed,documented_available,documented_unavailable,unknown_assessments
+2FA / Account Security,5,0,0,5
+Dedicated Buyer Mobile App,5,1,0,4
+Gate Scanner App,5,1,0,4
+In-App Refund Workflow,5,1,0,4
+Card Payment (SSLCommerz),5,2,0,3
+Guest Checkout (No Login),5,2,0,3
+Interactive Seat Map,5,3,0,2
+Mandatory Photo ID Policy,5,3,0,2
+Ticket Transferability,5,3,0,2
+bKash Payment,5,4,0,1
+Nagad Payment,5,4,0,1
+QR Code E-Ticket,5,4,0,1

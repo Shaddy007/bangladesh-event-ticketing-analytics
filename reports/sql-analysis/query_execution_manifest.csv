@@ -1,0 +1,41 @@
+query_id,query_name,execution_status,data_status,rows_returned,execution_time_ms,result_file
+SQL-001,Market dataset overview,PASS,Rows returned,1,1.02,sql-001_market_dataset_overview.csv
+SQL-002,Event listing distribution by platform,PASS,Rows returned,5,21.51,sql-002_event_listing_distribution_by_platform.csv
+SQL-003,Event category distribution,PASS,Rows returned,7,0.84,sql-003_event_category_distribution.csv
+SQL-004,Geographic distribution,PASS,Rows returned,5,0.97,sql-004_geographic_distribution.csv
+SQL-005,Historical listing coverage,PASS,Rows returned,4,1.16,sql-005_historical_listing_coverage.csv
+SQL-006,Monthly event listing distribution,PASS,Rows returned,24,1.45,sql-006_monthly_event_listing_distribution.csv
+SQL-007,Platform and category portfolio,PASS,Rows returned,23,0.91,sql-007_platform_and_category_portfolio.csv
+SQL-008,Platform geographic coverage,PASS,Rows returned,13,0.59,sql-008_platform_geographic_coverage.csv
+SQL-009,Event outcome classification,PASS,Rows returned,2,0.49,sql-009_event_outcome_classification.csv
+SQL-010,Event source quality and review flags,PASS,Rows returned,4,0.48,sql-010_event_source_quality_and_review_flags.csv
+SQL-011,Platform-wise pricing coverage,PASS,Rows returned,5,1.23,sql-011_platform_wise_pricing_coverage.csv
+SQL-012,Descriptive statistics for listed offerings,PASS,Rows returned,9,15.09,sql-012_descriptive_statistics_for_listed_offerings.csv
+SQL-013,Individual admission candidate prices by category,PASS,Rows returned,7,1.34,sql-013_individual_admission_candidate_prices_by_category.csv
+SQL-014,Individual admission candidate prices by platform,PASS,Rows returned,4,1.52,sql-014_individual_admission_candidate_prices_by_platform.csv
+SQL-015,Individual admission candidate prices by city,PASS,Rows returned,3,1.59,sql-015_individual_admission_candidate_prices_by_city.csv
+SQL-016,Ticket tier type distribution,PASS,Rows returned,22,2.21,sql-016_ticket_tier_type_distribution.csv
+SQL-017,Within-event advertised price ranges,PASS,Rows returned,49,1.65,sql-017_within_event_advertised_price_ranges.csv
+SQL-018,Individual admission candidate price differentiation,PASS,Rows returned,7,1.25,sql-018_individual_admission_candidate_price_differentiation.csv
+SQL-019,Early-bird and general price gap candidates,PASS,No qualifying rows,0,3.08,sql-019_early_bird_and_general_price_gap_candidates.csv
+SQL-020,Group ticket per-person pricing,PASS,Rows returned,2,2.26,sql-020_group_ticket_per_person_pricing.csv
+SQL-021,Documented ticket service fees,PASS,Rows returned,17,2.03,sql-021_documented_ticket_service_fees.csv
+SQL-022,Service fee distribution by platform,PASS,Rows returned,1,2.01,sql-022_service_fee_distribution_by_platform.csv
+SQL-023,Explicitly free listed offerings,PASS,Rows returned,2,2.26,sql-023_explicitly_free_listed_offerings.csv
+SQL-024,Published ticket availability status,PASS,Rows returned,8,2.66,sql-024_published_ticket_availability_status.csv
+SQL-025,Reported incident distribution by issue type,PASS,Rows returned,9,10.89,sql-025_reported_incident_distribution_by_issue_type.csv
+SQL-026,Incident reporting year distribution,PASS,Rows returned,5,0.77,sql-026_incident_reporting_year_distribution.csv
+SQL-027,Analyst-assigned incident severity,PASS,Rows returned,4,0.8,sql-027_analyst_assigned_incident_severity.csv
+SQL-028,Incident verification status,PASS,Rows returned,3,0.57,sql-028_incident_verification_status.csv
+SQL-029,Incident platform association,PASS,Rows returned,6,0.55,sql-029_incident_platform_association.csv
+SQL-030,Incident date completeness and reporting lag,PASS,Rows returned,1,0.76,sql-030_incident_date_completeness_and_reporting_lag.csv
+SQL-031,Competitor feature matrix,PASS,Rows returned,12,0.81,sql-031_competitor_feature_matrix.csv
+SQL-032,Documented feature coverage by platform,PASS,Rows returned,5,0.8,sql-032_documented_feature_coverage_by_platform.csv
+SQL-033,Cross-platform feature evidence gaps,PASS,Rows returned,12,0.4,sql-033_cross_platform_feature_evidence_gaps.csv
+SQL-034,Feature applicability breakdown,PASS,Rows returned,12,0.62,sql-034_feature_applicability_breakdown.csv
+SQL-035,Evidence-linked product opportunity hypotheses,PASS,Rows returned,9,0.75,sql-035_evidence_linked_product_opportunity_hypotheses.csv
+SQL-036,Customer review rating metrics,PASS,Not evaluated - no eligible reviews,1,0.57,sql-036_customer_review_rating_metrics.csv
+SQL-037,Reviewed complaint theme frequency,PASS,Not evaluated - no reviewed themes,0,1.2,sql-037_reviewed_complaint_theme_frequency.csv
+SQL-038,Record-level source traceability,PASS,Rows returned,5,2.38,sql-038_record_level_source_traceability.csv
+SQL-039,Source verification completeness,PASS,Rows returned,6,0.45,sql-039_source_verification_completeness.csv
+SQL-040,Master KPI scorecard,PASS,Rows returned,14,2.75,sql-040_master_kpi_scorecard.csv

@@ -1,0 +1,6 @@
+platform_id,platform,app_name,package_id,publisher,app_scope,market_scope,identity_status,review_eligible,store_url,official_evidence_url,date_checked,notes
+PLT_0001,Quicket,Quicket: Events & Tickets,com.quicket.app,quicket.me,Event Ticketing,Bangladesh and Thailand,Verified,Y,https://play.google.com/store/apps/details?id=com.quicket.app,https://quicket.com.bd/app,2026-12-07,Exclude non-Bangladesh reviews and unrelated experience bookings
+PLT_0002,Tickify,,,,Unknown,Bangladesh,Unverified,N,,https://tickify.live/about/,2026-12-07,Official historical website mentions a mobile app but matching Google Play identity is not established
+PLT_0003,Ticket Tomorrow,,,,Unknown,Bangladesh,Unverified,N,,https://www.thedoodleinc.com/portfolio/ticket-tomorrow,2026-12-07,Development partner documents mobile apps but current Google Play package remains unverified
+PLT_0004,Tickyto,,,,Unknown,Bangladesh,Unverified,N,,https://tickyto.com/,2026-12-07,Dedicated Android buyer application not established
+PLT_0005,Shohoz,Shohoz,com.shohoz.rides,Shohoz.com,Multi-Service Ticketing,Bangladesh,Verified,Y,https://play.google.com/store/apps/details?id=com.shohoz.rides,https://www.shohoz.com/,2026-12-07,Retain only reviews explicitly related to event ticketing

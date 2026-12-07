@@ -1,0 +1,61 @@
+platform_id,feature,available,applicability,source_id,date_checked,notes
+PLT_0001,bKash Payment,Y,Platform-wide,SRC_0116,2026-12-07,Official FAQ confirms bKash checkout
+PLT_0001,Nagad Payment,Y,Conditional,SRC_0117,2026-12-07,Indexed official organizer page lists Nagad; buyer FAQ does not list it
+PLT_0001,Card Payment (SSLCommerz),Y,Platform-wide,SRC_0116,2026-12-07,Official FAQ identifies SSLCommerz card payments
+PLT_0001,Interactive Seat Map,Y,Conditional,SRC_0116,2026-12-07,Seat selection available for configured seated events
+PLT_0001,QR Code E-Ticket,Y,Platform-wide,SRC_0116,2026-12-07,Digital tickets contain QR codes
+PLT_0001,Guest Checkout (No Login),Y,Platform-wide,SRC_0118,2026-12-07,Official buying guide documents guest checkout
+PLT_0001,Dedicated Buyer Mobile App,Y,Platform-wide,SRC_0119,2026-12-07,Google Play listing identifies Bangladesh and Thailand event ticketing
+PLT_0001,Gate Scanner App,Y,Platform-wide,SRC_0120,2026-12-07,Official documentation describes Quicket Studio scanner roles; installation not tested
+PLT_0001,In-App Refund Workflow,Y,Conditional,SRC_0121,2026-12-07,Eligible orders support refund requests and status tracking in the app
+PLT_0001,Ticket Transferability,Y,Conditional,SRC_0122,2026-12-07,Transfers depend on organizer settings
+PLT_0001,Mandatory Photo ID Policy,Unknown,Unknown,SRC_0116,2026-12-07,Mandatory photo ID for directly ticketed Bangladesh events not established
+PLT_0001,2FA / Account Security,Unknown,Unknown,SRC_0116,2026-12-07,Ticket lookup OTP does not establish account-level two-factor authentication
+PLT_0002,bKash Payment,Y,Platform-wide,SRC_0123,2026-12-07,Official FAQ confirms bKash payments
+PLT_0002,Nagad Payment,Y,Conditional,SRC_0124,2026-12-07,Official terms identify Nagad among payment providers
+PLT_0002,Card Payment (SSLCommerz),Y,Conditional,SRC_0124,2026-12-07,Official terms identify SSLCommerz and card networks
+PLT_0002,Interactive Seat Map,Y,Conditional,SRC_0123,2026-12-07,Seat selection supported for seated events
+PLT_0002,QR Code E-Ticket,Y,Platform-wide,SRC_0123,2026-12-07,Digital QR tickets and single-use validation documented
+PLT_0002,Guest Checkout (No Login),Y,Platform-wide,SRC_0123,2026-12-07,FAQ explicitly documents purchases made as a guest
+PLT_0002,Dedicated Buyer Mobile App,Unknown,Unknown,SRC_0125,2026-12-07,Older official page mentions an app but current store identity remains unverified
+PLT_0002,Gate Scanner App,Unknown,Unknown,SRC_0002,2026-12-07,QR scanning documented but dedicated scanner application not established
+PLT_0002,In-App Refund Workflow,Unknown,Unknown,SRC_0126,2026-12-07,Refund procedure documented but in-app submission and tracking not established
+PLT_0002,Ticket Transferability,Y,Conditional,SRC_0123,2026-12-07,Transfer option depends on organizer permission
+PLT_0002,Mandatory Photo ID Policy,Y,Conditional,SRC_0025,2026-12-07,Event policy requires attendees to carry valid photo identification
+PLT_0002,2FA / Account Security,Unknown,Unknown,SRC_0127,2026-12-07,Account-level two-factor authentication not established
+PLT_0003,bKash Payment,Y,Conditional,SRC_0128,2026-12-07,Official event page lists bKash payment
+PLT_0003,Nagad Payment,Y,Conditional,SRC_0128,2026-12-07,Official event page lists Nagad payment
+PLT_0003,Card Payment (SSLCommerz),Unknown,Unknown,SRC_0128,2026-12-07,Card payment documented but SSLCommerz provider not established
+PLT_0003,Interactive Seat Map,Unknown,Unknown,SRC_0003,2026-12-07,Interactive seat selection not established from reviewed content
+PLT_0003,QR Code E-Ticket,Y,Conditional,SRC_0128,2026-12-07,Official event booking instructions specify a digital QR pass
+PLT_0003,Guest Checkout (No Login),Unknown,Unknown,SRC_0003,2026-12-07,No-login purchase flow not established
+PLT_0003,Dedicated Buyer Mobile App,Unknown,Unknown,SRC_0003,2026-12-07,Official buyer app listing not established
+PLT_0003,Gate Scanner App,Unknown,Unknown,SRC_0003,2026-12-07,Gate scanning advertised but dedicated scanner app not established
+PLT_0003,In-App Refund Workflow,Unknown,Unknown,SRC_0129,2026-12-07,Refund processing reported but in-app workflow not established
+PLT_0003,Ticket Transferability,Y,Conditional,SRC_0128,2026-12-07,Event policy permits transfers only with prior organizer approval; digital transfer functionality unverified
+PLT_0003,Mandatory Photo ID Policy,Y,Conditional,SRC_0128,2026-12-07,Event policy requires government-issued photo identification
+PLT_0003,2FA / Account Security,Unknown,Unknown,SRC_0003,2026-12-07,Account-level two-factor authentication not established
+PLT_0004,bKash Payment,Y,Platform-wide,SRC_0130,2026-12-07,Official homepage lists bKash checkout
+PLT_0004,Nagad Payment,Y,Platform-wide,SRC_0130,2026-12-07,Official homepage lists Nagad checkout
+PLT_0004,Card Payment (SSLCommerz),Unknown,Unknown,SRC_0130,2026-12-07,Card payment advertised but gateway provider not established
+PLT_0004,Interactive Seat Map,Y,Conditional,SRC_0130,2026-12-07,Official homepage describes interactive seat selection
+PLT_0004,QR Code E-Ticket,Y,Platform-wide,SRC_0130,2026-12-07,Digital QR tickets and gate verification advertised
+PLT_0004,Guest Checkout (No Login),Unknown,Unknown,SRC_0131,2026-12-07,Login page available but guest purchase flow not established
+PLT_0004,Dedicated Buyer Mobile App,Unknown,Unknown,SRC_0130,2026-12-07,Wallet passes do not establish a dedicated buyer application
+PLT_0004,Gate Scanner App,Unknown,Unknown,SRC_0130,2026-12-07,QR gate verification documented but dedicated scanner app not established
+PLT_0004,In-App Refund Workflow,Unknown,Unknown,SRC_0130,2026-12-07,Refund window advertised but application-based refund workflow not established
+PLT_0004,Ticket Transferability,Unknown,Unknown,SRC_0053,2026-12-07,Reviewed event prohibits transfers but platform-wide policy remains unverified
+PLT_0004,Mandatory Photo ID Policy,Y,Conditional,SRC_0053,2026-12-07,Event policy requires valid photo identification at entry
+PLT_0004,2FA / Account Security,Unknown,Unknown,SRC_0131,2026-12-07,OTP signup alone does not establish two-factor authentication
+PLT_0005,bKash Payment,Unknown,Unknown,SRC_0132,2026-12-07,Test-event checkout lists bKash but genuine event checkout not verified
+PLT_0005,Nagad Payment,Unknown,Unknown,SRC_0132,2026-12-07,Test-event checkout lists Nagad but genuine event checkout not verified
+PLT_0005,Card Payment (SSLCommerz),Unknown,Unknown,SRC_0132,2026-12-07,Test checkout mentions card payments but gateway provider and genuine event availability not established
+PLT_0005,Interactive Seat Map,Unknown,Unknown,SRC_0005,2026-12-07,Event-specific interactive seat selection not established
+PLT_0005,QR Code E-Ticket,Unknown,Unknown,SRC_0005,2026-12-07,Event-specific QR ticket issuance not established
+PLT_0005,Guest Checkout (No Login),Unknown,Unknown,SRC_0132,2026-12-07,Test registration form does not establish genuine no-login checkout
+PLT_0005,Dedicated Buyer Mobile App,Unknown,Unknown,SRC_0005,2026-12-07,General Shohoz app advertised but event ticketing functionality not established
+PLT_0005,Gate Scanner App,Unknown,Unknown,SRC_0005,2026-12-07,Event gate scanner application not established
+PLT_0005,In-App Refund Workflow,Unknown,Unknown,SRC_0133,2026-12-07,General refund policy does not establish an in-app event refund workflow
+PLT_0005,Ticket Transferability,Unknown,Unknown,SRC_0132,2026-12-07,Test event prohibits transfers but genuine event policies remain unverified
+PLT_0005,Mandatory Photo ID Policy,Unknown,Unknown,SRC_0005,2026-12-07,Event-specific mandatory photo identification policy not established
+PLT_0005,2FA / Account Security,Unknown,Unknown,SRC_0005,2026-12-07,Account-level two-factor authentication not established

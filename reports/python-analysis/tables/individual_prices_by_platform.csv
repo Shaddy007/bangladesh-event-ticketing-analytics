@@ -1,0 +1,5 @@
+platform_name,price_basis,tier_observations,contributing_events,minimum_bdt,q1_bdt,median_bdt,mean_bdt,q3_bdt,maximum_bdt,std_bdt
+Quicket,Unknown,3,2,350,600.0,850.0,733.33,925.0,1000,340.34
+Ticket Tomorrow,Unknown,5,2,300,500.0,1000.0,1559.6,1999.0,3999,1513.79
+Tickify,Base,13,6,100,250.0,300.0,562.69,500.0,1650,528.92
+Tickify,Unknown,6,3,200,350.0,550.0,990.0,787.5,3490,1245.95

@@ -1,0 +1,6 @@
+platform_id,platform,package_id,collection_status,visible_reviews_inspected,relevant_reviews,irrelevant_reviews,uncertain_reviews,source_url,date_checked,notes
+PLT_0001,Quicket,com.quicket.app,Limited Public Evidence,0,0,0,0,https://play.google.com/store/apps/details?id=com.quicket.app,2026-12-07,Individual reviews were not visible in the retrieved listing
+PLT_0002,Tickify,,App Unverified,,,,,https://tickify.live/about/,2026-12-07,Matching official Android package not established
+PLT_0003,Ticket Tomorrow,,App Unverified,,,,,https://www.tickettomorrow.com.bd/,2026-12-07,Matching official Android package not established
+PLT_0004,Tickyto,,App Unverified,,,,,https://tickyto.com/,2026-12-07,Matching official Android package not established
+PLT_0005,Shohoz,com.shohoz.rides,Limited Public Evidence,3,0,2,1,https://play.google.com/store/apps/details?id=com.shohoz.rides,2026-12-07,Two bus-related reviews and one generic account complaint excluded from event analysis

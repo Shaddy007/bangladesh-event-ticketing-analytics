@@ -1,0 +1,58 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+
+# Unreviewed source data
+data/raw/
+data/interim/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+~$*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Power BI temporary files
+*.pbix.tmp
+
+# Test coverage
+.coverage
+htmlcov/
+
+# Power BI local settings and cache
+**/.pbi/
+*.abf
+
+# Temporary Office files
+~$*
+
+# Local archives
+*.zip
+
+# Private keys
+*.pem
+*.key

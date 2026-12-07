@@ -1,0 +1,5 @@
+event_id,event_name,platform_name,event_date,date_review_required,venue_review_required,platform_review_required,duplicate_review_required
+EVT_0004,Horror Folklore Fest Dhaka 2025,Quicket,2025-11-28,N,N,Y,N
+EVT_0025,The Escape Room,Ticket Tomorrow,2026-11-05,Y,N,N,N
+EVT_0050,K-Pop Fancy Fest Dhaka 2024,Quicket,2024-12-20,N,N,Y,N
+EVT_0076,YUKI MATSURI 2026,Quicket,2026-11-20,N,Y,N,N

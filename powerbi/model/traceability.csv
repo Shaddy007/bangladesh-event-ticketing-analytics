@@ -1,0 +1,277 @@
+record_id,source_id,dataset_name,source_traceable
+PLT_0001,SRC_0001,platforms,Y
+PLT_0002,SRC_0002,platforms,Y
+PLT_0003,SRC_0003,platforms,Y
+PLT_0004,SRC_0004,platforms,Y
+PLT_0005,SRC_0005,platforms,Y
+EVT_0001,SRC_0006,events,Y
+EVT_0002,SRC_0007,events,Y
+EVT_0003,SRC_0008,events,Y
+EVT_0004,SRC_0009,events,Y
+EVT_0005,SRC_0010,events,Y
+EVT_0006,SRC_0011,events,Y
+EVT_0007,SRC_0012,events,Y
+EVT_0008,SRC_0013,events,Y
+EVT_0009,SRC_0014,events,Y
+EVT_0010,SRC_0015,events,Y
+EVT_0011,SRC_0016,events,Y
+EVT_0012,SRC_0017,events,Y
+EVT_0013,SRC_0018,events,Y
+EVT_0014,SRC_0019,events,Y
+EVT_0015,SRC_0020,events,Y
+EVT_0016,SRC_0021,events,Y
+EVT_0017,SRC_0022,events,Y
+EVT_0018,SRC_0023,events,Y
+EVT_0019,SRC_0024,events,Y
+EVT_0020,SRC_0025,events,Y
+EVT_0021,SRC_0026,events,Y
+EVT_0022,SRC_0027,events,Y
+EVT_0023,SRC_0028,events,Y
+EVT_0024,SRC_0029,events,Y
+EVT_0025,SRC_0030,events,Y
+EVT_0026,SRC_0031,events,Y
+EVT_0027,SRC_0032,events,Y
+EVT_0028,SRC_0034,events,Y
+EVT_0029,SRC_0035,events,Y
+EVT_0030,SRC_0036,events,Y
+EVT_0031,SRC_0037,events,Y
+EVT_0032,SRC_0038,events,Y
+EVT_0033,SRC_0039,events,Y
+EVT_0034,SRC_0040,events,Y
+EVT_0035,SRC_0041,events,Y
+EVT_0036,SRC_0042,events,Y
+EVT_0037,SRC_0043,events,Y
+EVT_0038,SRC_0044,events,Y
+EVT_0039,SRC_0045,events,Y
+EVT_0040,SRC_0046,events,Y
+EVT_0041,SRC_0047,events,Y
+EVT_0042,SRC_0048,events,Y
+EVT_0043,SRC_0049,events,Y
+EVT_0044,SRC_0050,events,Y
+EVT_0045,SRC_0051,events,Y
+EVT_0046,SRC_0052,events,Y
+EVT_0047,SRC_0053,events,Y
+EVT_0048,SRC_0054,events,Y
+EVT_0049,SRC_0055,events,Y
+EVT_0050,SRC_0056,events,Y
+EVT_0051,SRC_0057,events,Y
+EVT_0052,SRC_0058,events,Y
+EVT_0053,SRC_0059,events,Y
+EVT_0054,SRC_0060,events,Y
+EVT_0055,SRC_0061,events,Y
+EVT_0056,SRC_0062,events,Y
+EVT_0057,SRC_0063,events,Y
+EVT_0058,SRC_0064,events,Y
+EVT_0059,SRC_0065,events,Y
+EVT_0060,SRC_0066,events,Y
+EVT_0061,SRC_0067,events,Y
+EVT_0062,SRC_0068,events,Y
+EVT_0063,SRC_0069,events,Y
+EVT_0064,SRC_0070,events,Y
+EVT_0065,SRC_0071,events,Y
+EVT_0066,SRC_0072,events,Y
+EVT_0067,SRC_0073,events,Y
+EVT_0068,SRC_0074,events,Y
+EVT_0069,SRC_0075,events,Y
+EVT_0070,SRC_0076,events,Y
+EVT_0071,SRC_0077,events,Y
+EVT_0072,SRC_0078,events,Y
+EVT_0073,SRC_0079,events,Y
+EVT_0074,SRC_0080,events,Y
+EVT_0075,SRC_0081,events,Y
+EVT_0076,SRC_0082,events,Y
+EVT_0077,SRC_0083,events,Y
+EVT_0078,SRC_0084,events,Y
+EVT_0079,SRC_0085,events,Y
+EVT_0080,SRC_0086,events,Y
+EVT_0081,SRC_0087,events,Y
+EVT_0082,SRC_0088,events,Y
+TIER_0001,SRC_0079,ticket_tiers,Y
+TIER_0002,SRC_0079,ticket_tiers,Y
+TIER_0003,SRC_0080,ticket_tiers,Y
+TIER_0004,SRC_0081,ticket_tiers,Y
+TIER_0005,SRC_0081,ticket_tiers,Y
+TIER_0006,SRC_0082,ticket_tiers,Y
+TIER_0007,SRC_0082,ticket_tiers,Y
+TIER_0008,SRC_0082,ticket_tiers,Y
+TIER_0009,SRC_0083,ticket_tiers,Y
+TIER_0010,SRC_0083,ticket_tiers,Y
+TIER_0011,SRC_0084,ticket_tiers,Y
+TIER_0012,SRC_0084,ticket_tiers,Y
+TIER_0013,SRC_0084,ticket_tiers,Y
+TIER_0014,SRC_0084,ticket_tiers,Y
+TIER_0015,SRC_0085,ticket_tiers,Y
+TIER_0016,SRC_0085,ticket_tiers,Y
+TIER_0017,SRC_0086,ticket_tiers,Y
+TIER_0018,SRC_0087,ticket_tiers,Y
+TIER_0019,SRC_0088,ticket_tiers,Y
+TIER_0020,SRC_0006,ticket_tiers,Y
+TIER_0021,SRC_0006,ticket_tiers,Y
+TIER_0022,SRC_0006,ticket_tiers,Y
+TIER_0023,SRC_0006,ticket_tiers,Y
+TIER_0024,SRC_0007,ticket_tiers,Y
+TIER_0025,SRC_0007,ticket_tiers,Y
+TIER_0026,SRC_0008,ticket_tiers,Y
+TIER_0027,SRC_0008,ticket_tiers,Y
+TIER_0028,SRC_0037,ticket_tiers,Y
+TIER_0029,SRC_0037,ticket_tiers,Y
+TIER_0030,SRC_0037,ticket_tiers,Y
+TIER_0031,SRC_0037,ticket_tiers,Y
+TIER_0032,SRC_0032,ticket_tiers,Y
+TIER_0033,SRC_0032,ticket_tiers,Y
+TIER_0034,SRC_0010,ticket_tiers,Y
+TIER_0035,SRC_0011,ticket_tiers,Y
+TIER_0036,SRC_0013,ticket_tiers,Y
+TIER_0037,SRC_0017,ticket_tiers,Y
+TIER_0038,SRC_0017,ticket_tiers,Y
+TIER_0039,SRC_0017,ticket_tiers,Y
+TIER_0040,SRC_0018,ticket_tiers,Y
+TIER_0041,SRC_0018,ticket_tiers,Y
+TIER_0042,SRC_0027,ticket_tiers,Y
+TIER_0043,SRC_0027,ticket_tiers,Y
+TIER_0044,SRC_0027,ticket_tiers,Y
+TIER_0045,SRC_0027,ticket_tiers,Y
+TIER_0046,SRC_0028,ticket_tiers,Y
+TIER_0047,SRC_0048,ticket_tiers,Y
+TIER_0048,SRC_0049,ticket_tiers,Y
+TIER_0049,SRC_0052,ticket_tiers,Y
+TIER_0050,SRC_0051,ticket_tiers,Y
+TIER_0051,SRC_0069,ticket_tiers,Y
+TIER_0052,SRC_0069,ticket_tiers,Y
+TIER_0053,SRC_0069,ticket_tiers,Y
+TIER_0054,SRC_0069,ticket_tiers,Y
+TIER_0055,SRC_0070,ticket_tiers,Y
+TIER_0056,SRC_0070,ticket_tiers,Y
+TIER_0057,SRC_0070,ticket_tiers,Y
+TIER_0058,SRC_0071,ticket_tiers,Y
+TIER_0059,SRC_0071,ticket_tiers,Y
+TIER_0060,SRC_0071,ticket_tiers,Y
+TIER_0061,SRC_0071,ticket_tiers,Y
+TIER_0062,SRC_0074,ticket_tiers,Y
+TIER_0063,SRC_0074,ticket_tiers,Y
+TIER_0064,SRC_0074,ticket_tiers,Y
+TIER_0065,SRC_0036,ticket_tiers,Y
+TIER_0066,SRC_0036,ticket_tiers,Y
+TIER_0067,SRC_0036,ticket_tiers,Y
+TIER_0068,SRC_0055,ticket_tiers,Y
+TIER_0069,SRC_0055,ticket_tiers,Y
+TIER_0070,SRC_0057,ticket_tiers,Y
+TIER_0071,SRC_0057,ticket_tiers,Y
+TIER_0072,SRC_0059,ticket_tiers,Y
+TIER_0073,SRC_0059,ticket_tiers,Y
+TIER_0074,SRC_0059,ticket_tiers,Y
+TIER_0075,SRC_0039,ticket_tiers,Y
+TIER_0076,SRC_0039,ticket_tiers,Y
+TIER_0077,SRC_0039,ticket_tiers,Y
+TIER_0078,SRC_0039,ticket_tiers,Y
+TIER_0079,SRC_0061,ticket_tiers,Y
+TIER_0080,SRC_0061,ticket_tiers,Y
+TIER_0081,SRC_0061,ticket_tiers,Y
+TIER_0082,SRC_0061,ticket_tiers,Y
+TIER_0083,SRC_0061,ticket_tiers,Y
+TIER_0084,SRC_0040,ticket_tiers,Y
+TIER_0085,SRC_0038,ticket_tiers,Y
+TIER_0086,SRC_0038,ticket_tiers,Y
+TIER_0087,SRC_0054,ticket_tiers,Y
+TIER_0088,SRC_0060,ticket_tiers,Y
+TIER_0089,SRC_0012,ticket_tiers,Y
+TIER_0090,SRC_0015,ticket_tiers,Y
+TIER_0091,SRC_0068,ticket_tiers,Y
+TIER_0092,SRC_0067,ticket_tiers,Y
+TIER_0093,SRC_0067,ticket_tiers,Y
+TIER_0094,SRC_0067,ticket_tiers,Y
+TIER_0095,SRC_0019,ticket_tiers,Y
+TIER_0096,SRC_0019,ticket_tiers,Y
+TIER_0097,SRC_0089,ticket_tiers,Y
+TIER_0098,SRC_0089,ticket_tiers,Y
+TIER_0099,SRC_0023,ticket_tiers,Y
+TIER_0100,SRC_0029,ticket_tiers,Y
+TIER_0101,SRC_0029,ticket_tiers,Y
+TIER_0102,SRC_0029,ticket_tiers,Y
+TIER_0103,SRC_0029,ticket_tiers,Y
+TIER_0104,SRC_0029,ticket_tiers,Y
+TIER_0105,SRC_0029,ticket_tiers,Y
+TIER_0106,SRC_0029,ticket_tiers,Y
+INC001,SRC_0090,incidents,Y
+INC002,SRC_0091,incidents,Y
+INC003,SRC_0092,incidents,Y
+INC004,SRC_0093,incidents,Y
+INC005,SRC_0094,incidents,Y
+INC006,SRC_0095,incidents,Y
+INC007,SRC_0096,incidents,Y
+INC008,SRC_0033,incidents,Y
+INC009,SRC_0033,incidents,Y
+INC010,SRC_0033,incidents,Y
+INC011,SRC_0033,incidents,Y
+INC012,SRC_0097,incidents,Y
+INC013,SRC_0098,incidents,Y
+INC014,SRC_0099,incidents,Y
+INC015,SRC_0100,incidents,Y
+INC016,SRC_0101,incidents,Y
+INC017,SRC_0102,incidents,Y
+INC018,SRC_0103,incidents,Y
+INC019,SRC_0104,incidents,Y
+INC020,SRC_0105,incidents,Y
+INC021,SRC_0106,incidents,Y
+INC022,SRC_0107,incidents,Y
+INC023,SRC_0108,incidents,Y
+PLT_0001::bKash Payment,SRC_0116,platform_features,Y
+PLT_0001::Nagad Payment,SRC_0117,platform_features,Y
+PLT_0001::Card Payment (SSLCommerz),SRC_0116,platform_features,Y
+PLT_0001::Interactive Seat Map,SRC_0116,platform_features,Y
+PLT_0001::QR Code E-Ticket,SRC_0116,platform_features,Y
+PLT_0001::Guest Checkout (No Login),SRC_0118,platform_features,Y
+PLT_0001::Dedicated Buyer Mobile App,SRC_0119,platform_features,Y
+PLT_0001::Gate Scanner App,SRC_0120,platform_features,Y
+PLT_0001::In-App Refund Workflow,SRC_0121,platform_features,Y
+PLT_0001::Ticket Transferability,SRC_0122,platform_features,Y
+PLT_0001::Mandatory Photo ID Policy,SRC_0116,platform_features,Y
+PLT_0001::2FA / Account Security,SRC_0116,platform_features,Y
+PLT_0002::bKash Payment,SRC_0123,platform_features,Y
+PLT_0002::Nagad Payment,SRC_0124,platform_features,Y
+PLT_0002::Card Payment (SSLCommerz),SRC_0124,platform_features,Y
+PLT_0002::Interactive Seat Map,SRC_0123,platform_features,Y
+PLT_0002::QR Code E-Ticket,SRC_0123,platform_features,Y
+PLT_0002::Guest Checkout (No Login),SRC_0123,platform_features,Y
+PLT_0002::Dedicated Buyer Mobile App,SRC_0125,platform_features,Y
+PLT_0002::Gate Scanner App,SRC_0002,platform_features,Y
+PLT_0002::In-App Refund Workflow,SRC_0126,platform_features,Y
+PLT_0002::Ticket Transferability,SRC_0123,platform_features,Y
+PLT_0002::Mandatory Photo ID Policy,SRC_0025,platform_features,Y
+PLT_0002::2FA / Account Security,SRC_0127,platform_features,Y
+PLT_0003::bKash Payment,SRC_0128,platform_features,Y
+PLT_0003::Nagad Payment,SRC_0128,platform_features,Y
+PLT_0003::Card Payment (SSLCommerz),SRC_0128,platform_features,Y
+PLT_0003::Interactive Seat Map,SRC_0003,platform_features,Y
+PLT_0003::QR Code E-Ticket,SRC_0128,platform_features,Y
+PLT_0003::Guest Checkout (No Login),SRC_0003,platform_features,Y
+PLT_0003::Dedicated Buyer Mobile App,SRC_0003,platform_features,Y
+PLT_0003::Gate Scanner App,SRC_0003,platform_features,Y
+PLT_0003::In-App Refund Workflow,SRC_0129,platform_features,Y
+PLT_0003::Ticket Transferability,SRC_0128,platform_features,Y
+PLT_0003::Mandatory Photo ID Policy,SRC_0128,platform_features,Y
+PLT_0003::2FA / Account Security,SRC_0003,platform_features,Y
+PLT_0004::bKash Payment,SRC_0130,platform_features,Y
+PLT_0004::Nagad Payment,SRC_0130,platform_features,Y
+PLT_0004::Card Payment (SSLCommerz),SRC_0130,platform_features,Y
+PLT_0004::Interactive Seat Map,SRC_0130,platform_features,Y
+PLT_0004::QR Code E-Ticket,SRC_0130,platform_features,Y
+PLT_0004::Guest Checkout (No Login),SRC_0131,platform_features,Y
+PLT_0004::Dedicated Buyer Mobile App,SRC_0130,platform_features,Y
+PLT_0004::Gate Scanner App,SRC_0130,platform_features,Y
+PLT_0004::In-App Refund Workflow,SRC_0130,platform_features,Y
+PLT_0004::Ticket Transferability,SRC_0053,platform_features,Y
+PLT_0004::Mandatory Photo ID Policy,SRC_0053,platform_features,Y
+PLT_0004::2FA / Account Security,SRC_0131,platform_features,Y
+PLT_0005::bKash Payment,SRC_0132,platform_features,Y
+PLT_0005::Nagad Payment,SRC_0132,platform_features,Y
+PLT_0005::Card Payment (SSLCommerz),SRC_0132,platform_features,Y
+PLT_0005::Interactive Seat Map,SRC_0005,platform_features,Y
+PLT_0005::QR Code E-Ticket,SRC_0005,platform_features,Y
+PLT_0005::Guest Checkout (No Login),SRC_0132,platform_features,Y
+PLT_0005::Dedicated Buyer Mobile App,SRC_0005,platform_features,Y
+PLT_0005::Gate Scanner App,SRC_0005,platform_features,Y
+PLT_0005::In-App Refund Workflow,SRC_0133,platform_features,Y
+PLT_0005::Ticket Transferability,SRC_0132,platform_features,Y
+PLT_0005::Mandatory Photo ID Policy,SRC_0005,platform_features,Y
+PLT_0005::2FA / Account Security,SRC_0005,platform_features,Y

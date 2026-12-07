@@ -1,0 +1,29 @@
+table Opportunities
+	lineageTag: 44a7d2ff-9d44-5374-a0b1-9135cfe43315
+
+	column issue_type
+		dataType: string
+		isKey
+		lineageTag: 0cef04b9-eddb-52b9-86a6-0c321c57a5b8
+		summarizeBy: none
+		sourceColumn: issue_type
+
+	column proposed_capability
+		dataType: string
+		lineageTag: 9d1759a9-8c61-598a-8afd-be914167f903
+		summarizeBy: none
+		sourceColumn: proposed_capability
+
+	partition Opportunities = m
+		mode: import
+		source =
+				let
+				    Encoded = Text.Combine({"VZAxbsMwDEV3nYIHcJE7JEY7FSma7AFD07FgWVIpKoBvX8qph24U+fn+F30plW+6Zu6ypJwKDzfCjHcfvK7uhJE4BFSfIhzgKxXNKfLCUbt/swUjPra++0BlEiyTjw/buTBVMVbX1xw82fDNVLJCFn5aZdvum8caB+h9yVW5+3sWRa0FVJBmY7ljsAI+UWY292SQFAIPoJ6s03SxjCzutN5ZULWpD3CuasmMWexL5gc0Mc2pKqB5PL1oxQA/lSu7HhXhKIw0dXvuTYZEXArQy9S948xw3WzLS8h7iicGP2w3cWedWLpri5VRmnUWT+0qDUm1aFpYDLosNbbLtKUXFS6ES3ceR9Nbup3N4sdd+As="}),
+				    Bytes = Binary.Decompress(Binary.FromText(Encoded, BinaryEncoding.Base64), Compression.Deflate),
+				    Raw = Csv.Document(Bytes, [Delimiter=",", Columns=2, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),
+				    Clean = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Clean, {{"issue_type", type text}, {"proposed_capability", type text}}, "en-US")
+				in
+				    Typed
+

@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-12-07T17:30:47.102537+00:00",
+  "etl_status": "PASS",
+  "raw_data_unchanged": true,
+  "records_removed": 0,
+  "database_ready_table_counts": {
+    "sources": 139,
+    "platforms": 5,
+    "events": 82,
+    "ticket_tiers": 106,
+    "incidents": 23,
+    "platform_features": 60,
+    "reviews": 0,
+    "themes": 0,
+    "review_themes": 0,
+    "evidence": 1368
+  },
+  "events_with_prices": 49,
+  "pricing_coverage_pct": 59.76,
+  "documented_service_fee_records": 17,
+  "individual_comparison_candidates": 28,
+  "offering_kind_counts": {
+    "Competition or Registration": 5,
+    "Admission Scope Unconfirmed": 56,
+    "Admission Bundle": 12,
+    "Group or Promotional Bundle": 3,
+    "Individual Admission": 28,
+    "Workshop or Activity": 2
+  },
+  "feature_status_counts": {
+    "Y": 28,
+    "Unknown": 32
+  },
+  "unmapped_incident_platforms": 20,
+  "source_verification_complete": false,
+  "review_analysis_available": false,
+  "database_reconciled": true,
+  "database_name": "bangladesh_event_ticketing",
+  "database_schema": "ticketing",
+  "database_table_counts": {
+    "sources": 139,
+    "platforms": 5,
+    "events": 82,
+    "ticket_tiers": 106,
+    "incidents": 23,
+    "platform_features": 60,
+    "reviews": 0,
+    "themes": 0,
+    "review_themes": 0,
+    "evidence": 1368
+  },
+  "database_integrity_checks": {
+    "orphan_ticket_tiers": 0,
+    "orphan_event_platforms": 0,
+    "orphan_evidence_sources": 0,
+    "invalid_prices": 0,
+    "sources_without_observation_date": 0,
+    "evidence_without_observation_date": 0
+  },
+  "database_load_status": "PASS"
+}

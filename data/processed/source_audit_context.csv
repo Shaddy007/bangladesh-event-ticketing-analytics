@@ -1,0 +1,15 @@
+dataset,record_reference,field_name,audit_status,decision,evidence_url,date_checked,notes,source_id
+events,The Escape Room,event_date,Conflict,Retain With Flag,https://www.tickettomorrow.com.bd/,2026-12-07,Archive states January 1 2027 while individual detail page states November 5 2026,SRC_0003
+events,YUKI MATSURI 2026,venue,Reviewed,Retain With Flag,https://quicket.me/events/yuki-matsuri-2026,2026-12-07,Header and description use different venue naming,SRC_0082
+events,BREAKFAST BEATS,event_date,Verified,Retain,https://quicket.me/events/breakfast-beats,2026-12-07,Individual detail page confirms December 11 2026,SRC_0081
+events,Horror Folklore Fest Dhaka 2025,platform,Inconclusive,Review Attribution,https://quicket.me/explore/horror-folklore-fest-dhaka-2025-826176a024,2026-12-07,Discovery listing states tickets are handled by the source site,SRC_0138
+events,K-Pop Fancy Fest Dhaka 2024,platform,Inconclusive,Review Attribution,https://quicket.me/explore/k-pop-fancy-fest-dhaka-2024-e0f1ef013f,2026-12-07,Discovery listing does not establish direct ticketing responsibility,SRC_0139
+events,Paragon Catering Wedding Carnival,event_date,Verified,Retain,https://www.tickettomorrow.com.bd/event/wedding-carnival,2026-12-07,Published start date November 4 and end date November 8,SRC_0034
+events,X Force Presents Anuv Jain,event_status,Verified,Set Cancelled During Cleaning,https://bdnews24.com/entertainment/83a7f04a2134,2026-12-07,Organizer announced cancellation on November 25 2025,SRC_0033
+ticket_tiers,Honda Nation Bangladesh,price_bdt,Verified,Correct Evidence URL,https://quicket.me/bn/events/dhaka/,2026-12-07,Directory confirms BDT 200 but tier name remains unspecified,SRC_0089
+ticket_tiers,23rd November Jaataa Comedy Open Mic at Food Loft,price_bdt,Verified,Correct Evidence URL,https://quicket.me/bn/events/dhaka/,2026-12-07,Directory confirms BDT 250 but tier name remains unspecified,SRC_0089
+ticket_tiers,PROJECT LADYLAND 2026,service_fee_bdt,Verified,Extract During Cleaning,https://ladyland.tickify.live/,2026-12-07,Seven seat category prices and corresponding fees confirmed,SRC_0029
+ticket_tiers,X Force Presents Anuv Jain,price_bdt,Verified,Retain Historical Prices,https://www.tickettomorrow.com.bd/event/x-force-presents-anuv-jain,2026-12-07,General and Front Row prices confirmed; test tiers excluded,SRC_0032
+ticket_tiers,BREAKFAST BEATS,price_bdt,Verified,Retain,https://quicket.me/events/breakfast-beats,2026-12-07,General BDT 999 and Premium BDT 1444 confirmed for December 11 session,SRC_0081
+incidents,INC014,platform,Reviewed,Clarify Platform Role,https://unb.com.bd/category/Bangladesh/man-held-over-atif-islams-concert-ticket-fraudulence-in-dhaka/190907,2026-12-07,Official ticketing partner is not the alleged perpetrator,SRC_0099
+incidents,INC011,incident_date,Verified,Retain,https://bdnews24.com/entertainment/83a7f04a2134,2026-12-07,Cancellation announcement dated November 25 2025,SRC_0033

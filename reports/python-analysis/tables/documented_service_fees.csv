@@ -1,0 +1,18 @@
+tier_id,event_id,event_name,platform_name,tier_name,price_bdt,service_fee_bdt,price_plus_documented_fee_bdt,service_fee_pct
+TIER_0034,EVT_0005,Picture Books: Art & Crafts Pop Up,Tickify,General admission,500,25.0,525.0,5.0
+TIER_0035,EVT_0006,Band Baja Barat,Tickify,Entry Pass,1615,85.0,1700.0,5.26
+TIER_0042,EVT_0022,"মঞ্চ নাটক ""নৃপতি"" এবং পূর্ণদৈর্ঘ্য চলচ্চিত্র ""নয়া মানুষ"" প্রদর্শনী",Tickify,সিনেমা,100,10.0,110.0,10.0
+TIER_0043,EVT_0022,"মঞ্চ নাটক ""নৃপতি"" এবং পূর্ণদৈর্ঘ্য চলচ্চিত্র ""নয়া মানুষ"" প্রদর্শনী",Tickify,মঞ্চ নাটক,300,15.0,315.0,5.0
+TIER_0044,EVT_0022,"মঞ্চ নাটক ""নৃপতি"" এবং পূর্ণদৈর্ঘ্য চলচ্চিত্র ""নয়া মানুষ"" প্রদর্শনী",Tickify,সিনেমা ও নাটক,300,15.0,315.0,5.0
+TIER_0045,EVT_0022,"মঞ্চ নাটক ""নৃপতি"" এবং পূর্ণদৈর্ঘ্য চলচ্চিত্র ""নয়া মানুষ"" প্রদর্শনী",Tickify,স্টুডেন্ট টিকেট (both),200,15.0,215.0,7.5
+TIER_0046,EVT_0023,1st Jubileean National Science Festival,Tickify,Registration,250,15.0,265.0,6.0
+TIER_0091,EVT_0062,Shaam-E-Surood,Tickify,Zehnaseeb,1650,66.0,1716.0,4.0
+TIER_0093,EVT_0061,Jashn e Sama,Tickify,Khaas Mehfil,2000,50.0,2050.0,2.5
+TIER_0094,EVT_0061,Jashn e Sama,Tickify,Akhri Mehfil,2350,50.0,2400.0,2.13
+TIER_0100,EVT_0024,PROJECT LADYLAND 2026,Tickify,Centre (Rows 1-3),1000,50.0,1050.0,5.0
+TIER_0101,EVT_0024,PROJECT LADYLAND 2026,Tickify,Centre (Rows 4-7),500,25.0,525.0,5.0
+TIER_0102,EVT_0024,PROJECT LADYLAND 2026,Tickify,Left & Right (Rows 1-3),500,25.0,525.0,5.0
+TIER_0103,EVT_0024,PROJECT LADYLAND 2026,Tickify,Centre (Rows 8-15),300,15.0,315.0,5.0
+TIER_0104,EVT_0024,PROJECT LADYLAND 2026,Tickify,Left & Right (Rows 4-15),300,15.0,315.0,5.0
+TIER_0105,EVT_0024,PROJECT LADYLAND 2026,Tickify,Balcony Centre,200,15.0,215.0,7.5
+TIER_0106,EVT_0024,PROJECT LADYLAND 2026,Tickify,Balcony Left & Right,100,10.0,110.0,10.0

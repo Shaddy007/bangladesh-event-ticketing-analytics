@@ -1,0 +1,6 @@
+dataset_name,total_records,traceable_records,records_with_any_verified_primary_evidence,source_traceability_pct
+events,82,82,0,100.00
+incidents,23,23,0,100.00
+platform_features,60,60,0,100.00
+platforms,5,5,5,100.00
+ticket_tiers,106,106,0,100.00

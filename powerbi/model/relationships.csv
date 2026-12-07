@@ -1,0 +1,7 @@
+one_table,one_column,many_table,many_column,cardinality,cross_filter,active
+Platforms,platform_id,Events,platform_id,One to many,Single,Yes
+Platforms,platform_id,Incidents,platform_id,One to many,Single,Yes
+Platforms,platform_id,Features,platform_id,One to many,Single,Yes
+Events,event_id,TicketPrices,event_id,One to many,Single,Yes
+Dates,Date,Events,event_date,One to many,Single,Yes
+Opportunities,issue_type,Incidents,issue_type,One to many,Single,Yes

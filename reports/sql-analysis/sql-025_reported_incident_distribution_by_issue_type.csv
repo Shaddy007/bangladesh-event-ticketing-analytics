@@ -1,0 +1,10 @@
+issue_type,incident_records,collected_incident_share_pct,observed_frequency_rank
+Cancellation / Postponement,7,30.43,1
+Gatecrashing / Security,5,21.74,2
+Refund Dispute,4,17.39,3
+Black Market,2,8.70,4
+Cyberattack / Outage,1,4.35,5
+Data Breach,1,4.35,5
+Fake Tickets,1,4.35,5
+Other,1,4.35,5
+Ticket Scam,1,4.35,5

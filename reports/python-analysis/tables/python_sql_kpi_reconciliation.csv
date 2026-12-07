@@ -1,0 +1,15 @@
+kpi_id,kpi_name,sql_value,python_value,difference,unit,metric_status,reconciliation_status
+KPI-001,Observed Events,82,82.0,0.0,Count,Available,PASS
+KPI-002,Observed Platforms,5,5.0,0.0,Count,Available,PASS
+KPI-003,Ticket Tier Count,106,106.0,0.0,Count,Available,PASS
+KPI-004,Median Listed Price,500.00,500.0,0.0,BDT,Available,PASS
+KPI-005,Mean Listed Price,1635.81,1635.811321,0.0013207547169713507,BDT,Available,PASS
+KPI-006,Event Pricing Coverage,59.76,59.756098,-0.0039024390243866947,Percent,Available,PASS
+KPI-007,Price Interquartile Range,1058.00,1058.0,0.0,BDT,Available,PASS
+KPI-008,Reported Incident Count,23,23.0,0.0,Count,Available,PASS
+KPI-009,Documented Feature Coverage,46.67,46.666667,-0.003333333333337407,Percent,Available,PASS
+KPI-010,Feature Evidence Completeness,46.67,46.666667,-0.003333333333337407,Percent,Available,PASS
+KPI-011,Average Review Rating,,,,Stars,N/A,PASS
+KPI-012,Low Rating Share,,,,Percent,N/A,PASS
+KPI-013,Complaint Theme Frequency,,,,Count per theme,N/A,PASS
+KPI-014,Source Traceability Rate,100.00,100.0,0.0,Percent,Available,PASS

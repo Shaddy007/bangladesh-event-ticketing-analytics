@@ -1,0 +1,121 @@
+﻿createOrReplace
+	ref table Platforms
+
+		measure 'Observed Listings' = COALESCE(COUNTROWS('Events'), 0)
+			formatString: #,##0
+
+		measure 'Observed Platforms' = COALESCE(DISTINCTCOUNT('Events'[platform_id]), 0)
+			formatString: #,##0
+
+		measure 'Ticket Offerings' = COALESCE(COUNTROWS('TicketPrices'), 0)
+			formatString: #,##0
+
+		measure 'Priced Events' = COALESCE(DISTINCTCOUNT('TicketPrices'[event_id]), 0)
+			formatString: #,##0.00
+
+		measure 'Unpriced Events' = [Observed Listings] - [Priced Events]
+			formatString: #,##0.00
+
+		measure 'Pricing Coverage' = DIVIDE([Priced Events], [Observed Listings])
+			formatString: 0.00%
+
+		measure 'Median Listed Price' = MEDIAN('TicketPrices'[price_bdt])
+			formatString: #,##0.00
+
+		measure 'Mean Listed Price' = AVERAGE('TicketPrices'[price_bdt])
+			formatString: #,##0.00
+
+		measure 'Minimum Listed Price' = MIN('TicketPrices'[price_bdt])
+			formatString: #,##0.00
+
+		measure 'Maximum Listed Price' = MAX('TicketPrices'[price_bdt])
+			formatString: #,##0.00
+
+		measure 'Price Q1' = IF( [Ticket Offerings] > 0, PERCENTILE.INC('TicketPrices'[price_bdt], 0.25) )
+			formatString: #,##0.00
+
+		measure 'Price Q3' = IF( [Ticket Offerings] > 0, PERCENTILE.INC('TicketPrices'[price_bdt], 0.75) )
+			formatString: #,##0.00
+
+		measure 'Price IQR' = IF( [Ticket Offerings] > 0, [Price Q3] - [Price Q1] )
+			formatString: #,##0.00
+
+		measure 'Individual Candidates' = CALCULATE( [Ticket Offerings], KEEPFILTERS( 'TicketPrices'[individual_comparison_candidate] = "Y" ), KEEPFILTERS('TicketPrices'[price_bdt] > 0), KEEPFILTERS('Events'[platform_review_required] = "N") )
+			formatString: #,##0
+
+		measure 'Individual Candidate Median' = CALCULATE( [Median Listed Price], KEEPFILTERS( 'TicketPrices'[individual_comparison_candidate] = "Y" ), KEEPFILTERS('TicketPrices'[price_bdt] > 0), KEEPFILTERS('Events'[platform_review_required] = "N") )
+			formatString: #,##0.00
+
+		measure 'Documented Fee Records' = COALESCE( COUNT('TicketPrices'[service_fee_bdt]), 0 )
+			formatString: #,##0
+
+		measure 'Mean Documented Fee' = AVERAGE('TicketPrices'[service_fee_bdt])
+			formatString: #,##0.00
+
+		measure 'Mean Documented Fee Rate' = AVERAGE('TicketPrices'[service_fee_pct])
+			formatString: 0.00%
+
+		measure 'Free Offerings' = CALCULATE( [Ticket Offerings], KEEPFILTERS('TicketPrices'[price_bdt] = 0) )
+			formatString: #,##0
+
+		measure 'Reported Incidents' = COALESCE(COUNTROWS('Incidents'), 0)
+			formatString: #,##0
+
+		measure 'High or Critical Incidents' = CALCULATE( [Reported Incidents], KEEPFILTERS( 'Incidents'[severity] IN {"High", "Critical"} ) )
+			formatString: #,##0
+
+		measure 'Unmapped Incident Records' = CALCULATE( [Reported Incidents], KEEPFILTERS(ISBLANK('Incidents'[platform_id])) )
+			formatString: #,##0
+
+		measure 'Known Incident Dates' = COALESCE(COUNT('Incidents'[incident_date]), 0)
+			formatString: #,##0
+
+		measure 'Incident Date Completeness' = DIVIDE([Known Incident Dates], [Reported Incidents])
+			formatString: 0.00%
+
+		measure 'Feature Assessments' = COALESCE(COUNTROWS('Features'), 0)
+			formatString: #,##0
+
+		measure 'Documented Features' = CALCULATE( [Feature Assessments], KEEPFILTERS('Features'[available] = "Y") )
+			formatString: #,##0
+
+		measure 'Unavailable Features' = CALCULATE( [Feature Assessments], KEEPFILTERS('Features'[available] = "N") )
+			formatString: #,##0
+
+		measure 'Unknown Features' = CALCULATE( [Feature Assessments], KEEPFILTERS('Features'[available] = "Unknown") )
+			formatString: #,##0
+
+		measure 'Documented Feature Coverage' = DIVIDE([Documented Features], [Feature Assessments])
+			formatString: 0.00%
+
+		measure 'Feature Evidence Completeness' = DIVIDE( [Documented Features] + [Unavailable Features], [Feature Assessments] )
+			formatString: 0.00%
+
+		measure 'Source Count' = COALESCE(COUNTROWS('Sources'), 0)
+			formatString: #,##0
+
+		measure 'Traceable Records' = COALESCE( CALCULATE( COUNTROWS('Traceability'), KEEPFILTERS( 'Traceability'[source_traceable] = "Y" ) ), 0 )
+			formatString: #,##0
+
+		measure 'Source Traceability Rate' = DIVIDE( [Traceable Records], COUNTROWS('Traceability') )
+			formatString: 0.00%
+
+		measure 'Event Review Flags' = CALCULATE( [Observed Listings], KEEPFILTERS('Events'[review_required] = "Y") )
+			formatString: #,##0
+
+		measure 'Unflagged Attribution Listings' = CALCULATE( [Observed Listings], KEEPFILTERS( 'Events'[platform_review_required] = "N" ) )
+			formatString: #,##0
+
+		measure 'Time Analysis Listings' = CALCULATE( [Observed Listings], KEEPFILTERS( 'Events'[date_review_required] = "N" ) )
+			formatString: #,##0
+
+		measure 'Average Review Rating' = BLANK()
+			formatString: #,##0.00
+
+		measure 'Low Rating Share' = BLANK()
+			formatString: 0.00%
+
+		measure 'Complaint Theme Frequency' = BLANK()
+			formatString: #,##0
+
+		measure 'Review Data Status' = "N/A - No eligible reviews collected"

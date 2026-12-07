@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-12-07T17:10:36.283424+00:00",
+  "local_integrity_status": "PASS",
+  "full_source_audit_status": "INCOMPLETE",
+  "live_source_verification_performed_by_script": false,
+  "dataset_counts": {
+    "platforms": 5,
+    "events": 82,
+    "ticket_tiers": 106,
+    "incidents": 23,
+    "platform_features": 60,
+    "reviews": 0
+  },
+  "events_with_prices": 49,
+  "events_without_prices": 33,
+  "pricing_coverage_pct": 59.76,
+  "feature_status_counts": {
+    "Y": 28,
+    "Unknown": 32
+  },
+  "unknown_incident_platforms": 17,
+  "external_platform_incidents": 3,
+  "potential_duplicate_event_rows": 0,
+  "indexed_core_source_urls": 126,
+  "field_evidence_references": 1256,
+  "targeted_audit_decisions": 14,
+  "audit_decision_status_counts": {
+    "Conflict": 1,
+    "Reviewed": 2,
+    "Verified": 9,
+    "Inconclusive": 2
+  }
+}

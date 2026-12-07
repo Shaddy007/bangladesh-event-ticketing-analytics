@@ -1,0 +1,40 @@
+table Traceability
+	lineageTag: c8aee489-7fb4-5702-838e-fad8c6ac57f2
+
+	column record_id
+		dataType: string
+		lineageTag: 6ba0ef04-4cc1-5306-8f5b-e527dd9cc6de
+		summarizeBy: none
+		sourceColumn: record_id
+
+	column source_id
+		dataType: string
+		lineageTag: 0985883d-1275-5899-b049-7b5bf8f29d19
+		summarizeBy: none
+		sourceColumn: source_id
+
+	column dataset_name
+		dataType: string
+		lineageTag: e2c63423-531d-57cb-975f-fb908293dc62
+		summarizeBy: none
+		sourceColumn: dataset_name
+
+	column source_traceable
+		dataType: string
+		lineageTag: ec75133b-9539-59dd-98a8-2bcfc4aa6ee5
+		summarizeBy: none
+		sourceColumn: source_traceable
+
+	partition Traceability = m
+		mode: import
+		source =
+				let
+				    Encoded = Text.Combine({"jZpdT9xGFIbv+yt82UpE3fke546StEJNIgKoVa+Qs2uSVWAdGW8q+utrEl7PkuPjlzuU8xx75vGLdcakb9ddv7nabo7uun2/bh9+2jRDc9cOV7vmtsU/D32zbpsPN+1PZ28ur1arlTm6OD/5/sOXm2a47vrbu6N/ULWo2rmqQ9XNVT2qfq4aUA1Pqq//erqqeNR+bXfDQWlaUhKlaT1ZlKbF1KKElZiVKEWUjCgllKwoZZScKNUo+R9L490fS0GUYMMIGwY2jLBhYMMIGwY2jLBhYMMKGwY2rLBhYMMKGwY2rLBhYMMKGxY2rLBhYcMKGxY2rLBhYcMKGxY2rLBhYcMJGxY2nLBhYcMJGxY2nNwybDixZQcbTmzZwYYTW3aw4cSWHWw4sWUHG15s2cGGF1t2sOHFlh1seBEABxte2HCw4YUNDxte2PCw4YUNDxte2PCw4YUNDxtB2PCwEYQNDxtB2PCwEYQNDxtB2PCwEYSNABtB2AiwEYSNABtB2AiwEYSNABtR2AiwEYWNABtR2AiwEYWNABtR2AiwEYWNCBtR2IiwEYWNCBtR2IiwEYWNCBtJ2IiwkYSNCBtJ2IiwkYSNCBtJ2IiwkYSNBBtJ2EiwkYSNBBtJ2EiwkYSNBBtZ2EiwkYWNBBtZ2EiwkYWNBBtZ2EiwkYWNDBtZ2MiwkYWNDBv5wMbl6evzwzFlvOuwXX8eZ61h2/aHhKWEK94Uwhd9ChEoceBZIRIlMiXq8sjmiWnK0QlTnq1CWEo4SnhKhBIkhYiUSCVxCpFL8BSiLvmbJ6ZZaaXdxRpKWEo4SvgymStEoEQsI7xCJErkMhIpRM2IMnGphKGELWOgQjhK+HI4UYhQzigKEct5RCFSOUUoRKZEzYhpbjPak5vGN504mPAVwlHCUyJQIpbjhEKkMm8qRC5jp0LUZY6cJ8r0pz39aQiM2l2mWVAnHCU8JUKZlhQiUiJRIpfBSyFqRkwzpE4YStgyrymEo4SnRCjn", "QoWIlEiUyOXwoRA1I6ZJNGi/UclQwpaDiUI4SnhKhHI0VohIiUSJTIm6HKjmiWme1QlDCUsJR4mDLwYKEcqXCIWIlEjldKwQuZxOFaIuH+3mifrgK5xCmHJWVAhbDpoK4SjhKRHKNzyFiJSY5lOVyJSoy/e9WcKsVuX7mkIYSlhKOEp4SgRKRJU4fXdSDoRjjra79XbzeF78VsMWxgSJGhY/ZkfUsOwxNaKGBY95ETUsdUyKqOHBjxkRtenVNHO/Wq9NR7u5mlmoTV6SrE1esqxNXmpZe/TykD1Ri6jJ54AD20PeRC2jNrOHGjX5HHA8e0iXqBnU5HPAkcyspBccxszqqRf8Teflyw9/NnefqrPm/nYsPcLjzvGnlqvrthn2ffu06V3zsdn82JRI00nTTz3VzxcXb06629u2/++X5971dDe0fbMetl/b6mIEqrfNl+f2vj+vTrpNW71+cfntt/G5fX/s27uhOvnUrj93+3HZ77rqTfdxu5sWnckFXrWb7boZ2k312/6+7au33YftTVsdf5mWXrMljN3VxbrZ7cb20jfGhel6MdLVeXu9322qv7v+8/VN9y+6Den+rqm67Jvd3fWofVz1drhHtyXdb5vdphm6/r46+9QNXXX6qjrrbrbr++d6t78fV79Wx+t1tx/TctGu9325/XK3nQ+1daRpLtTWkyYWanqBhVDTFSuhpn0s1PQCNNQ2sCXMhvrwz8earqVQs1wsh5rtmoR6RTe9GGq7+P50SqgzaZoNNWuioWYX0EN9+F8A5nu1ULN7klDzG7NQ8ytooXZU11Koa9K9HGqmjb2p6QWWQk227udD7VakaS7UtImFml5g4U1Ne5VQ0z72pnaGXIC+qfkS5sePZ+haCDXtXgr1w2fG5W72pqYXWHxTL0sPSqgtaZoNNWuioWYXWHpTB9I7H2reR0PNFs3f1HQJyps6UF1LoXake/FNTXfNQk0Xv/ymnu/+Hw=="}),
+				    Bytes = Binary.Decompress(Binary.FromText(Encoded, BinaryEncoding.Base64), Compression.Deflate),
+				    Raw = Csv.Document(Bytes, [Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),
+				    Clean = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Clean, {{"record_id", type text}, {"source_id", type text}, {"dataset_name", type text}, {"source_traceable", type text}}, "en-US")
+				in
+				    Typed
+

@@ -1,0 +1,10 @@
+issue_type,proposed_capability,supporting_incident_records,high_or_critical_records,interpretation
+Cancellation / Postponement,Cancellation management,7,0,Product hypothesis; effectiveness not evaluated
+Gatecrashing / Security,Duplicate-entry prevention,5,5,Product hypothesis; effectiveness not evaluated
+Refund Dispute,Refund status tracking,4,2,Product hypothesis; effectiveness not evaluated
+Black Market,Controlled ticket transfer,2,0,Product hypothesis; effectiveness not evaluated
+Cyberattack / Outage,Resilient checkout and virtual queue,1,1,Product hypothesis; effectiveness not evaluated
+Data Breach,Security and access control,1,1,Product hypothesis; effectiveness not evaluated
+Fake Tickets,Secure ticket validation,1,1,Product hypothesis; effectiveness not evaluated
+Other,Transparent pricing and customer communication,1,0,Product hypothesis; effectiveness not evaluated
+Ticket Scam,Official ticket verification,1,1,Product hypothesis; effectiveness not evaluated

@@ -1,0 +1,15 @@
+kpi_id,kpi_name,metric_value,unit,status,interpretation
+KPI-001,Observed Events,82,Count,Available,"Platform-specific listings, not unique completed events"
+KPI-002,Observed Platforms,5,Count,Available,Distinct platforms represented in event listings
+KPI-003,Ticket Tier Count,106,Count,Available,Published ticket and registration offerings
+KPI-004,Median Listed Price,500.00,BDT,Available,All collected offerings; mixed scope and fee basis
+KPI-005,Mean Listed Price,1635.81,BDT,Available,All collected offerings; not mean transaction value
+KPI-006,Event Pricing Coverage,59.76,Percent,Available,Priced event listings divided by all collected listings
+KPI-007,Price Interquartile Range,1058.00,BDT,Available,75th percentile minus 25th percentile of listed offerings
+KPI-008,Reported Incident Count,23,Count,Available,Collected reported or alleged incident records
+KPI-009,Documented Feature Coverage,46.67,Percent,Available,Documented Y assessments divided by all assessments
+KPI-010,Feature Evidence Completeness,46.67,Percent,Available,Y and N assessments divided by all assessments
+KPI-011,Average Review Rating,,Stars,N/A,Relevant rated reviews only
+KPI-012,Low Rating Share,,Percent,N/A,Relevant rated reviews with ratings of one or two stars
+KPI-013,Complaint Theme Frequency,,Count per theme,N/A,Distinct relevant reviews per reviewed theme; not a scalar KPI
+KPI-014,Source Traceability Rate,100.00,Percent,Available,Records with a linked primary source and field evidence
